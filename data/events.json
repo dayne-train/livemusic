@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-30T08:14:41.285Z",
-  "source_timestamp": "11/26/2026 10:50",
-  "content_hash": "4d639ee1502742d1",
+  "generated_at": "2026-11-30T21:28:28.683Z",
+  "source_timestamp": "11/30/2026 11:38",
+  "content_hash": "bbc408e65232b993",
   "sources": {
     "musiclist_txt": {
       "ok": true,
-      "count": 132,
+      "count": 208,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-11-30T08:14:01.458Z",
-      "last_attempt": "2026-11-30T08:14:01.458Z",
+      "last_ok": "2026-11-30T21:27:45.342Z",
+      "last_attempt": "2026-11-30T21:27:45.342Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:01.957Z",
-      "last_attempt": "2026-11-30T08:14:01.957Z",
+      "last_ok": "2026-11-30T21:27:45.609Z",
+      "last_attempt": "2026-11-30T21:27:45.609Z",
       "error": "belle_fiore: belle_fiore no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:03.017Z",
-      "last_attempt": "2026-11-30T08:14:03.017Z",
+      "last_ok": "2026-11-30T21:27:46.506Z",
+      "last_attempt": "2026-11-30T21:27:46.506Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:03.359Z",
-      "last_attempt": "2026-11-30T08:14:03.359Z",
+      "last_ok": "2026-11-30T21:27:47.040Z",
+      "last_attempt": "2026-11-30T21:27:47.040Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:06.514Z",
-      "last_attempt": "2026-11-30T08:14:06.514Z",
+      "last_ok": "2026-11-30T21:27:49.207Z",
+      "last_attempt": "2026-11-30T21:27:49.207Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,39 +48,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-11-30T08:14:07.134Z",
+      "last_attempt": "2026-11-30T21:27:49.736Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:08.641Z",
-      "last_attempt": "2026-11-30T08:14:08.641Z",
+      "last_ok": "2026-11-30T21:27:52.285Z",
+      "last_attempt": "2026-11-30T21:27:52.285Z",
       "error": null
     },
     "craterian": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-11-29T01:14:15.165Z",
-      "last_attempt": "2026-11-30T08:14:09.360Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 12,
+      "strategy": "live",
+      "last_ok": "2026-11-30T21:27:53.129Z",
+      "last_attempt": "2026-11-30T21:27:53.129Z",
+      "error": null
     },
     "holly": {
       "ok": true,
       "count": 14,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:29.361Z",
-      "last_attempt": "2026-11-30T08:14:29.361Z",
+      "last_ok": "2026-11-30T21:28:16.526Z",
+      "last_attempt": "2026-11-30T21:28:16.526Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 77,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:29.540Z",
-      "last_attempt": "2026-11-30T08:14:29.540Z",
+      "last_ok": "2026-11-30T21:28:17.094Z",
+      "last_attempt": "2026-11-30T21:28:17.094Z",
       "error": null
     },
     "code4": {
@@ -88,39 +88,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-29T01:14:58.479Z",
-      "last_attempt": "2026-11-30T08:14:36.427Z",
+      "last_attempt": "2026-11-30T21:28:23.152Z",
       "error": "Unexpected non-whitespace character after JSON at position 6 (line 3 column 1)"
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:37.040Z",
-      "last_attempt": "2026-11-30T08:14:37.040Z",
+      "last_ok": "2026-11-30T21:28:23.943Z",
+      "last_attempt": "2026-11-30T21:28:23.943Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:37.879Z",
-      "last_attempt": "2026-11-30T08:14:37.879Z",
+      "last_ok": "2026-11-30T21:28:24.309Z",
+      "last_attempt": "2026-11-30T21:28:24.309Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:38.282Z",
-      "last_attempt": "2026-11-30T08:14:38.282Z",
+      "last_ok": "2026-11-30T21:28:24.575Z",
+      "last_attempt": "2026-11-30T21:28:24.575Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 26,
       "strategy": "live",
-      "last_ok": "2026-11-30T08:14:40.228Z",
-      "last_attempt": "2026-11-30T08:14:40.228Z",
+      "last_ok": "2026-11-30T21:28:27.070Z",
+      "last_attempt": "2026-11-30T21:28:27.070Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-11-30T08:14:41.107Z",
+      "last_attempt": "2026-11-30T21:28:28.508Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-23&end_date=2027-03-30"
     }
   },
@@ -3829,6 +3829,17 @@
         "musiclist_txt"
       ]
     },
+    "Craterian Theater": {
+      "url": "https://craterian.org/",
+      "city": "Medford",
+      "notes": "",
+      "address": "23 S Central Ave, Medford OR",
+      "region": "Medford",
+      "type": "Other",
+      "_sources": [
+        "craterian"
+      ]
+    },
     "Rogue Theatre": {
       "url": "https://www.roguetheatre.org/",
       "city": "Grants Pass",
@@ -5029,6 +5040,23 @@
       "genres": []
     },
     {
+      "id": "d87133760c04d394",
+      "date": "2026-11-30",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "HOME FREE: Coming Home for the Holidays",
+      "genre": "",
+      "link": "https://craterian.org/event/home-free-coming-home-for-the-holidays/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$60-$162 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/home-free-coming-home-for-the-holidays/",
+      "genres": []
+    },
+    {
       "id": "882484dc3536b9a2",
       "date": "2026-11-30",
       "start_raw": "2100",
@@ -5049,6 +5077,22 @@
       ]
     },
     {
+      "id": "26f06f51668e9872",
+      "date": "2026-12-01",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Janessa Gabrielle",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "d02004f954fd8472",
       "date": "2026-12-01",
       "start_raw": "1930",
@@ -5066,23 +5110,26 @@
       "genres": []
     },
     {
-      "id": "c434c90b28cf1ceb",
+      "id": "9bd51998922ad078",
       "date": "2026-12-02",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "House Country Band",
+      "end_raw": "1300",
+      "musician": "House Band",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-wl7gc",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-wl7gc",
-      "genres": [
-        "Country"
-      ]
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "c434c90b28cf1ceb"
+        }
+      ],
+      "genres": []
     },
     {
       "id": "861120da4361fd2f",
@@ -5168,11 +5215,11 @@
       "genres": []
     },
     {
-      "id": "c8a0f619635936ff",
+      "id": "b481203146e4002a",
       "date": "2026-12-03",
       "start_raw": "1730",
       "end_raw": "1930",
-      "musician": "Traditional Irish Music",
+      "musician": "Traditional Irish and Celtic Music",
       "genre": "",
       "link": "",
       "link_name": "",
@@ -5184,6 +5231,38 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "c2ad53cfbfff6cde",
+      "date": "2026-12-03",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Skyler Squiglio",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "929301aad06042cf",
+      "date": "2026-12-03",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Mark Hamersly",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "ecb07f8cec88d098",
@@ -5243,15 +5322,15 @@
       ]
     },
     {
-      "id": "b1795a3832a37290",
+      "id": "84ee446f1158926d",
       "date": "2026-12-04",
-      "start_raw": "1600",
-      "end_raw": "1800",
-      "musician": "Carson Westfall",
-      "genre": "",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
       "link": "",
       "link_name": "",
-      "venue": "Rellik Winery",
+      "venue": "Dancin Vineyards",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -5293,22 +5372,6 @@
       ]
     },
     {
-      "id": "84ee446f1158926d",
-      "date": "2026-12-04",
-      "start_raw": "1700",
-      "end_raw": "1900",
-      "musician": "Jeff Kloetzel",
-      "genre": "Rhythmic Guitar",
-      "link": "",
-      "link_name": "",
-      "venue": "Dancin Vineyards",
-      "notes": "",
-      "event_type": "Band",
-      "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
-    },
-    {
       "id": "156960306e2875ac",
       "date": "2026-12-04",
       "start_raw": "1700",
@@ -5341,6 +5404,22 @@
       "genres": []
     },
     {
+      "id": "3b4064f397bec7d2",
+      "date": "2026-12-04",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Tin Pan Alley Cats",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "daee07622aa7a7c0",
       "date": "2026-12-04",
       "start_raw": "1730",
@@ -5355,6 +5434,41 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "c636e5567f747575",
+      "date": "2026-12-04",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Jimmy Fretwell Duo",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "f300eef5bbb46a12",
+      "date": "2026-12-04",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "The Fretwells",
+      "genre": "",
+      "link": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "The Fretwells are an alt-country Americana group whose music feels instantly lived-in. Rooted in folk, country, and American roots traditions, the songs balance timeless songwriting with a fresh, cont",
+      "event_type": "Band",
+      "source": "tribe_ics:roxyann",
+      "source_url": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
+      "genres": [
+        "Country",
+        "Folk"
+      ]
     },
     {
       "id": "9940d1409f4c172e",
@@ -5373,25 +5487,6 @@
       "genres": []
     },
     {
-      "id": "53273c5154042077",
-      "date": "2026-12-04",
-      "start_raw": "1800",
-      "end_raw": "2000",
-      "musician": "Jimmy Fretwell Duo",
-      "genre": "",
-      "link": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
-      "link_name": "",
-      "venue": "Roxy Ann Winery",
-      "notes": "Jimmy Fretwell is an alt-country Americana songwriter whose music feels instantly lived-in. Rooted in folk, country, and American roots traditions, his songs balance timeless songwriting with a fresh,",
-      "event_type": "Band",
-      "source": "tribe_ics:roxyann",
-      "source_url": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
-      "genres": [
-        "Country",
-        "Folk"
-      ]
-    },
-    {
       "id": "00e8abcbb0322369",
       "date": "2026-12-04",
       "start_raw": "1900",
@@ -5405,6 +5500,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "97505b72d25c0e33",
+      "date": "2026-12-04",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "ANDY GRAMMER – Greater Than Pt. II: A One Man Show",
+      "genre": "",
+      "link": "https://craterian.org/event/andy-grammer-one-man-show/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$70-$260 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/andy-grammer-one-man-show/",
       "genres": []
     },
     {
@@ -5480,20 +5592,25 @@
       "genres": []
     },
     {
-      "id": "68f8e91c0f793816",
+      "id": "1852477c622dfa84",
       "date": "2026-12-05",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Baguette ala Bossa",
+      "end_raw": "1300",
+      "musician": "Baguette Ala Bossa",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/5/baguette-ala-bossa",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/5/baguette-ala-bossa",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "68f8e91c0f793816"
+        }
+      ],
       "genres": []
     },
     {
@@ -5526,6 +5643,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "3ab5b2a35794dd66",
+      "date": "2026-12-05",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": true,
+      "musician": "Home for the Holidays: Songs for the Season",
+      "genre": "",
+      "link": "https://craterian.org/event/home-for-the-holidays-songs-for-the-season/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/home-for-the-holidays-songs-for-the-season/",
       "genres": []
     },
     {
@@ -5616,6 +5750,22 @@
       "genres": []
     },
     {
+      "id": "ed312a2a452c176e",
+      "date": "2026-12-05",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Brisbane Project Duo",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "b82099db34551370",
       "date": "2026-12-05",
       "start_raw": "1730",
@@ -5680,6 +5830,22 @@
       "genres": []
     },
     {
+      "id": "a61bf3141f6b1280",
+      "date": "2026-12-05",
+      "start_raw": "1930",
+      "end_raw": "2130",
+      "musician": "Duo Sonorous",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "345202e8aae297f3",
       "date": "2026-12-05",
       "start_raw": "2000",
@@ -5706,6 +5872,22 @@
       "link": "",
       "link_name": "",
       "venue": "Paschal Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "52fbe1ec0a6f0b2b",
+      "date": "2026-12-06",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Shybo Torres",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Daisy Creek Vineyard",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -5745,6 +5927,22 @@
       "genres": []
     },
     {
+      "id": "f81b80cc81ef0143",
+      "date": "2026-12-06",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "Trebled Souls",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "bf4985b54a204cd3",
       "date": "2026-12-06",
       "start_raw": "1500",
@@ -5762,11 +5960,45 @@
       "genres": []
     },
     {
-      "id": "dfc3db60f0c771fd",
+      "id": "7878835f32c070c4",
+      "date": "2026-12-06",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Deluxe",
+      "genre": "classic rock, blues",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Blues",
+        "Rock"
+      ]
+    },
+    {
+      "id": "b1221477532ee409",
       "date": "2026-12-06",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
+      "musician": "Rod Petrone",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "731f46ee6f5b9392",
+      "date": "2026-12-06",
+      "start_raw": "1700",
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -5774,8 +6006,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "dfc3db60f0c771fd"
+        }
+      ],
       "genres": []
     },
     {
@@ -5812,11 +6050,26 @@
       "genres": []
     },
     {
-      "id": "40c2fdf80eb04615",
+      "id": "9f0608be78bd6ed0",
+      "date": "2026-12-08",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Phillip Reed",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "a34c6d56344c98e7",
       "date": "2026-12-09",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
@@ -5824,8 +6077,80 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "40c2fdf80eb04615"
+        }
+      ],
+      "genres": []
+    },
+    {
+      "id": "c588aa5ed2e4cfc0",
+      "date": "2026-12-09",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "9327e2f573b76e7a",
+      "date": "2026-12-10",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Aaron Reed",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "2bbb5860ffb9b5e1",
+      "date": "2026-12-10",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Celtic Christmas",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
+      "notes": "Join our regular Irish Music musicians for a Christmas themed night",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "55b9e07ec8f77621",
+      "date": "2026-12-10",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Shelby Natasha",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -5887,6 +6212,54 @@
       ]
     },
     {
+      "id": "95387830dd9d041c",
+      "date": "2026-12-11",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Jones",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "63509032cdc16768",
+      "date": "2026-12-11",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Reverberays",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "182fc63d1f940a97",
+      "date": "2026-12-11",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Barn Bats Music",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "317d35d11b390f1d",
       "date": "2026-12-11",
       "start_raw": "1800",
@@ -5896,6 +6269,22 @@
       "link": "",
       "link_name": "",
       "venue": "Skout Taphouse",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "9947d78dd6e1dec3",
+      "date": "2026-12-11",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Marshall Thompson",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -5988,20 +6377,29 @@
       ]
     },
     {
-      "id": "add8dd4350cb775c",
+      "id": "85ce794d0ae5ca9d",
       "date": "2026-12-12",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Nina and the Notes",
+      "end_raw": "1300",
+      "musician": "Nina & The Notes",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "add8dd4350cb775c"
+        },
+        {
+          "source": "musiclist_txt",
+          "id": "1e82fead37ca3b6b"
+        }
+      ],
       "genres": []
     },
     {
@@ -6056,6 +6454,38 @@
       "genres": []
     },
     {
+      "id": "44b88801c94f0107",
+      "date": "2026-12-12",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Dos Palomas",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "6a987c7029f197fc",
+      "date": "2026-12-12",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "8ec2bc8799f31ca4",
       "date": "2026-12-12",
       "start_raw": "1800",
@@ -6072,6 +6502,22 @@
       "genres": []
     },
     {
+      "id": "29c81909655ef9f7",
+      "date": "2026-12-12",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Cobra Lilies",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "3a315c132c75e51e",
       "date": "2026-12-12",
       "start_raw": "1900",
@@ -6081,6 +6527,22 @@
       "link": "",
       "link_name": "Adam Gabriel",
       "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "6427c9b2bf2d6d26",
+      "date": "2026-12-12",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Lucy Clearwater",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -6107,6 +6569,22 @@
         "Rock",
         "Pop"
       ]
+    },
+    {
+      "id": "20340e1a395c95c6",
+      "date": "2026-12-13",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Marshall",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Daisy Creek Vineyard",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "3208017933e60831",
@@ -6141,6 +6619,22 @@
       "genres": []
     },
     {
+      "id": "c8c0a924079c0895",
+      "date": "2026-12-13",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "JustaDuo",
+      "genre": "easy listening",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "ffcc0be71c7eb0e4",
       "date": "2026-12-13",
       "start_raw": "1500",
@@ -6157,7 +6651,23 @@
       "genres": []
     },
     {
-      "id": "652482e4d817b973",
+      "id": "e57b739153529baa",
+      "date": "2026-12-13",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Aimee Barbuto",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "feafdfe2c7017a61",
       "date": "2026-12-13",
       "start_raw": "1600",
       "end_raw": "1800",
@@ -6167,19 +6677,40 @@
       "link_name": "",
       "venue": "Roxy Ann Winery",
       "notes": "Rogue Valley based duo of acoustic singer/songwriters. \nJoin us at RoxyAnn Winery for a Sunday afternoon of dancing and fun as we welcome Southern Oregon’s Jared Gutridge to the tasting room! Listen t",
-      "event_type": "Band",
-      "source": "tribe_ics:roxyann",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
       "source_url": "https://roxyann.com/event/music-wine-series-featuring-jared-gutridge-december-13/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "652482e4d817b973"
+        }
+      ],
       "genres": [
         "Folk"
       ]
     },
     {
-      "id": "2c8314b8daf6b30c",
+      "id": "9f411b8af004fdb8",
       "date": "2026-12-13",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
+      "musician": "Rogue Hot Club",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "47416183055bf51d",
+      "date": "2026-12-13",
+      "start_raw": "1700",
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6187,8 +6718,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "2c8314b8daf6b30c"
+        }
+      ],
       "genres": []
     },
     {
@@ -6242,6 +6779,22 @@
       "genres": []
     },
     {
+      "id": "59068cb3e692f2fb",
+      "date": "2026-12-15",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Taurus Moon",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "92432b2187b0428a",
       "date": "2026-12-15",
       "start_raw": "1900",
@@ -6261,30 +6814,98 @@
       ]
     },
     {
-      "id": "0c25a7cb07bc3545",
+      "id": "7aeefd155e885196",
       "date": "2026-12-16",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "House Country Band",
+      "end_raw": "1300",
+      "musician": "House Band",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "0c25a7cb07bc3545"
+        }
+      ],
+      "genres": []
+    },
+    {
+      "id": "75e2ddb8c5ada143",
+      "date": "2026-12-16",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "00434dc50ca18a3f",
+      "date": "2026-12-17",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Lisa and Dean",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "2c189f0e7a5b1f65",
+      "date": "2026-12-17",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Traditional Irish and Celtic Music",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": [
-        "Country"
+        "Celtic"
       ]
     },
     {
-      "id": "3956b4cafe139b57",
+      "id": "63f97174614d1e65",
       "date": "2026-12-17",
       "start_raw": "1800",
       "end_raw": "2000",
-      "end_estimated": false,
+      "musician": "Margaret Reno",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "f3b185794f80b916",
+      "date": "2026-12-17",
+      "start_raw": "1800",
+      "end_raw": "2000",
       "musician": "Wildegeeses",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6292,8 +6913,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "3956b4cafe139b57"
+        }
+      ],
       "genres": []
     },
     {
@@ -6306,6 +6933,22 @@
       "link": "",
       "link_name": "",
       "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "4644b213c9b27044",
+      "date": "2026-12-18",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Lisa and Dean",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -6329,6 +6972,54 @@
       "genres": []
     },
     {
+      "id": "63b72f50b4da0aa1",
+      "date": "2026-12-18",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "3f672965c3a24a9a",
+      "date": "2026-12-18",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "33 String Drive",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "875f0ec7afd55fa9",
+      "date": "2026-12-18",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Lynx Family Band",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "6f812e9601f85cd1",
       "date": "2026-12-18",
       "start_raw": "1800",
@@ -6338,6 +7029,22 @@
       "link": "",
       "link_name": "",
       "venue": "Skout Taphouse",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "f93f0d56b926a14c",
+      "date": "2026-12-18",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Barn Bats Music",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -6378,20 +7085,25 @@
       "genres": []
     },
     {
-      "id": "f26d6b0b67436f08",
+      "id": "206b6a45368dc7a9",
       "date": "2026-12-19",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Iryna",
+      "end_raw": "1300",
+      "musician": "Iryna K",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "f26d6b0b67436f08"
+        }
+      ],
       "genres": []
     },
     {
@@ -6406,6 +7118,38 @@
       "venue": "Pebblestone Cellars",
       "notes": "",
       "event_type": "Jam",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "ed3de671cc72336e",
+      "date": "2026-12-19",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Naumes Suncrest Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "02bceb3267d55aa9",
+      "date": "2026-12-19",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "The Smokin' Gundersons",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
@@ -6473,6 +7217,40 @@
       "link": "",
       "link_name": "Mercy",
       "venue": "Stone River Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "c968cca3dd4a1a30",
+      "date": "2026-12-19",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Blue Lightning",
+      "genre": "classic rock",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "579fc6456dae435b",
+      "date": "2026-12-19",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Phillip Reed",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -6564,6 +7342,40 @@
       "genres": []
     },
     {
+      "id": "2ab252ee66a29a3c",
+      "date": "2026-12-20",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "Billy Rock",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Rock"
+      ]
+    },
+    {
+      "id": "1ac343543ab03904",
+      "date": "2026-12-20",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "JustaDuo",
+      "genre": "easy listening",
+      "link": "",
+      "link_name": "",
+      "venue": "Naumes Suncrest Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "f86d0e213e703b66",
       "date": "2026-12-20",
       "start_raw": "1500",
@@ -6580,6 +7392,25 @@
       "genres": []
     },
     {
+      "id": "43d246a699bf4856",
+      "date": "2026-12-20",
+      "start_raw": "1500",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Tomáseen Foley’s A Celtic Christmas",
+      "genre": "",
+      "link": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$30-$48 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "1d95113490c11ea3",
       "date": "2026-12-20",
       "start_raw": "1530",
@@ -6594,6 +7425,22 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/mtn-church-330",
+      "genres": []
+    },
+    {
+      "id": "fb0ae2d68928b208",
+      "date": "2026-12-20",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "David Pinsky & Phil Newton",
+      "genre": "",
+      "link": "",
+      "link_name": "David Pinsky",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -6651,11 +7498,10 @@
       ]
     },
     {
-      "id": "30ef5af5db1b7c06",
+      "id": "cfa74dadf738d1d4",
       "date": "2026-12-20",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6663,8 +7509,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "30ef5af5db1b7c06"
+        }
+      ],
       "genres": []
     },
     {
@@ -6718,11 +7570,26 @@
       "genres": []
     },
     {
-      "id": "6657f9c8cd48664d",
+      "id": "e76c1ca52138840e",
+      "date": "2026-12-22",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Bim Jeam & The Sadness",
+      "genre": "",
+      "link": "",
+      "link_name": "Bim Jeam and the Sadness",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "0beaf5eb08b4712e",
       "date": "2026-12-23",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-57wkx",
@@ -6730,8 +7597,30 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-57wkx",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "6657f9c8cd48664d"
+        }
+      ],
+      "genres": []
+    },
+    {
+      "id": "6bdfa1d9a8492e63",
+      "date": "2026-12-26",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Dennis Konecny",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -6802,6 +7691,22 @@
       "genres": []
     },
     {
+      "id": "3c65962da79449d7",
+      "date": "2026-12-26",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Velvet Cheeta",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "cb4b81c1a474c709",
       "date": "2026-12-26",
       "start_raw": "1900",
@@ -6818,6 +7723,38 @@
       "genres": [
         "Blues"
       ]
+    },
+    {
+      "id": "f3f83fa08e848cbb",
+      "date": "2026-12-27",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "Aimee Barbuto",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Daisy Creek Vineyard",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "dba36a0ad6a53161",
+      "date": "2026-12-27",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "Jared Gutridge",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Naumes Suncrest Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "4d0f59f914bbd518",
@@ -6838,11 +7775,44 @@
       ]
     },
     {
-      "id": "1f6d1cc8503eb0b7",
+      "id": "f078321ae12f4ba8",
+      "date": "2026-12-27",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Sterling 2 Jazz Duo",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Jazz"
+      ]
+    },
+    {
+      "id": "ecac81ad653a0984",
       "date": "2026-12-27",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
+      "musician": "Jen Ambrose w/ Jon Galfano",
+      "genre": "",
+      "link": "",
+      "link_name": "Jen Ambrose",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "de874232b376d388",
+      "date": "2026-12-27",
+      "start_raw": "1700",
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6850,8 +7820,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "1f6d1cc8503eb0b7"
+        }
+      ],
       "genres": []
     },
     {
@@ -6872,6 +7848,22 @@
       "genres": []
     },
     {
+      "id": "add72b358df0a9a4",
+      "date": "2026-12-28",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Mike Brons",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "589cc0d3afc714ca",
       "date": "2026-12-28",
       "start_raw": "1900",
@@ -6888,23 +7880,42 @@
       "genres": []
     },
     {
-      "id": "290958a16c1f8b67",
+      "id": "6913c8f123aced05",
+      "date": "2026-12-29",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "JR 'Old Dog' Stevens",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "0a71c9c219190314",
       "date": "2026-12-30",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "House Country Band",
+      "end_raw": "1300",
+      "musician": "House Band",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-w9mjb",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-w9mjb",
-      "genres": [
-        "Country"
-      ]
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "290958a16c1f8b67"
+        }
+      ],
+      "genres": []
     },
     {
       "id": "45b96ee5cf9a81fe",
@@ -6925,6 +7936,38 @@
       ]
     },
     {
+      "id": "5d26a6c53ce80114",
+      "date": "2026-12-31",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "The Shabby Guys",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "89a2a44f725a49b3",
+      "date": "2026-12-31",
+      "start_raw": "1900",
+      "end_raw": "1200",
+      "musician": "Brian Greidanus",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "21+, NYE Party, $80",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "940bdbf8d8dae46c",
       "date": "2026-12-31",
       "start_raw": "2030",
@@ -6939,6 +7982,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "9b506a6a033e26ca",
+      "date": "2027-01-02",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Deluxe",
+      "genre": "classic rock, blues",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Blues",
+        "Rock"
+      ]
     },
     {
       "id": "e484297f81f84af6",
@@ -6960,11 +8022,10 @@
       ]
     },
     {
-      "id": "c59642cc9a5450a3",
+      "id": "34c8a41f6b703239",
       "date": "2027-01-03",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6972,8 +8033,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "c59642cc9a5450a3"
+        }
+      ],
       "genres": []
     },
     {
@@ -7029,11 +8096,10 @@
       ]
     },
     {
-      "id": "8439fab141f54462",
+      "id": "c460a34466ea0442",
       "date": "2027-01-07",
       "start_raw": "1800",
       "end_raw": "2030",
-      "end_estimated": false,
       "musician": "Craig Martin",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -7041,8 +8107,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "8439fab141f54462"
+        }
+      ],
       "genres": []
     },
     {
@@ -7080,6 +8152,22 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "834e801d7983d814",
+      "date": "2027-01-09",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Shybo Torres",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Stone River Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "b66f5a160f906cd9",
@@ -7223,6 +8311,24 @@
       ]
     },
     {
+      "id": "bbe2c04b7db7f19f",
+      "date": "2027-01-16",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Sterling 2 Jazz Duo",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Stone River Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Jazz"
+      ]
+    },
+    {
       "id": "a64012f17127f6b2",
       "date": "2027-01-17",
       "start_raw": "1700",
@@ -7323,6 +8429,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "43849e1128bed3de",
+      "date": "2027-01-24",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Naturally 7",
+      "genre": "",
+      "link": "https://craterian.org/event/naturally-7/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$32-$50 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/naturally-7/",
       "genres": []
     },
     {
@@ -7452,6 +8575,39 @@
       ]
     },
     {
+      "id": "9222278cf0a41f9e",
+      "date": "2027-01-30",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jones",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Stone River Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "35129de2283144ce",
+      "date": "2027-01-30",
+      "start_raw": "1900",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "3 Redneck Tenors",
+      "genre": "",
+      "link": "https://craterian.org/event/3-redneck-tenors/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$24-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/3-redneck-tenors/",
+      "genres": []
+    },
+    {
       "id": "02f1d35b985a9fae",
       "date": "2027-01-31",
       "start_raw": "1700",
@@ -7573,6 +8729,23 @@
       "genres": [
         "Country"
       ]
+    },
+    {
+      "id": "ab040221abc76db7",
+      "date": "2027-02-12",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "80s kids",
+      "genre": "",
+      "link": "https://craterian.org/event/80s-kids/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$36-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/80s-kids/",
+      "genres": []
     },
     {
       "id": "f54758098e6babd3",
@@ -8260,6 +9433,23 @@
       "genres": []
     },
     {
+      "id": "8d8363ddeb814cc4",
+      "date": "2027-04-03",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Phat Cat Swinger",
+      "genre": "",
+      "link": "https://craterian.org/event/phat-cat-swinger/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$46-$58 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/phat-cat-swinger/",
+      "genres": []
+    },
+    {
       "id": "42aab1da1e4fd452",
       "date": "2027-04-04",
       "start_raw": "1930",
@@ -8312,6 +9502,23 @@
       "genres": []
     },
     {
+      "id": "d4db4fcdb6efd51e",
+      "date": "2027-04-16",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "end_estimated": true,
+      "musician": "Take3 Dancing Queens: an ABBA Remix Party",
+      "genre": "",
+      "link": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$27-$42 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "genres": []
+    },
+    {
       "id": "4021d39ced9e1f1b",
       "date": "2027-04-24",
       "start_raw": "2000",
@@ -8326,6 +9533,23 @@
       "event_type": "Band",
       "source": "rogue_theatre",
       "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "genres": []
+    },
+    {
+      "id": "3fbd270f9e2fac13",
+      "date": "2027-05-01",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Mat & Savanna Shaw",
+      "genre": "",
+      "link": "https://craterian.org/event/mat-savanna-shaw/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$23-$46 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/mat-savanna-shaw/",
       "genres": []
     },
     {
@@ -8360,6 +9584,40 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/cal-acdc-highway-to-hell",
+      "genres": []
+    },
+    {
+      "id": "1415d3a78f50022c",
+      "date": "2027-05-14",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Amy Grant The Me That Remains Tour",
+      "genre": "",
+      "link": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$98-$114 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "genres": []
+    },
+    {
+      "id": "0f7b693a6283c9de",
+      "date": "2027-05-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "PEACHERINE RAGTIME SOCIETY ORCHESTRA",
+      "genre": "",
+      "link": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$34-$52 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
       "genres": []
     },
     {
