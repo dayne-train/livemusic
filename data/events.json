@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-29T22:39:58.226Z",
+  "generated_at": "2026-11-30T08:14:41.285Z",
   "source_timestamp": "11/26/2026 10:50",
-  "content_hash": "49078d90a5442276",
+  "content_hash": "4d639ee1502742d1",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 132,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-11-29T22:39:39.918Z",
-      "last_attempt": "2026-11-29T22:39:39.918Z",
+      "last_ok": "2026-11-30T08:14:01.458Z",
+      "last_attempt": "2026-11-30T08:14:01.458Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 6,
+      "count": 4,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:40.136Z",
-      "last_attempt": "2026-11-29T22:39:40.136Z",
-      "error": "travel_ashland: travel_ashland HTTP 403"
+      "last_ok": "2026-11-30T08:14:01.957Z",
+      "last_attempt": "2026-11-30T08:14:01.957Z",
+      "error": "belle_fiore: belle_fiore no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-11-29T01:14:07.621Z",
-      "last_attempt": "2026-11-29T22:39:41.135Z",
-      "error": "page missing event blocks"
+      "ok": true,
+      "count": 6,
+      "strategy": "live",
+      "last_ok": "2026-11-30T08:14:03.017Z",
+      "last_attempt": "2026-11-30T08:14:03.017Z",
+      "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:41.392Z",
-      "last_attempt": "2026-11-29T22:39:41.392Z",
+      "last_ok": "2026-11-30T08:14:03.359Z",
+      "last_attempt": "2026-11-30T08:14:03.359Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:45.838Z",
-      "last_attempt": "2026-11-29T22:39:45.838Z",
+      "last_ok": "2026-11-30T08:14:06.514Z",
+      "last_attempt": "2026-11-30T08:14:06.514Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,15 +48,15 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-11-29T22:39:46.268Z",
+      "last_attempt": "2026-11-30T08:14:07.134Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:48.374Z",
-      "last_attempt": "2026-11-29T22:39:48.374Z",
+      "last_ok": "2026-11-30T08:14:08.641Z",
+      "last_attempt": "2026-11-30T08:14:08.641Z",
       "error": null
     },
     "craterian": {
@@ -64,23 +64,23 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-29T01:14:15.165Z",
-      "last_attempt": "2026-11-29T22:39:49.317Z",
-      "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-11-22"
+      "last_attempt": "2026-11-30T08:14:09.360Z",
+      "error": "The operation was aborted due to timeout"
     },
     "holly": {
       "ok": true,
       "count": 14,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:49.597Z",
-      "last_attempt": "2026-11-29T22:39:49.597Z",
+      "last_ok": "2026-11-30T08:14:29.361Z",
+      "last_attempt": "2026-11-30T08:14:29.361Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 79,
+      "count": 77,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:50.094Z",
-      "last_attempt": "2026-11-29T22:39:50.094Z",
+      "last_ok": "2026-11-30T08:14:29.540Z",
+      "last_attempt": "2026-11-30T08:14:29.540Z",
       "error": null
     },
     "code4": {
@@ -88,39 +88,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-29T01:14:58.479Z",
-      "last_attempt": "2026-11-29T22:39:54.490Z",
+      "last_attempt": "2026-11-30T08:14:36.427Z",
       "error": "Unexpected non-whitespace character after JSON at position 6 (line 3 column 1)"
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:55.236Z",
-      "last_attempt": "2026-11-29T22:39:55.236Z",
+      "last_ok": "2026-11-30T08:14:37.040Z",
+      "last_attempt": "2026-11-30T08:14:37.040Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:56.194Z",
-      "last_attempt": "2026-11-29T22:39:56.194Z",
+      "last_ok": "2026-11-30T08:14:37.879Z",
+      "last_attempt": "2026-11-30T08:14:37.879Z",
       "error": null
     },
     "rogue_theatre": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-11-29T01:15:00.340Z",
-      "last_attempt": "2026-11-29T22:39:56.477Z",
-      "error": "no show cards found"
+      "ok": true,
+      "count": 6,
+      "strategy": "live",
+      "last_ok": "2026-11-30T08:14:38.282Z",
+      "last_attempt": "2026-11-30T08:14:38.282Z",
+      "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 26,
       "strategy": "live",
-      "last_ok": "2026-11-29T22:39:56.750Z",
-      "last_attempt": "2026-11-29T22:39:56.750Z",
+      "last_ok": "2026-11-30T08:14:40.228Z",
+      "last_attempt": "2026-11-30T08:14:40.228Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-11-29T22:39:57.746Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-22&end_date=2027-03-29"
+      "last_attempt": "2026-11-30T08:14:41.107Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-23&end_date=2027-03-30"
     }
   },
   "venues": {
@@ -461,8 +461,7 @@
       "region": "Ashland",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt",
-        "tribe_ics"
+        "musiclist_txt"
       ]
     },
     "Bellview Grange": {
@@ -3830,6 +3829,28 @@
         "musiclist_txt"
       ]
     },
+    "Rogue Theatre": {
+      "url": "https://www.roguetheatre.org/",
+      "city": "Grants Pass",
+      "notes": "",
+      "address": "",
+      "region": "GrantsPass",
+      "type": "Other",
+      "_sources": [
+        "rogue_theatre"
+      ]
+    },
+    "The Talent Club": {
+      "url": "https://talentclublive.com",
+      "city": "Talent",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Bar",
+      "_sources": [
+        "talent_club"
+      ]
+    },
     "Rogue Valley Mall": {
       "url": "https://events.sou.edu",
       "city": "Ashland",
@@ -3930,40 +3951,6 @@
       "event_type": "Band",
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/21/paul-jenny-and-tom-freeman",
-      "genres": []
-    },
-    {
-      "id": "e39fb75463b29471",
-      "date": "2026-11-22",
-      "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
-      "musician": "Jim Quinby",
-      "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
-      "link_name": "",
-      "venue": "Wild Goose Cafe",
-      "notes": "",
-      "event_type": "Band",
-      "source": "venue_ics:wildgoose",
-      "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "fe85574cab518f28",
-      "date": "2026-11-22",
-      "start_raw": "1900",
-      "end_raw": "2200",
-      "end_estimated": false,
-      "musician": "Open Mic",
-      "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
-      "link_name": "",
-      "venue": "Wild Goose Cafe",
-      "notes": "",
-      "event_type": "Open Mic",
-      "source": "venue_ics:wildgoose",
-      "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
     },
     {
@@ -4773,6 +4760,23 @@
       "genres": []
     },
     {
+      "id": "3bf1f7a06d48987e",
+      "date": "2026-11-28",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Smiley T and the Tall Trees",
+      "genre": "",
+      "link": "https://talentclublive.com/event/smiley-t-and-the-tall-trees/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/smiley-t-and-the-tall-trees/",
+      "genres": []
+    },
+    {
       "id": "43059d4892164de0",
       "date": "2026-11-28",
       "start_raw": "2100",
@@ -4876,19 +4880,13 @@
       "end_raw": "1800",
       "musician": "Natasha Neece and Peter Gross",
       "genre": "",
-      "link": "https://roxyann.com/event/free-music-wine-series-featuring-natasha-neece-peter-gross-november-29/",
+      "link": "",
       "link_name": "",
       "venue": "Roxy Ann Winery",
       "notes": "acoustic Led Zepplin",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://roxyann.com/event/free-music-wine-series-featuring-natasha-neece-peter-gross-november-29/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "fbb4444d521d3a03"
-        }
-      ],
+      "source_url": null,
       "genres": [
         "Folk"
       ]
@@ -4916,24 +4914,14 @@
       "end_raw": "1900",
       "musician": "12 Bars Deep",
       "genre": "",
-      "link": "https://bellefiorewine.com/event/live-music-12-bars-deep-2/",
+      "link": "",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "$8 cover charge for non-members \n12 Bars Deep is a good time-music dance band designed to rock the room. They cover Blues, R&B and Swing by some of the top artists you know and love. Decades of live p",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-12-bars-deep-2/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "8ab72aa07dbb7639"
-        }
-      ],
-      "genres": [
-        "Blues",
-        "Swing",
-        "Funk / Soul"
-      ]
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "59573ada8a705e07",
@@ -4991,26 +4979,6 @@
       "genres": []
     },
     {
-      "id": "77d9bc6a76329c9b",
-      "date": "2026-11-29",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "978a96e4b4f9f0e4",
       "date": "2026-11-30",
       "start_raw": "1800",
@@ -5059,6 +5027,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "882484dc3536b9a2",
+      "date": "2026-11-30",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "d02004f954fd8472",
@@ -5964,6 +5952,23 @@
       "genres": []
     },
     {
+      "id": "921ba60263af2c4f",
+      "date": "2026-12-11",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Pablo Cruise Live '26",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/pablo-cruise-live-26",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/pablo-cruise-live-26",
+      "genres": []
+    },
+    {
       "id": "83b40a3440deaa62",
       "date": "2026-12-11",
       "start_raw": "2100",
@@ -6201,6 +6206,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "172751b19be81cd4",
+      "date": "2026-12-13",
+      "start_raw": "1930",
+      "end_raw": "2130",
+      "end_estimated": true,
+      "musician": "Erik Koskinen with special guest Jon Neufeld",
+      "genre": "",
+      "link": "https://talentclublive.com/event/erik-koskinen-with-special-guest-jon-neufeld/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/erik-koskinen-with-special-guest-jon-neufeld/",
       "genres": []
     },
     {
@@ -7252,6 +7274,23 @@
       "genres": []
     },
     {
+      "id": "ff4f459537848bad",
+      "date": "2027-01-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Banshee Tree with Sean Mclean and The Vibetenders",
+      "genre": "",
+      "link": "https://talentclublive.com/event/banshee-tree-with-sean-mclean-and-the-vibetenders/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/banshee-tree-with-sean-mclean-and-the-vibetenders/",
+      "genres": []
+    },
+    {
       "id": "2372ab8f35c0676e",
       "date": "2027-01-23",
       "start_raw": "1630",
@@ -7979,6 +8018,40 @@
       "genres": []
     },
     {
+      "id": "e4733606332d0cb6",
+      "date": "2027-03-15",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 1)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-1/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-1/",
+      "genres": []
+    },
+    {
+      "id": "a95f8116f368c704",
+      "date": "2027-03-16",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 2)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-2/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-2/",
+      "genres": []
+    },
+    {
       "id": "638625de12b4efac",
       "date": "2027-03-17",
       "start_raw": "2000",
@@ -7993,6 +8066,23 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/bertha-grateful-drag",
+      "genres": []
+    },
+    {
+      "id": "330d4c91c9bd13a9",
+      "date": "2027-03-17",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 3)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-3/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-3/",
       "genres": []
     },
     {
@@ -8013,6 +8103,23 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "0803bf9150b9d1bc",
+      "date": "2027-03-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Patrick Warburton Standup Comedy",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "genres": []
     },
     {
       "id": "5f02abe2983a0b11",
@@ -8170,6 +8277,25 @@
       "genres": []
     },
     {
+      "id": "c01b9707d2a42613",
+      "date": "2027-04-09",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "One Of These Nights: Eagles Tribute",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "genres": [
+        "Other"
+      ]
+    },
+    {
       "id": "098700e2abebc40c",
       "date": "2027-04-14",
       "start_raw": "1500",
@@ -8183,6 +8309,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "4021d39ced9e1f1b",
+      "date": "2027-04-24",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Pigs On The Wing: Beyond Pompeii",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
       "genres": []
     },
     {
@@ -8217,6 +8360,40 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/cal-acdc-highway-to-hell",
+      "genres": []
+    },
+    {
+      "id": "7c00ba31e2d0039f",
+      "date": "2027-05-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Christopher Titus: Raised By Wolves",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "genres": []
+    },
+    {
+      "id": "f23e71d82a53dd4b",
+      "date": "2027-05-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Wild Rumours: A Fleetwood Mac Experience",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
       "genres": []
     },
     {
