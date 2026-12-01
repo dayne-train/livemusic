@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-30T21:28:28.683Z",
+  "generated_at": "2026-12-01T16:01:24.744Z",
   "source_timestamp": "11/30/2026 11:38",
-  "content_hash": "bbc408e65232b993",
+  "content_hash": "0c3d012b4207eef6",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 208,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-11-30T21:27:45.342Z",
-      "last_attempt": "2026-11-30T21:27:45.342Z",
+      "last_ok": "2026-12-01T16:00:20.547Z",
+      "last_attempt": "2026-12-01T16:00:20.547Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 4,
+      "count": 17,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:27:45.609Z",
-      "last_attempt": "2026-11-30T21:27:45.609Z",
-      "error": "belle_fiore: belle_fiore no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
+      "last_ok": "2026-12-01T16:00:20.774Z",
+      "last_attempt": "2026-12-01T16:00:20.774Z",
+      "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:27:46.506Z",
-      "last_attempt": "2026-11-30T21:27:46.506Z",
+      "last_ok": "2026-12-01T16:00:21.580Z",
+      "last_attempt": "2026-12-01T16:00:21.580Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:27:47.040Z",
-      "last_attempt": "2026-11-30T21:27:47.040Z",
+      "last_ok": "2026-12-01T16:00:22.085Z",
+      "last_attempt": "2026-12-01T16:00:22.085Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:27:49.207Z",
-      "last_attempt": "2026-11-30T21:27:49.207Z",
+      "last_ok": "2026-12-01T16:00:25.218Z",
+      "last_attempt": "2026-12-01T16:00:25.218Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,39 +48,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-11-30T21:27:49.736Z",
+      "last_attempt": "2026-12-01T16:00:26.524Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:27:52.285Z",
-      "last_attempt": "2026-11-30T21:27:52.285Z",
+      "last_ok": "2026-12-01T16:00:28.669Z",
+      "last_attempt": "2026-12-01T16:00:28.669Z",
       "error": null
     },
     "craterian": {
       "ok": true,
-      "count": 12,
+      "count": 11,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:27:53.129Z",
-      "last_attempt": "2026-11-30T21:27:53.129Z",
+      "last_ok": "2026-12-01T16:00:31.183Z",
+      "last_attempt": "2026-12-01T16:00:31.183Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 14,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:28:16.526Z",
-      "last_attempt": "2026-11-30T21:28:16.526Z",
+      "last_ok": "2026-12-01T16:01:11.737Z",
+      "last_attempt": "2026-12-01T16:01:11.737Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 77,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:28:17.094Z",
-      "last_attempt": "2026-11-30T21:28:17.094Z",
+      "last_ok": "2026-12-01T16:01:12.197Z",
+      "last_attempt": "2026-12-01T16:01:12.197Z",
       "error": null
     },
     "code4": {
@@ -88,39 +88,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-29T01:14:58.479Z",
-      "last_attempt": "2026-11-30T21:28:23.152Z",
+      "last_attempt": "2026-12-01T16:01:19.126Z",
       "error": "Unexpected non-whitespace character after JSON at position 6 (line 3 column 1)"
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:28:23.943Z",
-      "last_attempt": "2026-11-30T21:28:23.943Z",
+      "last_ok": "2026-12-01T16:01:20.744Z",
+      "last_attempt": "2026-12-01T16:01:20.744Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:28:24.309Z",
-      "last_attempt": "2026-11-30T21:28:24.309Z",
+      "last_ok": "2026-12-01T16:01:21.287Z",
+      "last_attempt": "2026-12-01T16:01:21.287Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:28:24.575Z",
-      "last_attempt": "2026-11-30T21:28:24.575Z",
+      "last_ok": "2026-12-01T16:01:21.457Z",
+      "last_attempt": "2026-12-01T16:01:21.457Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
-      "count": 26,
+      "count": 24,
       "strategy": "live",
-      "last_ok": "2026-11-30T21:28:27.070Z",
-      "last_attempt": "2026-11-30T21:28:27.070Z",
+      "last_ok": "2026-12-01T16:01:23.062Z",
+      "last_attempt": "2026-12-01T16:01:23.062Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-11-30T21:28:28.508Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-23&end_date=2027-03-30"
+      "last_attempt": "2026-12-01T16:01:24.478Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-24&end_date=2027-03-31"
     }
   },
   "venues": {
@@ -461,7 +461,8 @@
       "region": "Ashland",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "tribe_ics"
       ]
     },
     "Bellview Grange": {
@@ -1308,8 +1309,7 @@
       "region": "Ashland",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt",
-        "tribe_ics"
+        "musiclist_txt"
       ]
     },
     "Growler Guys": {
@@ -3876,25 +3876,6 @@
   },
   "events": [
     {
-      "id": "a5b4534252d1b7a9",
-      "date": "2026-10-31",
-      "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Jazz Trio-Mark Hamersly, Bob Rawlings, Margaret Reno",
-      "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/10/31/jazz-trio",
-      "link_name": "",
-      "venue": "La Baguette",
-      "notes": "",
-      "event_type": "Band",
-      "source": "la_baguette",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/10/31/jazz-trio",
-      "genres": [
-        "Jazz"
-      ]
-    },
-    {
       "id": "07ecd0796f18eb51",
       "date": "2026-11-07",
       "start_raw": "1030",
@@ -4771,23 +4752,6 @@
       "genres": []
     },
     {
-      "id": "3bf1f7a06d48987e",
-      "date": "2026-11-28",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "Smiley T and the Tall Trees",
-      "genre": "",
-      "link": "https://talentclublive.com/event/smiley-t-and-the-tall-trees/",
-      "link_name": "",
-      "venue": "The Talent Club",
-      "notes": "",
-      "event_type": "Band",
-      "source": "talent_club",
-      "source_url": "https://talentclublive.com/event/smiley-t-and-the-tall-trees/",
-      "genres": []
-    },
-    {
       "id": "43059d4892164de0",
       "date": "2026-11-28",
       "start_raw": "2100",
@@ -5006,24 +4970,6 @@
       "genres": []
     },
     {
-      "id": "403e45386f798f35",
-      "date": "2026-11-30",
-      "start_raw": "1830",
-      "end_raw": "2030",
-      "musician": "The Kabbalah of Inner Peace: Eliminating Stress & Anxiety in a Troubled World",
-      "genre": "",
-      "link": "https://grizzlypeakwinery.com/event/the-kabbalah-of-inner-peace-eliminating-stress-anxiety-in-a-troubled-world/",
-      "link_name": "",
-      "venue": "Grizzly Peak Winery",
-      "notes": "Between rising antisemitism, economic uncertainty, and the daily pressures of an increasingly troubled world, finding calm, balance, and resilience matters more than ever. \nChabad of Southern Oregon i",
-      "event_type": "Band",
-      "source": "tribe_ics:grizzly_peak",
-      "source_url": "https://grizzlypeakwinery.com/event/the-kabbalah-of-inner-peace-eliminating-stress-anxiety-in-a-troubled-world/",
-      "genres": [
-        "World"
-      ]
-    },
-    {
       "id": "dc98e35a1ef2ba4b",
       "date": "2026-11-30",
       "start_raw": "1900",
@@ -5038,43 +4984,6 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
-    },
-    {
-      "id": "d87133760c04d394",
-      "date": "2026-11-30",
-      "start_raw": "1900",
-      "end_raw": "2200",
-      "end_estimated": false,
-      "musician": "HOME FREE: Coming Home for the Holidays",
-      "genre": "",
-      "link": "https://craterian.org/event/home-free-coming-home-for-the-holidays/",
-      "link_name": "",
-      "venue": "Craterian Theater",
-      "notes": "$60-$162 incl. fees",
-      "event_type": "Band",
-      "source": "craterian",
-      "source_url": "https://craterian.org/event/home-free-coming-home-for-the-holidays/",
-      "genres": []
-    },
-    {
-      "id": "882484dc3536b9a2",
-      "date": "2026-11-30",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
     },
     {
       "id": "26f06f51668e9872",
@@ -5108,6 +5017,26 @@
       "source": "sou_localist",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "5f52687f7b661b53",
+      "date": "2026-12-01",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "9bd51998922ad078",
@@ -5205,14 +5134,23 @@
       "end_raw": "1900",
       "musician": "John Johns",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-john-johns/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "John Johns utilizes his prodigious classical guitar training to blend fingerstyle guitar with his nature-centric folk style of playing. Upbeat and introspective, his songwriting is best described by f",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-john-johns/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "b47393d2710dc2be"
+        }
+      ],
+      "genres": [
+        "Folk",
+        "Classical"
+      ]
     },
     {
       "id": "b481203146e4002a",
@@ -5410,14 +5348,23 @@
       "end_raw": "1930",
       "musician": "Tin Pan Alley Cats",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-tin-pan-alley-cats/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Delightful samples of early jazz and Americana songbooks, featuring Tony Brussat on vocals & guitar and Lawrence Newcomb on clarinet. Join them for a trip back to the Golden Age of music.",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-tin-pan-alley-cats/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "59607135777f6a96"
+        }
+      ],
+      "genres": [
+        "Country",
+        "Jazz"
+      ]
     },
     {
       "id": "daee07622aa7a7c0",
@@ -5756,14 +5703,23 @@
       "end_raw": "1930",
       "musician": "Brisbane Project Duo",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-brisbane-project-duo/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Michael Ian Brisbane on Lead Guitar and Mike Pugh on Bass. It’s Blues and Texas Rock at its best!",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-brisbane-project-duo/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "9033b3ae97ffe6d2"
+        }
+      ],
+      "genres": [
+        "Blues",
+        "Rock"
+      ]
     },
     {
       "id": "b82099db34551370",
@@ -5985,14 +5941,22 @@
       "end_raw": "1900",
       "musician": "Rod Petrone",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-rod-petrone-2/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Rod’s musical repertoire is as diverse as it is impressive, encompassing a rich tapestry of international sounds from the sultry rhythms of Brazilian music to the lively strains of Latin American, the",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-rod-petrone-2/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "bce16f84f5460127"
+        }
+      ],
+      "genres": [
+        "Latin"
+      ]
     },
     {
       "id": "731f46ee6f5b9392",
@@ -6110,14 +6074,23 @@
       "end_raw": "1900",
       "musician": "Aaron Reed",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-aaron-reed/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Aaron Reed, of the Brothers Reed. Their style evokes finger picking folk singers from the 60’s and 70’s with a contemporary and boundless bluegrass edge.",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-aaron-reed/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "32d59d2e95034a94"
+        }
+      ],
+      "genres": [
+        "Bluegrass",
+        "Folk"
+      ]
     },
     {
       "id": "2bbb5860ffb9b5e1",
@@ -6460,14 +6433,22 @@
       "end_raw": "1930",
       "musician": "Dos Palomas",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-dos-palomas/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "This instrumental duo features Sean Chon on upright bass & Jason Wolverton on guitar, specializing in Bossa Nova & Early Jazz.",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-dos-palomas/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "f856ea7181ce70b7"
+        }
+      ],
+      "genres": [
+        "Jazz"
+      ]
     },
     {
       "id": "6a987c7029f197fc",
@@ -6697,14 +6678,23 @@
       "end_raw": "1900",
       "musician": "Rogue Hot Club",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-rogue-hot-club/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "The Rogue Hot Club is a musical group that performs Minor Swing and upbeat gypsy jazz tunes, known for its lively and energetic performances. The talented musicians bring a unique blend of jazz and gy",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-rogue-hot-club/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "f70b125fc6d27e82"
+        }
+      ],
+      "genres": [
+        "Jazz",
+        "Swing"
+      ]
     },
     {
       "id": "47416183055bf51d",
@@ -6858,14 +6848,24 @@
       "end_raw": "1900",
       "musician": "Lisa and Dean",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-lisa-dean-2/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "The duo features Lisa Udall on lead vocals and Dean Angermeier on keyboard & vocals. The group plays a fun, eclectic mix of pop, jazz, blues, R&B, & country.",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-lisa-dean-2/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "ae31b0856c94df8a"
+        }
+      ],
+      "genres": [
+        "Country",
+        "Blues",
+        "Jazz"
+      ]
     },
     {
       "id": "2c189f0e7a5b1f65",
@@ -6978,14 +6978,24 @@
       "end_raw": "1930",
       "musician": "Jeff Kloetzel",
       "genre": "Rhythmic Guitar",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-jeff-kloetzel-2/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Solo singer, songwriter and guitarist who has played at Belle Fiore since our beginning! Jeff’s genre is a wide range from modern folk pop to soul, country-tinged rock to Americana and simple songwrit",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-jeff-kloetzel-2/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "75627bce11e9284e"
+        }
+      ],
+      "genres": [
+        "Country",
+        "Folk",
+        "Funk / Soul"
+      ]
     },
     {
       "id": "3f672965c3a24a9a",
@@ -7230,13 +7240,19 @@
       "end_raw": "1930",
       "musician": "Blue Lightning",
       "genre": "classic rock",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-blue-lightning-2/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Cover Charge: Free for Members, $8 for Non-Members \nEstablished over 30 years ago in Ashland Oregon, Blue Lightning has evolved into a high energy dance band with tight grooves and lush vocal harmonie",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://bellefiorewine.com/event/live-music-blue-lightning-2/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "eddd88b139cdbea0"
+        }
+      ],
       "genres": [
         "Rock"
       ]
@@ -7498,6 +7514,24 @@
       ]
     },
     {
+      "id": "278b301b1840548b",
+      "date": "2026-12-20",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Pozitronics' Holiday Show",
+      "genre": "",
+      "link": "https://bellefiorewine.com/event/live-music-pozitronics-holiday-show/",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "Cover charge: Free for members, $8 for non-members. \nRing in the holidays with the Rogue Valley’s premier all-you-can dance band, consistently bringing positive vibes & upbeat tunes in classic rock, R",
+      "event_type": "Band",
+      "source": "tribe_ics:belle_fiore",
+      "source_url": "https://bellefiorewine.com/event/live-music-pozitronics-holiday-show/",
+      "genres": [
+        "Rock"
+      ]
+    },
+    {
       "id": "cfa74dadf738d1d4",
       "date": "2026-12-20",
       "start_raw": "1700",
@@ -7665,14 +7699,23 @@
       "end_raw": "1930",
       "musician": "Rick Millward",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-rick-millward/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Rick Millward is a seasoned musician and songwriter who draws inspiration from a wide range of genres, including rock, country, and Americana.",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-rick-millward/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "7cdb90c50338f66d"
+        }
+      ],
+      "genres": [
+        "Country",
+        "Rock"
+      ]
     },
     {
       "id": "c1d8d7b4cde8a8c3",
@@ -7799,14 +7842,24 @@
       "end_raw": "1900",
       "musician": "Jen Ambrose w/ Jon Galfano",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-jen-jon/",
       "link_name": "Jen Ambrose",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Dynamic duo featuring Jon Galfano on guitar, keys and vocals, and Jen Ambrose on guitar, flute and vocals. Their genres range from class rock, Blues, Jazz, and everything in between!",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-jen-jon/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "00f856c71989e3e4"
+        }
+      ],
+      "genres": [
+        "Blues",
+        "Jazz",
+        "Rock"
+      ]
     },
     {
       "id": "de874232b376d388",
@@ -7942,14 +7995,24 @@
       "end_raw": "1900",
       "musician": "The Shabby Guys",
       "genre": "",
-      "link": "",
+      "link": "https://bellefiorewine.com/event/live-music-the-shabby-guys/",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "",
+      "notes": "Wizardly four-piece instrumental band covering blues, jazz, R&B, and pop hits.",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://bellefiorewine.com/event/live-music-the-shabby-guys/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "cc818b5c5ba9f132"
+        }
+      ],
+      "genres": [
+        "Blues",
+        "Jazz",
+        "Funk / Soul"
+      ]
     },
     {
       "id": "89a2a44f725a49b3",
@@ -8642,6 +8705,23 @@
       "genres": []
     },
     {
+      "id": "49037cec13835633",
+      "date": "2027-02-03",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-9apja",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-9apja",
+      "genres": []
+    },
+    {
       "id": "cb0b0d8ca8e68b2a",
       "date": "2027-02-04",
       "start_raw": "1800",
@@ -8710,6 +8790,25 @@
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
+    },
+    {
+      "id": "5cf0f7f19da7156c",
+      "date": "2027-02-10",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-yy665",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-yy665",
+      "genres": [
+        "Country"
+      ]
     },
     {
       "id": "f952f7349b8f1379",
@@ -8855,6 +8954,23 @@
       "genres": []
     },
     {
+      "id": "84cf5108e4d4901f",
+      "date": "2027-02-17",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-7f7r4",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-7f7r4",
+      "genres": []
+    },
+    {
       "id": "5c8a4f0f5f7448af",
       "date": "2027-02-19",
       "start_raw": "1930",
@@ -8925,6 +9041,25 @@
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
+    },
+    {
+      "id": "9fd670881ba9aa9e",
+      "date": "2027-02-24",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-by7cx",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-by7cx",
+      "genres": [
+        "Country"
+      ]
     },
     {
       "id": "fb8ffcb727e6187c",
