@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-01T16:01:24.744Z",
-  "source_timestamp": "11/30/2026 11:38",
-  "content_hash": "0c3d012b4207eef6",
+  "generated_at": "2026-12-02T13:51:04.069Z",
+  "source_timestamp": "12/01/2026 12:06",
+  "content_hash": "ed51b108d3083422",
   "sources": {
     "musiclist_txt": {
       "ok": true,
-      "count": 208,
+      "count": 209,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-01T16:00:20.547Z",
-      "last_attempt": "2026-12-01T16:00:20.547Z",
+      "last_ok": "2026-12-02T13:50:16.799Z",
+      "last_attempt": "2026-12-02T13:50:16.799Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 17,
+      "count": 18,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:00:20.774Z",
-      "last_attempt": "2026-12-01T16:00:20.774Z",
+      "last_ok": "2026-12-02T13:50:17.062Z",
+      "last_attempt": "2026-12-02T13:50:17.062Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:00:21.580Z",
-      "last_attempt": "2026-12-01T16:00:21.580Z",
+      "last_ok": "2026-12-02T13:50:18.183Z",
+      "last_attempt": "2026-12-02T13:50:18.183Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
-      "count": 9,
+      "count": 12,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:00:22.085Z",
-      "last_attempt": "2026-12-01T16:00:22.085Z",
+      "last_ok": "2026-12-02T13:50:18.405Z",
+      "last_attempt": "2026-12-02T13:50:18.405Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:00:25.218Z",
-      "last_attempt": "2026-12-01T16:00:25.218Z",
+      "last_ok": "2026-12-02T13:50:23.170Z",
+      "last_attempt": "2026-12-02T13:50:23.170Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-01T16:00:26.524Z",
+      "last_attempt": "2026-12-02T13:50:23.701Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:00:28.669Z",
-      "last_attempt": "2026-12-01T16:00:28.669Z",
+      "last_ok": "2026-12-02T13:50:25.663Z",
+      "last_attempt": "2026-12-02T13:50:25.663Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:00:31.183Z",
-      "last_attempt": "2026-12-01T16:00:31.183Z",
+      "last_ok": "2026-12-02T13:50:26.335Z",
+      "last_attempt": "2026-12-02T13:50:26.335Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 14,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:01:11.737Z",
-      "last_attempt": "2026-12-01T16:01:11.737Z",
+      "last_ok": "2026-12-02T13:50:52.732Z",
+      "last_attempt": "2026-12-02T13:50:52.732Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 77,
+      "count": 79,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:01:12.197Z",
-      "last_attempt": "2026-12-01T16:01:12.197Z",
+      "last_ok": "2026-12-02T13:50:53.164Z",
+      "last_attempt": "2026-12-02T13:50:53.164Z",
       "error": null
     },
     "code4": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-11-29T01:14:58.479Z",
-      "last_attempt": "2026-12-01T16:01:19.126Z",
-      "error": "Unexpected non-whitespace character after JSON at position 6 (line 3 column 1)"
+      "ok": true,
+      "count": 9,
+      "strategy": "live",
+      "last_ok": "2026-12-02T13:50:57.569Z",
+      "last_attempt": "2026-12-02T13:50:57.569Z",
+      "error": null
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:01:20.744Z",
-      "last_attempt": "2026-12-01T16:01:20.744Z",
+      "last_ok": "2026-12-02T13:50:59.027Z",
+      "last_attempt": "2026-12-02T13:50:59.027Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:01:21.287Z",
-      "last_attempt": "2026-12-01T16:01:21.287Z",
+      "last_ok": "2026-12-02T13:50:59.401Z",
+      "last_attempt": "2026-12-02T13:50:59.401Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:01:21.457Z",
-      "last_attempt": "2026-12-01T16:01:21.457Z",
+      "last_ok": "2026-12-02T13:50:59.737Z",
+      "last_attempt": "2026-12-02T13:50:59.737Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 24,
       "strategy": "live",
-      "last_ok": "2026-12-01T16:01:23.062Z",
-      "last_attempt": "2026-12-01T16:01:23.062Z",
+      "last_ok": "2026-12-02T13:51:02.264Z",
+      "last_attempt": "2026-12-02T13:51:02.264Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-01T16:01:24.478Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-24&end_date=2027-03-31"
+      "last_attempt": "2026-12-02T13:51:03.930Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-25&end_date=2027-04-01"
     }
   },
   "venues": {
@@ -759,7 +759,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Columbia Hotel": {
@@ -3862,7 +3863,7 @@
         "talent_club"
       ]
     },
-    "Rogue Valley Mall": {
+    "SOU Main Stage Theatre": {
       "url": "https://events.sou.edu",
       "city": "Ashland",
       "notes": "",
@@ -4307,6 +4308,23 @@
       "genres": []
     },
     {
+      "id": "accae11a134b7c20",
+      "date": "2026-11-27",
+      "start_raw": "1800",
+      "end_raw": "2100",
+      "end_estimated": false,
+      "musician": "Starvation Heights",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-starvation-heights-2/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-starvation-heights-2/",
+      "genres": []
+    },
+    {
       "id": "4182399d17cfede1",
       "date": "2026-11-27",
       "start_raw": "1900",
@@ -4688,6 +4706,23 @@
       "genres": []
     },
     {
+      "id": "ff3b42b875c36fbe",
+      "date": "2026-11-28",
+      "start_raw": "1800",
+      "end_raw": "2100",
+      "end_estimated": false,
+      "musician": "Velvet Cheetah Duo",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-velvet-cheetah-duo/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-velvet-cheetah-duo/",
+      "genres": []
+    },
+    {
       "id": "5d10edc00975d2a7",
       "date": "2026-11-28",
       "start_raw": "1830",
@@ -5002,43 +5037,6 @@
       "genres": []
     },
     {
-      "id": "d02004f954fd8472",
-      "date": "2026-12-01",
-      "start_raw": "1930",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "MUSIX Concert at Rockafairy",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "Rogue Valley Mall",
-      "notes": "MUSIX is SOU’s premiere house band. Students in MUSIX (both music majors and non-majors, undergrads and grads) write, perform, and record their own work for the band. Packed with diverse array of styl",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": []
-    },
-    {
-      "id": "5f52687f7b661b53",
-      "date": "2026-12-01",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "9bd51998922ad078",
       "date": "2026-12-02",
       "start_raw": "1030",
@@ -5126,6 +5124,26 @@
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/storm-large",
       "genres": []
+    },
+    {
+      "id": "5e1f88c327d13d0c",
+      "date": "2026-12-02",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "b410229f3adbd26e",
@@ -5342,6 +5360,23 @@
       "genres": []
     },
     {
+      "id": "bd59dab362e871c3",
+      "date": "2026-12-04",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-mitchell-brothers-2/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-mitchell-brothers-2/",
+      "genres": []
+    },
+    {
       "id": "3b4064f397bec7d2",
       "date": "2026-12-04",
       "start_raw": "1730",
@@ -5383,6 +5418,22 @@
       "genres": []
     },
     {
+      "id": "9079ccdfc34f148c",
+      "date": "2026-12-04",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Cathy Bolton",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "South Stage Cellars",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "c636e5567f747575",
       "date": "2026-12-04",
       "start_raw": "1800",
@@ -5399,16 +5450,16 @@
       "genres": []
     },
     {
-      "id": "f300eef5bbb46a12",
+      "id": "7638271673dce9fb",
       "date": "2026-12-04",
       "start_raw": "1800",
       "end_raw": "2000",
-      "musician": "The Fretwells",
+      "musician": "The Fretwell's",
       "genre": "",
       "link": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
       "link_name": "",
       "venue": "Roxy Ann Winery",
-      "notes": "The Fretwells are an alt-country Americana group whose music feels instantly lived-in. Rooted in folk, country, and American roots traditions, the songs balance timeless songwriting with a fresh, cont",
+      "notes": "The Fretwell’s are an alt-country Americana group whose music feels instantly lived-in. Rooted in folk, country, and American roots traditions, the songs balance timeless songwriting with a fresh, con",
       "event_type": "Band",
       "source": "tribe_ics:roxyann",
       "source_url": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
@@ -5998,6 +6049,23 @@
       "genres": []
     },
     {
+      "id": "a985ad58fb072632",
+      "date": "2026-12-07",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-34/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-34/",
+      "genres": []
+    },
+    {
       "id": "58453e80317d145c",
       "date": "2026-12-07",
       "start_raw": "1900",
@@ -6183,6 +6251,23 @@
       "genres": [
         "Blues"
       ]
+    },
+    {
+      "id": "948beaf6fe33f733",
+      "date": "2026-12-11",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Stone and Lace",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-stone-and-lace/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-stone-and-lace/",
+      "genres": []
     },
     {
       "id": "95387830dd9d041c",
@@ -6753,6 +6838,23 @@
       "genres": []
     },
     {
+      "id": "6f321295824e78fc",
+      "date": "2026-12-14",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-35/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
+      "genres": []
+    },
+    {
       "id": "402877f0d318ac10",
       "date": "2026-12-14",
       "start_raw": "1900",
@@ -7093,6 +7195,25 @@
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/sors-a-scattered-light-in-winter",
       "genres": []
+    },
+    {
+      "id": "f3865b98b0cc413d",
+      "date": "2026-12-18",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "BeErs",
+      "genre": "",
+      "link": "https://local31pub.ai/events/beers/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "A local Ashland-area dance and rock band featuring members Skyler Squglio, Dan Popelka, Michael O’Donnell, and Larry Cable.",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/beers/",
+      "genres": [
+        "Rock"
+      ]
     },
     {
       "id": "206b6a45368dc7a9",
@@ -7588,6 +7709,23 @@
       "genres": []
     },
     {
+      "id": "c6ac93375c2d9a6a",
+      "date": "2026-12-21",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-36/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
+      "genres": []
+    },
+    {
       "id": "fa151bbf83854dcd",
       "date": "2026-12-21",
       "start_raw": "1900",
@@ -7639,6 +7777,23 @@
           "id": "6657f9c8cd48664d"
         }
       ],
+      "genres": []
+    },
+    {
+      "id": "804b0bf135308eb6",
+      "date": "2026-12-24",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Nathan Stone",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
       "genres": []
     },
     {
@@ -7836,6 +7991,24 @@
       ]
     },
     {
+      "id": "1eb299dcd5c053d7",
+      "date": "2026-12-27",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "FREE MUSIC + WINE SERIES FEATURING Velvet Cheetah",
+      "genre": "",
+      "link": "https://roxyann.com/event/free-music-wine-series-featuring-velvet-cheetah-december-27/",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "An acoustic duet serving up stripped down versions of your favorite number one hits across the decades. \nJoin us for a relaxing Sunday afternoon: listen to amazing music while sipping on some deliciou",
+      "event_type": "Band",
+      "source": "tribe_ics:roxyann",
+      "source_url": "https://roxyann.com/event/free-music-wine-series-featuring-velvet-cheetah-december-27/",
+      "genres": [
+        "Folk"
+      ]
+    },
+    {
       "id": "ecac81ad653a0984",
       "date": "2026-12-27",
       "start_raw": "1700",
@@ -7898,6 +8071,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "5b440f9d393d3941",
+      "date": "2026-12-28",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-37/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
       "genres": []
     },
     {
@@ -9079,6 +9269,64 @@
       "genres": []
     },
     {
+      "id": "aef97158f32e07be",
+      "date": "2027-02-25",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
+      "id": "6e63f9ade8371508",
+      "date": "2027-02-26",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
+      "id": "e9c9a377d681066f",
+      "date": "2027-02-27",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Chamber Music Concerts presents I Fagiolini vocal ensemble",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "In 1986 an Oxford University student group gave its first concert, with an eclectic a cappella mix of Monteverdi, Grieg, and Jazz. Forty years later, director Robert Hollingsworth and I Fagiolini cont",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical",
+        "Jazz"
+      ]
+    },
+    {
       "id": "86b841f5d3867cd5",
       "date": "2027-02-27",
       "start_raw": "1630",
@@ -9095,6 +9343,25 @@
       "source_url": "https://local31pub.ai/events/the-fluid-druids/",
       "genres": [
         "Celtic"
+      ]
+    },
+    {
+      "id": "2ceb731a59f2b79d",
+      "date": "2027-02-27",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
       ]
     },
     {
@@ -9563,6 +9830,23 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Open Mic",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "9f7d8ed73541afd4",
+      "date": "2027-04-01",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "end_estimated": false,
+      "musician": "Craig Martin",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
