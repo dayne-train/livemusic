@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-04T20:47:19.629Z",
+  "generated_at": "2026-12-05T07:41:41.448Z",
   "source_timestamp": "12/03/2026 13:47",
-  "content_hash": "6c68d47efe876d61",
+  "content_hash": "02134461bb93218f",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 182,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-04T20:46:21.846Z",
-      "last_attempt": "2026-12-04T20:46:21.846Z",
+      "last_ok": "2026-12-05T07:40:40.730Z",
+      "last_attempt": "2026-12-05T07:40:40.730Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 17,
+      "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:46:22.119Z",
-      "last_attempt": "2026-12-04T20:46:22.119Z",
+      "last_ok": "2026-12-05T07:40:41.013Z",
+      "last_attempt": "2026-12-05T07:40:41.013Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:46:23.026Z",
-      "last_attempt": "2026-12-04T20:46:23.026Z",
+      "last_ok": "2026-12-05T07:40:42.059Z",
+      "last_attempt": "2026-12-05T07:40:42.059Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 15,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:46:23.305Z",
-      "last_attempt": "2026-12-04T20:46:23.305Z",
+      "last_ok": "2026-12-05T07:40:42.568Z",
+      "last_attempt": "2026-12-05T07:40:42.568Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:46:25.532Z",
-      "last_attempt": "2026-12-04T20:46:25.532Z",
+      "last_ok": "2026-12-05T07:40:45.354Z",
+      "last_attempt": "2026-12-05T07:40:45.354Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-04T20:46:26.485Z",
+      "last_attempt": "2026-12-05T07:40:45.816Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:46:28.375Z",
-      "last_attempt": "2026-12-04T20:46:28.375Z",
+      "last_ok": "2026-12-05T07:40:48.531Z",
+      "last_attempt": "2026-12-05T07:40:48.531Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:46:30.249Z",
-      "last_attempt": "2026-12-04T20:46:30.249Z",
+      "last_ok": "2026-12-05T07:40:49.523Z",
+      "last_attempt": "2026-12-05T07:40:49.523Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:06.776Z",
-      "last_attempt": "2026-12-04T20:47:06.776Z",
+      "last_ok": "2026-12-05T07:41:27.780Z",
+      "last_attempt": "2026-12-05T07:41:27.780Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 78,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:07.033Z",
-      "last_attempt": "2026-12-04T20:47:07.033Z",
+      "last_ok": "2026-12-05T07:41:28.196Z",
+      "last_attempt": "2026-12-05T07:41:28.196Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:13.256Z",
-      "last_attempt": "2026-12-04T20:47:13.256Z",
+      "last_ok": "2026-12-05T07:41:34.856Z",
+      "last_attempt": "2026-12-05T07:41:34.856Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:14.527Z",
-      "last_attempt": "2026-12-04T20:47:14.527Z",
+      "last_ok": "2026-12-05T07:41:36.066Z",
+      "last_attempt": "2026-12-05T07:41:36.066Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:15.460Z",
-      "last_attempt": "2026-12-04T20:47:15.460Z",
+      "last_ok": "2026-12-05T07:41:37.203Z",
+      "last_attempt": "2026-12-05T07:41:37.203Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:15.878Z",
-      "last_attempt": "2026-12-04T20:47:15.878Z",
+      "last_ok": "2026-12-05T07:41:37.470Z",
+      "last_attempt": "2026-12-05T07:41:37.470Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 24,
       "strategy": "live",
-      "last_ok": "2026-12-04T20:47:18.497Z",
-      "last_attempt": "2026-12-04T20:47:18.497Z",
+      "last_ok": "2026-12-05T07:41:39.983Z",
+      "last_attempt": "2026-12-05T07:41:39.983Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-04T20:47:19.383Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-27&end_date=2027-04-03"
+      "last_attempt": "2026-12-05T07:41:41.098Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-27&end_date=2027-04-04"
     }
   },
   "venues": {
@@ -4547,25 +4547,6 @@
       "genres": []
     },
     {
-      "id": "7638271673dce9fb",
-      "date": "2026-12-04",
-      "start_raw": "1800",
-      "end_raw": "2000",
-      "musician": "The Fretwell's",
-      "genre": "",
-      "link": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
-      "link_name": "",
-      "venue": "Roxy Ann Winery",
-      "notes": "The Fretwell’s are an alt-country Americana group whose music feels instantly lived-in. Rooted in folk, country, and American roots traditions, the songs balance timeless songwriting with a fresh, con",
-      "event_type": "Band",
-      "source": "tribe_ics:roxyann",
-      "source_url": "https://roxyann.com/event/music-wine-series-featuring-jimmy-fretwell-duo-december-4/",
-      "genres": [
-        "Country",
-        "Folk"
-      ]
-    },
-    {
       "id": "9940d1409f4c172e",
       "date": "2026-12-04",
       "start_raw": "1800",
@@ -4666,26 +4647,6 @@
       "source_url": "https://local31pub.ai/events/the-elephant-2/",
       "genres": [
         "Folk"
-      ]
-    },
-    {
-      "id": "93a4149c66257aaf",
-      "date": "2026-12-04",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
       ]
     },
     {
@@ -5049,6 +5010,26 @@
       "source": "venue_ics:local31",
       "source_url": "https://local31pub.ai/events/sarcasm-festival-2/",
       "genres": []
+    },
+    {
+      "id": "8a74a4c47f2eb60a",
+      "date": "2026-12-05",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "662cf3a08c5e8349",
