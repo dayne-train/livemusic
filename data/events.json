@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-06T01:41:10.282Z",
+  "generated_at": "2026-12-06T13:26:53.389Z",
   "source_timestamp": "12/05/2026 13:42",
-  "content_hash": "5fa1fc952e4b8055",
+  "content_hash": "abc5b5c9eef50e0f",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 183,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-06T01:39:56.438Z",
-      "last_attempt": "2026-12-06T01:39:56.438Z",
+      "last_ok": "2026-12-06T13:25:54.302Z",
+      "last_attempt": "2026-12-06T13:25:54.302Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 15,
+      "count": 14,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:39:56.670Z",
-      "last_attempt": "2026-12-06T01:39:56.670Z",
+      "last_ok": "2026-12-06T13:25:54.603Z",
+      "last_attempt": "2026-12-06T13:25:54.603Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:39:57.567Z",
-      "last_attempt": "2026-12-06T01:39:57.567Z",
+      "last_ok": "2026-12-06T13:25:55.643Z",
+      "last_attempt": "2026-12-06T13:25:55.643Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
-      "count": 16,
+      "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:39:57.796Z",
-      "last_attempt": "2026-12-06T01:39:57.796Z",
+      "last_ok": "2026-12-06T13:25:55.995Z",
+      "last_attempt": "2026-12-06T13:25:55.995Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:40:01.275Z",
-      "last_attempt": "2026-12-06T01:40:01.275Z",
+      "last_ok": "2026-12-06T13:25:58.540Z",
+      "last_attempt": "2026-12-06T13:25:58.540Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-06T01:40:02.065Z",
+      "last_attempt": "2026-12-06T13:25:58.997Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:40:05.196Z",
-      "last_attempt": "2026-12-06T01:40:05.196Z",
+      "last_ok": "2026-12-06T13:26:00.719Z",
+      "last_attempt": "2026-12-06T13:26:00.719Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:40:05.836Z",
-      "last_attempt": "2026-12-06T01:40:05.836Z",
+      "last_ok": "2026-12-06T13:26:01.603Z",
+      "last_attempt": "2026-12-06T13:26:01.603Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:40:58.230Z",
-      "last_attempt": "2026-12-06T01:40:58.230Z",
+      "last_ok": "2026-12-06T13:26:42.632Z",
+      "last_attempt": "2026-12-06T13:26:42.632Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 78,
+      "count": 76,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:40:58.586Z",
-      "last_attempt": "2026-12-06T01:40:58.586Z",
+      "last_ok": "2026-12-06T13:26:43.068Z",
+      "last_attempt": "2026-12-06T13:26:43.068Z",
       "error": null
     },
     "code4": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:41:03.264Z",
-      "last_attempt": "2026-12-06T01:41:03.264Z",
+      "last_ok": "2026-12-06T13:26:47.585Z",
+      "last_attempt": "2026-12-06T13:26:47.585Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:41:04.456Z",
-      "last_attempt": "2026-12-06T01:41:04.456Z",
+      "last_ok": "2026-12-06T13:26:48.860Z",
+      "last_attempt": "2026-12-06T13:26:48.860Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:41:05.318Z",
-      "last_attempt": "2026-12-06T01:41:05.318Z",
+      "last_ok": "2026-12-06T13:26:49.022Z",
+      "last_attempt": "2026-12-06T13:26:49.022Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:41:05.575Z",
-      "last_attempt": "2026-12-06T01:41:05.575Z",
+      "last_ok": "2026-12-06T13:26:49.423Z",
+      "last_attempt": "2026-12-06T13:26:49.423Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 24,
       "strategy": "live",
-      "last_ok": "2026-12-06T01:41:08.651Z",
-      "last_attempt": "2026-12-06T01:41:08.651Z",
+      "last_ok": "2026-12-06T13:26:52.494Z",
+      "last_attempt": "2026-12-06T13:26:52.494Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-06T01:41:09.945Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-28&end_date=2027-04-04"
+      "last_attempt": "2026-12-06T13:26:53.294Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-29&end_date=2027-04-05"
     }
   },
   "venues": {
@@ -3873,6 +3873,17 @@
       "_sources": [
         "sou_localist"
       ]
+    },
+    "SOU": {
+      "url": "https://events.sou.edu",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Other",
+      "_sources": [
+        "sou_localist"
+      ]
     }
   },
   "events": [
@@ -3978,59 +3989,6 @@
       "event_type": "Band",
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/28/jim-quinby",
-      "genres": []
-    },
-    {
-      "id": "a53c628d1e426a76",
-      "date": "2026-11-28",
-      "start_raw": "1630",
-      "end_raw": "1830",
-      "end_estimated": false,
-      "musician": "The Fluid Druids",
-      "genre": "",
-      "link": "https://local31pub.ai/events/the-fluid-druids/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
-      "genres": [
-        "Celtic"
-      ]
-    },
-    {
-      "id": "ff3b42b875c36fbe",
-      "date": "2026-11-28",
-      "start_raw": "1800",
-      "end_raw": "2100",
-      "end_estimated": false,
-      "musician": "Velvet Cheetah Duo",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/live-music-w-velvet-cheetah-duo/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Band",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/live-music-w-velvet-cheetah-duo/",
-      "genres": []
-    },
-    {
-      "id": "43059d4892164de0",
-      "date": "2026-11-28",
-      "start_raw": "2100",
-      "end_raw": "2355",
-      "end_estimated": false,
-      "musician": "Templet, Thunderchud and Carousel Penny",
-      "genre": "",
-      "link": "https://local31pub.ai/events/templet-thunderchud-and-carousel-penny/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "https://www.instagram.com/templet.band ( https://www.instagram.com/templet.band ) https://www.instagram.com/thunderchud ( https://www.instagram.com/thunderchud ) https://www.instagram.com/carouselpenn",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/templet-thunderchud-and-carousel-penny/",
       "genres": []
     },
     {
@@ -4767,23 +4725,14 @@
       "end_raw": "1930",
       "musician": "Brisbane Project Duo",
       "genre": "",
-      "link": "https://bellefiorewine.com/event/live-music-brisbane-project-duo/",
+      "link": "",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "Michael Ian Brisbane on Lead Guitar and Mike Pugh on Bass. It’s Blues and Texas Rock at its best!",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-brisbane-project-duo/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "9033b3ae97ffe6d2"
-        }
-      ],
-      "genres": [
-        "Blues",
-        "Rock"
-      ]
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "b82099db34551370",
@@ -8983,6 +8932,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "f892de58ac9868ea",
+      "date": "2027-03-09",
+      "start_raw": "1930",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "SOU MUSIX Ensemble Performance",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU",
+      "notes": "MUSIX is SOU’s premiere house band. Students in MUSIX (both music majors and non-majors, undergrads and grads) write, perform, and record their own work for the band. Packed with diverse array of styl",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
       "genres": []
     },
     {
