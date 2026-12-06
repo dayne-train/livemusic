@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-06T13:26:53.389Z",
-  "source_timestamp": "12/05/2026 13:42",
-  "content_hash": "abc5b5c9eef50e0f",
+  "generated_at": "2026-12-06T22:47:25.257Z",
+  "source_timestamp": "12/06/2026 11:27",
+  "content_hash": "1038ef52c6abb91f",
   "sources": {
     "musiclist_txt": {
       "ok": true,
-      "count": 183,
+      "count": 189,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-06T13:25:54.302Z",
-      "last_attempt": "2026-12-06T13:25:54.302Z",
+      "last_ok": "2026-12-06T22:46:06.612Z",
+      "last_attempt": "2026-12-06T22:46:06.612Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 14,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:25:54.603Z",
-      "last_attempt": "2026-12-06T13:25:54.603Z",
+      "last_ok": "2026-12-06T22:46:06.901Z",
+      "last_attempt": "2026-12-06T22:46:06.901Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:25:55.643Z",
-      "last_attempt": "2026-12-06T13:25:55.643Z",
+      "last_ok": "2026-12-06T22:46:08.667Z",
+      "last_attempt": "2026-12-06T22:46:08.667Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:25:55.995Z",
-      "last_attempt": "2026-12-06T13:25:55.995Z",
+      "last_ok": "2026-12-06T22:46:09.141Z",
+      "last_attempt": "2026-12-06T22:46:09.141Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:25:58.540Z",
-      "last_attempt": "2026-12-06T13:25:58.540Z",
+      "last_ok": "2026-12-06T22:46:13.676Z",
+      "last_attempt": "2026-12-06T22:46:13.676Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-06T13:25:58.997Z",
+      "last_attempt": "2026-12-06T22:46:14.565Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:00.719Z",
-      "last_attempt": "2026-12-06T13:26:00.719Z",
+      "last_ok": "2026-12-06T22:46:16.631Z",
+      "last_attempt": "2026-12-06T22:46:16.631Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:01.603Z",
-      "last_attempt": "2026-12-06T13:26:01.603Z",
+      "last_ok": "2026-12-06T22:46:17.879Z",
+      "last_attempt": "2026-12-06T22:46:17.879Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:42.632Z",
-      "last_attempt": "2026-12-06T13:26:42.632Z",
+      "last_ok": "2026-12-06T22:47:12.625Z",
+      "last_attempt": "2026-12-06T22:47:12.625Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 76,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:43.068Z",
-      "last_attempt": "2026-12-06T13:26:43.068Z",
+      "last_ok": "2026-12-06T22:47:12.857Z",
+      "last_attempt": "2026-12-06T22:47:12.857Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:47.585Z",
-      "last_attempt": "2026-12-06T13:26:47.585Z",
+      "last_ok": "2026-12-06T22:47:19.350Z",
+      "last_attempt": "2026-12-06T22:47:19.350Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:48.860Z",
-      "last_attempt": "2026-12-06T13:26:48.860Z",
+      "last_ok": "2026-12-06T22:47:20.525Z",
+      "last_attempt": "2026-12-06T22:47:20.525Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:49.022Z",
-      "last_attempt": "2026-12-06T13:26:49.022Z",
+      "last_ok": "2026-12-06T22:47:21.691Z",
+      "last_attempt": "2026-12-06T22:47:21.691Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:49.423Z",
-      "last_attempt": "2026-12-06T13:26:49.423Z",
+      "last_ok": "2026-12-06T22:47:21.982Z",
+      "last_attempt": "2026-12-06T22:47:21.982Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
-      "count": 24,
+      "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-06T13:26:52.494Z",
-      "last_attempt": "2026-12-06T13:26:52.494Z",
+      "last_ok": "2026-12-06T22:47:23.794Z",
+      "last_attempt": "2026-12-06T22:47:23.794Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-06T13:26:53.294Z",
+      "last_attempt": "2026-12-06T22:47:25.149Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-29&end_date=2027-04-05"
     }
   },
@@ -1899,6 +1899,17 @@
         "musiclist_txt"
       ]
     },
+    "Lumina Café": {
+      "url": "https://www.lumina-cafe.com/",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Other",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
     "Luna": {
       "url": "https://www.lunacafeashland.com/events/",
       "city": "Ashland",
@@ -3554,6 +3565,17 @@
         "musiclist_txt"
       ]
     },
+    "Twin Peaks Retirement": {
+      "url": "https://twincreeksretirement.com/",
+      "city": "Central Point",
+      "notes": "",
+      "address": "",
+      "region": "Medford",
+      "type": "Other",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
     "Two Rivers Vineyard": {
       "url": "https://www.tworiversvineyard.net/",
       "city": "Grants Pass",
@@ -5144,6 +5166,22 @@
       "genres": []
     },
     {
+      "id": "59708d684d4cfb44",
+      "date": "2026-12-08",
+      "start_raw": "1500",
+      "end_raw": "1600",
+      "musician": "Grant Ruiz",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Twin Peaks Retirement",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "9f0608be78bd6ed0",
       "date": "2026-12-08",
       "start_raw": "1800",
@@ -5196,6 +5234,24 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "97fc151822e248aa",
+      "date": "2026-12-09",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Canto Sol",
+      "genre": "Latin",
+      "link": "",
+      "link_name": "",
+      "venue": "Lumina Café",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Latin"
+      ]
     },
     {
       "id": "ae4fec8049e79db8",
@@ -5271,6 +5327,22 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "205b7b48de1b6769",
+      "date": "2026-12-10",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "musician": "Guitar Society",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Paschal Winery",
+      "notes": "Grant Ruiz playing",
+      "event_type": "Jam",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "55b9e07ec8f77621",
@@ -5923,6 +5995,24 @@
       "genres": []
     },
     {
+      "id": "b33afe3119f49fd1",
+      "date": "2026-12-13",
+      "start_raw": "1530",
+      "end_raw": "1730",
+      "musician": "Canto Sol",
+      "genre": "Latin",
+      "link": "",
+      "link_name": "",
+      "venue": "Paschal Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Latin"
+      ]
+    },
+    {
       "id": "e57b739153529baa",
       "date": "2026-12-13",
       "start_raw": "1600",
@@ -6278,6 +6368,24 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "df801155c64b8283",
+      "date": "2026-12-18",
+      "start_raw": "1530",
+      "end_raw": "1730",
+      "musician": "Canto Sol",
+      "genre": "Latin",
+      "link": "",
+      "link_name": "",
+      "venue": "Lithia Artisans Market",
+      "notes": "At the Medford Armory",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Latin"
+      ]
     },
     {
       "id": "4644b213c9b27044",
@@ -6691,6 +6799,22 @@
       "link_name": "",
       "venue": "Bella Union",
       "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "2df239416280a1f4",
+      "date": "2026-12-19",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Grant Ruiz",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Liquid Lounge",
+      "notes": "with René Millán",
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
@@ -8000,6 +8124,23 @@
       "genres": []
     },
     {
+      "id": "9ec3ce29b16430b0",
+      "date": "2027-01-23",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Dave & Tim with singer Megan",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/23/dave-amp-tim-with-singer-megan",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/23/dave-amp-tim-with-singer-megan",
+      "genres": []
+    },
+    {
       "id": "2372ab8f35c0676e",
       "date": "2027-01-23",
       "start_raw": "1630",
@@ -8140,6 +8281,23 @@
       ]
     },
     {
+      "id": "81948ae9782e291a",
+      "date": "2027-01-30",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Denise Deneaux",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/30/denise-deneaux",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/30/denise-deneaux",
+      "genres": []
+    },
+    {
       "id": "9ed61d2a19c6a0d2",
       "date": "2027-01-30",
       "start_raw": "1500",
@@ -8276,6 +8434,23 @@
       "event_type": "Band",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "f13efb60be7b41e9",
+      "date": "2027-02-06",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Tres Paloma",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/6/tres-paloma",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/6/tres-paloma",
       "genres": []
     },
     {
@@ -8655,6 +8830,23 @@
       "genres": [
         "Classical"
       ]
+    },
+    {
+      "id": "76da163abb5086ae",
+      "date": "2027-02-27",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Tim & Dave with Jenika",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/27/tim-amp-dave-with-jenika",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/27/tim-amp-dave-with-jenika",
+      "genres": []
     },
     {
       "id": "e9c9a377d681066f",
