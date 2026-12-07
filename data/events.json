@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-07T08:02:58.751Z",
+  "generated_at": "2026-12-07T21:51:31.904Z",
   "source_timestamp": "12/06/2026 11:27",
-  "content_hash": "42e8e4a8c20f6881",
+  "content_hash": "79b3481fa205789f",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 189,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-07T08:01:36.597Z",
-      "last_attempt": "2026-12-07T08:01:36.597Z",
+      "last_ok": "2026-12-07T21:50:19.673Z",
+      "last_attempt": "2026-12-07T21:50:19.673Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 10,
+      "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:01:36.890Z",
-      "last_attempt": "2026-12-07T08:01:36.890Z",
-      "error": "grizzly_peak: grizzly_peak no VEVENT in response; roxyann: The operation was aborted due to timeout; travel_ashland: travel_ashland HTTP 403"
+      "last_ok": "2026-12-07T21:50:19.978Z",
+      "last_attempt": "2026-12-07T21:50:19.978Z",
+      "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:01.892Z",
-      "last_attempt": "2026-12-07T08:02:01.892Z",
+      "last_ok": "2026-12-07T21:50:20.881Z",
+      "last_attempt": "2026-12-07T21:50:20.881Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:02.241Z",
-      "last_attempt": "2026-12-07T08:02:02.241Z",
+      "last_ok": "2026-12-07T21:50:21.217Z",
+      "last_attempt": "2026-12-07T21:50:21.217Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:04.856Z",
-      "last_attempt": "2026-12-07T08:02:04.856Z",
+      "last_ok": "2026-12-07T21:50:23.674Z",
+      "last_attempt": "2026-12-07T21:50:23.674Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-07T08:02:05.376Z",
+      "last_attempt": "2026-12-07T21:50:24.541Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:07.579Z",
-      "last_attempt": "2026-12-07T08:02:07.579Z",
+      "last_ok": "2026-12-07T21:50:26.443Z",
+      "last_attempt": "2026-12-07T21:50:26.443Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:08.482Z",
-      "last_attempt": "2026-12-07T08:02:08.482Z",
+      "last_ok": "2026-12-07T21:50:27.807Z",
+      "last_attempt": "2026-12-07T21:50:27.807Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:47.482Z",
-      "last_attempt": "2026-12-07T08:02:47.482Z",
+      "last_ok": "2026-12-07T21:51:22.369Z",
+      "last_attempt": "2026-12-07T21:51:22.369Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 74,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:47.877Z",
-      "last_attempt": "2026-12-07T08:02:47.877Z",
+      "last_ok": "2026-12-07T21:51:22.629Z",
+      "last_attempt": "2026-12-07T21:51:22.629Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:53.184Z",
-      "last_attempt": "2026-12-07T08:02:53.184Z",
+      "last_ok": "2026-12-07T21:51:26.648Z",
+      "last_attempt": "2026-12-07T21:51:26.648Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 2,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:54.288Z",
-      "last_attempt": "2026-12-07T08:02:54.288Z",
+      "last_ok": "2026-12-07T21:51:27.700Z",
+      "last_attempt": "2026-12-07T21:51:27.700Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:54.558Z",
-      "last_attempt": "2026-12-07T08:02:54.558Z",
+      "last_ok": "2026-12-07T21:51:28.269Z",
+      "last_attempt": "2026-12-07T21:51:28.269Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:54.949Z",
-      "last_attempt": "2026-12-07T08:02:54.949Z",
+      "last_ok": "2026-12-07T21:51:28.533Z",
+      "last_attempt": "2026-12-07T21:51:28.533Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-07T08:02:57.614Z",
-      "last_attempt": "2026-12-07T08:02:57.614Z",
+      "last_ok": "2026-12-07T21:51:30.433Z",
+      "last_attempt": "2026-12-07T21:51:30.433Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-07T08:02:58.609Z",
+      "last_attempt": "2026-12-07T21:51:31.754Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-30&end_date=2027-04-06"
     }
   },
@@ -2711,7 +2711,8 @@
       "region": "Medford",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "tribe_ics"
       ]
     },
     "Ruby's Restaurant": {
@@ -5975,14 +5976,22 @@
       "end_raw": "1800",
       "musician": "Jared Gutridge",
       "genre": "",
-      "link": "",
+      "link": "https://roxyann.com/event/music-wine-series-featuring-jared-gutridge-december-13/",
       "link_name": "",
       "venue": "Roxy Ann Winery",
-      "notes": "",
+      "notes": "Rogue Valley based duo of acoustic singer/songwriters. The songwriting chops and musicality of Jared Gutridge and the guitar skills and harmonies of Adrien Wright have fused into a potent partnership ",
       "event_type": "Solo",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://roxyann.com/event/music-wine-series-featuring-jared-gutridge-december-13/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "652482e4d817b973"
+        }
+      ],
+      "genres": [
+        "Folk"
+      ]
     },
     {
       "id": "9f411b8af004fdb8",
@@ -6939,6 +6948,26 @@
       "genres": []
     },
     {
+      "id": "72c7b5d4d48195cb",
+      "date": "2026-12-20",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "FREE MUSIC + WINE SERIES FEATURING Cathy Bolton",
+      "genre": "",
+      "link": "https://roxyann.com/event/free-music-wine-series-featuring-cathy-bolton-december-20/",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "International Recording and Performing Artist with an easy listening style that crosses Folk with Country, light Pop with a little blues, and Irish folk flavor. \nJoin us for a relaxing Sunday afternoo",
+      "event_type": "Band",
+      "source": "tribe_ics:roxyann",
+      "source_url": "https://roxyann.com/event/free-music-wine-series-featuring-cathy-bolton-december-20/",
+      "genres": [
+        "Country",
+        "Blues",
+        "Folk"
+      ]
+    },
+    {
       "id": "4e64be2956fb1e27",
       "date": "2026-12-20",
       "start_raw": "1700",
@@ -7358,6 +7387,24 @@
       "source_url": null,
       "genres": [
         "Jazz"
+      ]
+    },
+    {
+      "id": "1eb299dcd5c053d7",
+      "date": "2026-12-27",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "FREE MUSIC + WINE SERIES FEATURING Velvet Cheetah",
+      "genre": "",
+      "link": "https://roxyann.com/event/free-music-wine-series-featuring-velvet-cheetah-december-27/",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "An acoustic duet serving up stripped down versions of your favorite number one hits across the decades. \nJoin us for a relaxing Sunday afternoon: listen to amazing music while sipping on some deliciou",
+      "event_type": "Band",
+      "source": "tribe_ics:roxyann",
+      "source_url": "https://roxyann.com/event/free-music-wine-series-featuring-velvet-cheetah-december-27/",
+      "genres": [
+        "Folk"
       ]
     },
     {
