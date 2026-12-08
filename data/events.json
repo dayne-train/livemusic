@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-07T21:51:31.904Z",
+  "generated_at": "2026-12-08T10:54:53.092Z",
   "source_timestamp": "12/06/2026 11:27",
-  "content_hash": "79b3481fa205789f",
+  "content_hash": "a7bbbbb2730016fd",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 189,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-07T21:50:19.673Z",
-      "last_attempt": "2026-12-07T21:50:19.673Z",
+      "last_ok": "2026-12-08T10:53:50.530Z",
+      "last_attempt": "2026-12-08T10:53:50.530Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:50:19.978Z",
-      "last_attempt": "2026-12-07T21:50:19.978Z",
+      "last_ok": "2026-12-08T10:53:50.819Z",
+      "last_attempt": "2026-12-08T10:53:50.819Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:50:20.881Z",
-      "last_attempt": "2026-12-07T21:50:20.881Z",
+      "last_ok": "2026-12-08T10:53:51.692Z",
+      "last_attempt": "2026-12-08T10:53:51.692Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:50:21.217Z",
-      "last_attempt": "2026-12-07T21:50:21.217Z",
+      "last_ok": "2026-12-08T10:53:52.086Z",
+      "last_attempt": "2026-12-08T10:53:52.086Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:50:23.674Z",
-      "last_attempt": "2026-12-07T21:50:23.674Z",
+      "last_ok": "2026-12-08T10:53:54.433Z",
+      "last_attempt": "2026-12-08T10:53:54.433Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-07T21:50:24.541Z",
+      "last_attempt": "2026-12-08T10:53:54.948Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
-      "count": 5,
+      "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:50:26.443Z",
-      "last_attempt": "2026-12-07T21:50:26.443Z",
+      "last_ok": "2026-12-08T10:53:57.163Z",
+      "last_attempt": "2026-12-08T10:53:57.163Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:50:27.807Z",
-      "last_attempt": "2026-12-07T21:50:27.807Z",
+      "last_ok": "2026-12-08T10:53:58.035Z",
+      "last_attempt": "2026-12-08T10:53:58.035Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:22.369Z",
-      "last_attempt": "2026-12-07T21:51:22.369Z",
+      "last_ok": "2026-12-08T10:54:39.283Z",
+      "last_attempt": "2026-12-08T10:54:39.283Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 74,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:22.629Z",
-      "last_attempt": "2026-12-07T21:51:22.629Z",
+      "last_ok": "2026-12-08T10:54:39.584Z",
+      "last_attempt": "2026-12-08T10:54:39.584Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:26.648Z",
-      "last_attempt": "2026-12-07T21:51:26.648Z",
+      "last_ok": "2026-12-08T10:54:43.484Z",
+      "last_attempt": "2026-12-08T10:54:43.484Z",
       "error": null
     },
     "armory": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:27.700Z",
-      "last_attempt": "2026-12-07T21:51:27.700Z",
+      "last_ok": "2026-12-08T10:54:44.759Z",
+      "last_attempt": "2026-12-08T10:54:44.759Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:28.269Z",
-      "last_attempt": "2026-12-07T21:51:28.269Z",
+      "last_ok": "2026-12-08T10:54:45.225Z",
+      "last_attempt": "2026-12-08T10:54:45.225Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:28.533Z",
-      "last_attempt": "2026-12-07T21:51:28.533Z",
+      "last_ok": "2026-12-08T10:54:45.457Z",
+      "last_attempt": "2026-12-08T10:54:45.457Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-07T21:51:30.433Z",
-      "last_attempt": "2026-12-07T21:51:30.433Z",
+      "last_ok": "2026-12-08T10:54:47.580Z",
+      "last_attempt": "2026-12-08T10:54:47.580Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-07T21:51:31.754Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-11-30&end_date=2027-04-06"
+      "last_attempt": "2026-12-08T10:54:52.883Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-01&end_date=2027-04-07"
     }
   },
   "venues": {
@@ -3910,23 +3910,6 @@
   },
   "events": [
     {
-      "id": "07ecd0796f18eb51",
-      "date": "2026-11-07",
-      "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Jim Quinby and Julia Roupp",
-      "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/7/jim-quinby-and-julia-roupp",
-      "link_name": "",
-      "venue": "La Baguette",
-      "notes": "",
-      "event_type": "Band",
-      "source": "la_baguette",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/7/jim-quinby-and-julia-roupp",
-      "genres": []
-    },
-    {
       "id": "a2a816287a25a64d",
       "date": "2026-11-11",
       "start_raw": "1030",
@@ -5087,26 +5070,6 @@
       "genres": []
     },
     {
-      "id": "cb736b50def16757",
-      "date": "2026-12-07",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "59708d684d4cfb44",
       "date": "2026-12-08",
       "start_raw": "1500",
@@ -5137,6 +5100,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "99f5f001c94f7536",
+      "date": "2026-12-08",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "a34c6d56344c98e7",
@@ -7908,6 +7891,23 @@
       ]
     },
     {
+      "id": "8cad22e0f2ac2ba0",
+      "date": "2027-01-13",
+      "start_raw": "2000",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Destroy All! Humans, dont fear the end, Once Stars Die, I Can't Help Myself",
+      "genre": "",
+      "link": "https://rockafairy.betterworld.org/events/jan13",
+      "link_name": "",
+      "venue": "Rockafairy",
+      "notes": "",
+      "event_type": "Band",
+      "source": "rockafairy",
+      "source_url": "https://rockafairy.betterworld.org/events/jan13",
+      "genres": []
+    },
+    {
       "id": "c3eea8717063e62b",
       "date": "2027-01-14",
       "start_raw": "1800",
@@ -8749,6 +8749,23 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/the-mavericks-and-friends",
+      "genres": []
+    },
+    {
+      "id": "e33a31c54008a4e5",
+      "date": "2027-02-25",
+      "start_raw": "1900",
+      "end_raw": "2300",
+      "end_estimated": false,
+      "musician": "Whitey Morgan and The 78's",
+      "genre": "",
+      "link": "https://www.ticketweb.com/event/whitey-morgan-the-78s-the-historic-ashland-armory-tickets/15086193?theme=jmx",
+      "link_name": "",
+      "venue": "Ashland Armory",
+      "notes": "Tickets only $25. Doors 7:00 PM. All Ages",
+      "event_type": "Band",
+      "source": "armory",
+      "source_url": "https://www.liveatthearmory.com/calendar-of-events/2027/2/25/whitey-morgan-and-the-78s",
       "genres": []
     },
     {
