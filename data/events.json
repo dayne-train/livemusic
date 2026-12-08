@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:54:53.092Z",
+  "generated_at": "2026-12-08T23:31:36.858Z",
   "source_timestamp": "12/06/2026 11:27",
   "content_hash": "a7bbbbb2730016fd",
   "sources": {
@@ -7,40 +7,40 @@
       "ok": true,
       "count": 189,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-08T10:53:50.530Z",
-      "last_attempt": "2026-12-08T10:53:50.530Z",
+      "last_ok": "2026-12-08T23:30:35.414Z",
+      "last_attempt": "2026-12-08T23:30:35.414Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:53:50.819Z",
-      "last_attempt": "2026-12-08T10:53:50.819Z",
+      "last_ok": "2026-12-08T23:30:35.664Z",
+      "last_attempt": "2026-12-08T23:30:35.664Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:53:51.692Z",
-      "last_attempt": "2026-12-08T10:53:51.692Z",
+      "last_ok": "2026-12-08T23:30:36.516Z",
+      "last_attempt": "2026-12-08T23:30:36.516Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:53:52.086Z",
-      "last_attempt": "2026-12-08T10:53:52.086Z",
+      "last_ok": "2026-12-08T23:30:37.116Z",
+      "last_attempt": "2026-12-08T23:30:37.116Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:53:54.433Z",
-      "last_attempt": "2026-12-08T10:53:54.433Z",
+      "last_ok": "2026-12-08T23:30:39.360Z",
+      "last_attempt": "2026-12-08T23:30:39.360Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-08T10:53:54.948Z",
+      "last_attempt": "2026-12-08T23:30:40.476Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:53:57.163Z",
-      "last_attempt": "2026-12-08T10:53:57.163Z",
+      "last_ok": "2026-12-08T23:30:40.664Z",
+      "last_attempt": "2026-12-08T23:30:40.664Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:53:58.035Z",
-      "last_attempt": "2026-12-08T10:53:58.035Z",
+      "last_ok": "2026-12-08T23:30:41.485Z",
+      "last_attempt": "2026-12-08T23:30:41.485Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:39.283Z",
-      "last_attempt": "2026-12-08T10:54:39.283Z",
+      "last_ok": "2026-12-08T23:31:24.529Z",
+      "last_attempt": "2026-12-08T23:31:24.529Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 74,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:39.584Z",
-      "last_attempt": "2026-12-08T10:54:39.584Z",
+      "last_ok": "2026-12-08T23:31:24.832Z",
+      "last_attempt": "2026-12-08T23:31:24.832Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:43.484Z",
-      "last_attempt": "2026-12-08T10:54:43.484Z",
+      "last_ok": "2026-12-08T23:31:31.679Z",
+      "last_attempt": "2026-12-08T23:31:31.679Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:44.759Z",
-      "last_attempt": "2026-12-08T10:54:44.759Z",
+      "last_ok": "2026-12-08T23:31:32.826Z",
+      "last_attempt": "2026-12-08T23:31:32.826Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:45.225Z",
-      "last_attempt": "2026-12-08T10:54:45.225Z",
+      "last_ok": "2026-12-08T23:31:33.322Z",
+      "last_attempt": "2026-12-08T23:31:33.322Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:45.457Z",
-      "last_attempt": "2026-12-08T10:54:45.457Z",
+      "last_ok": "2026-12-08T23:31:33.559Z",
+      "last_attempt": "2026-12-08T23:31:33.559Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-08T10:54:47.580Z",
-      "last_attempt": "2026-12-08T10:54:47.580Z",
+      "last_ok": "2026-12-08T23:31:35.341Z",
+      "last_attempt": "2026-12-08T23:31:35.341Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-08T10:54:52.883Z",
+      "last_attempt": "2026-12-08T23:31:36.701Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-01&end_date=2027-04-07"
     }
   },
