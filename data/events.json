@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-08T23:31:36.858Z",
+  "generated_at": "2026-12-09T11:15:36.646Z",
   "source_timestamp": "12/06/2026 11:27",
-  "content_hash": "a7bbbbb2730016fd",
+  "content_hash": "ec23cd4b53e8e380",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 189,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-08T23:30:35.414Z",
-      "last_attempt": "2026-12-08T23:30:35.414Z",
+      "last_ok": "2026-12-09T11:14:30.885Z",
+      "last_attempt": "2026-12-09T11:14:30.885Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:30:35.664Z",
-      "last_attempt": "2026-12-08T23:30:35.664Z",
+      "last_ok": "2026-12-09T11:14:31.117Z",
+      "last_attempt": "2026-12-09T11:14:31.117Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
-      "count": 5,
+      "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:30:36.516Z",
-      "last_attempt": "2026-12-08T23:30:36.516Z",
+      "last_ok": "2026-12-09T11:14:31.979Z",
+      "last_attempt": "2026-12-09T11:14:31.979Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:30:37.116Z",
-      "last_attempt": "2026-12-08T23:30:37.116Z",
+      "last_ok": "2026-12-09T11:14:32.280Z",
+      "last_attempt": "2026-12-09T11:14:32.280Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:30:39.360Z",
-      "last_attempt": "2026-12-08T23:30:39.360Z",
+      "last_ok": "2026-12-09T11:14:35.815Z",
+      "last_attempt": "2026-12-09T11:14:35.815Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-08T23:30:40.476Z",
+      "last_attempt": "2026-12-09T11:14:36.259Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:30:40.664Z",
-      "last_attempt": "2026-12-08T23:30:40.664Z",
+      "last_ok": "2026-12-09T11:14:38.444Z",
+      "last_attempt": "2026-12-09T11:14:38.444Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:30:41.485Z",
-      "last_attempt": "2026-12-08T23:30:41.485Z",
+      "last_ok": "2026-12-09T11:14:39.374Z",
+      "last_attempt": "2026-12-09T11:14:39.374Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:24.529Z",
-      "last_attempt": "2026-12-08T23:31:24.529Z",
+      "last_ok": "2026-12-09T11:15:25.369Z",
+      "last_attempt": "2026-12-09T11:15:25.369Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 74,
+      "count": 75,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:24.832Z",
-      "last_attempt": "2026-12-08T23:31:24.832Z",
+      "last_ok": "2026-12-09T11:15:25.824Z",
+      "last_attempt": "2026-12-09T11:15:25.824Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:31.679Z",
-      "last_attempt": "2026-12-08T23:31:31.679Z",
+      "last_ok": "2026-12-09T11:15:30.109Z",
+      "last_attempt": "2026-12-09T11:15:30.109Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:32.826Z",
-      "last_attempt": "2026-12-08T23:31:32.826Z",
+      "last_ok": "2026-12-09T11:15:31.566Z",
+      "last_attempt": "2026-12-09T11:15:31.566Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:33.322Z",
-      "last_attempt": "2026-12-08T23:31:33.322Z",
+      "last_ok": "2026-12-09T11:15:32.036Z",
+      "last_attempt": "2026-12-09T11:15:32.036Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:33.559Z",
-      "last_attempt": "2026-12-08T23:31:33.559Z",
+      "last_ok": "2026-12-09T11:15:32.300Z",
+      "last_attempt": "2026-12-09T11:15:32.300Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-08T23:31:35.341Z",
-      "last_attempt": "2026-12-08T23:31:35.341Z",
+      "last_ok": "2026-12-09T11:15:34.572Z",
+      "last_attempt": "2026-12-09T11:15:34.572Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-08T23:31:36.701Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-01&end_date=2027-04-07"
+      "last_attempt": "2026-12-09T11:15:36.386Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-02&end_date=2027-04-08"
     }
   },
   "venues": {
@@ -5102,26 +5102,6 @@
       "genres": []
     },
     {
-      "id": "99f5f001c94f7536",
-      "date": "2026-12-08",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "a34c6d56344c98e7",
       "date": "2026-12-09",
       "start_raw": "1030",
@@ -5208,6 +5188,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "0791cf2ef9fd4ad2",
+      "date": "2026-12-09",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "9327e2f573b76e7a",
@@ -6483,6 +6483,23 @@
       "genres": []
     },
     {
+      "id": "e5f662d6c9b9d68e",
+      "date": "2026-12-18",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Boot Juice (Night 1)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/boot-juice-night-1/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/boot-juice-night-1/",
+      "genres": []
+    },
+    {
       "id": "f3865b98b0cc413d",
       "date": "2026-12-18",
       "start_raw": "2100",
@@ -6742,6 +6759,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "fe0c02dc8ce8263d",
+      "date": "2026-12-19",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Boot Juice (Night 2)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/boot-juice-night-2/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/boot-juice-night-2/",
       "genres": []
     },
     {
@@ -9570,6 +9604,25 @@
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/bruce-cockburn",
       "genres": []
+    },
+    {
+      "id": "86e04d83b0727594",
+      "date": "2027-04-08",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "end_estimated": false,
+      "musician": "Sage Meadows Country Band",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": [
+        "Country"
+      ]
     },
     {
       "id": "c01b9707d2a42613",

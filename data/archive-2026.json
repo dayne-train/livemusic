@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2603,
+  "event_count": 2606,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -1472,6 +1472,17 @@
       "address": "",
       "region": "GrantsPass",
       "type": "Bar",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
+    "Twin Peaks Retirement": {
+      "url": "https://twincreeksretirement.com/",
+      "city": "Central Point",
+      "notes": "",
+      "address": "",
+      "region": "Medford",
+      "type": "Other",
       "_sources": [
         "musiclist_txt"
       ]
@@ -44442,6 +44453,58 @@
     {
       "id": "cb736b50def16757",
       "date": "2026-12-07",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
+    },
+    {
+      "id": "59708d684d4cfb44",
+      "date": "2026-12-08",
+      "start_raw": "1500",
+      "end_raw": "1600",
+      "musician": "Grant Ruiz",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Twin Peaks Retirement",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "9f0608be78bd6ed0",
+      "date": "2026-12-08",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Phillip Reed",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "99f5f001c94f7536",
+      "date": "2026-12-08",
       "start_raw": "2100",
       "end_raw": "2300",
       "end_estimated": true,
