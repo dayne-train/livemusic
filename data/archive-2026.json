@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2606,
+  "event_count": 2611,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -741,6 +741,17 @@
       "address": "",
       "region": "Medford",
       "type": "Winery",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
+    "Lumina Café": {
+      "url": "https://www.lumina-cafe.com/",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Other",
       "_sources": [
         "musiclist_txt"
       ]
@@ -44521,6 +44532,88 @@
         "Bluegrass",
         "Celtic"
       ]
+    },
+    {
+      "id": "a34c6d56344c98e7",
+      "date": "2026-12-09",
+      "start_raw": "1030",
+      "end_raw": "1300",
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "genres": []
+    },
+    {
+      "id": "97fc151822e248aa",
+      "date": "2026-12-09",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Canto Sol",
+      "genre": "Latin",
+      "link": "",
+      "link_name": "",
+      "venue": "Lumina Café",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Latin"
+      ]
+    },
+    {
+      "id": "c588aa5ed2e4cfc0",
+      "date": "2026-12-09",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "830ff83936463d1d",
+      "date": "2026-12-09",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Bim Jeam & The Sadness",
+      "genre": "",
+      "link": "",
+      "link_name": "Bim Jeam and the Sadness",
+      "venue": "Weekend Beer Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "ae4fec8049e79db8",
+      "date": "2026-12-09",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Jean & John Mazzei",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "South Stage Cellars",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     }
   ]
 }

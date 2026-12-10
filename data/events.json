@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-10T02:58:22.791Z",
+  "generated_at": "2026-12-10T19:39:18.428Z",
   "source_timestamp": "12/06/2026 11:27",
-  "content_hash": "12d98c8f71478c4d",
+  "content_hash": "93bba12b51854563",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 189,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-10T02:57:33.608Z",
-      "last_attempt": "2026-12-10T02:57:33.608Z",
+      "last_ok": "2026-12-10T19:38:10.491Z",
+      "last_attempt": "2026-12-10T19:38:10.491Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:57:33.815Z",
-      "last_attempt": "2026-12-10T02:57:33.815Z",
+      "last_ok": "2026-12-10T19:38:11.302Z",
+      "last_attempt": "2026-12-10T19:38:11.302Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:57:34.938Z",
-      "last_attempt": "2026-12-10T02:57:34.938Z",
+      "last_ok": "2026-12-10T19:38:12.287Z",
+      "last_attempt": "2026-12-10T19:38:12.287Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:57:35.181Z",
-      "last_attempt": "2026-12-10T02:57:35.181Z",
+      "last_ok": "2026-12-10T19:38:12.730Z",
+      "last_attempt": "2026-12-10T19:38:12.730Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:57:38.386Z",
-      "last_attempt": "2026-12-10T02:57:38.386Z",
+      "last_ok": "2026-12-10T19:38:17.148Z",
+      "last_attempt": "2026-12-10T19:38:17.148Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-11-07T14:53:05.563Z",
-      "last_attempt": "2026-12-10T02:57:38.836Z",
+      "last_attempt": "2026-12-10T19:38:18.653Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:57:40.769Z",
-      "last_attempt": "2026-12-10T02:57:40.769Z",
+      "last_ok": "2026-12-10T19:38:18.833Z",
+      "last_attempt": "2026-12-10T19:38:18.833Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:57:41.302Z",
-      "last_attempt": "2026-12-10T02:57:41.302Z",
+      "last_ok": "2026-12-10T19:38:20.619Z",
+      "last_attempt": "2026-12-10T19:38:20.619Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 13,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:10.467Z",
-      "last_attempt": "2026-12-10T02:58:10.467Z",
+      "last_ok": "2026-12-10T19:39:01.165Z",
+      "last_attempt": "2026-12-10T19:39:01.165Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 75,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:10.851Z",
-      "last_attempt": "2026-12-10T02:58:10.851Z",
+      "last_ok": "2026-12-10T19:39:01.443Z",
+      "last_attempt": "2026-12-10T19:39:01.443Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:15.121Z",
-      "last_attempt": "2026-12-10T02:58:15.121Z",
+      "last_ok": "2026-12-10T19:39:08.167Z",
+      "last_attempt": "2026-12-10T19:39:08.167Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:16.280Z",
-      "last_attempt": "2026-12-10T02:58:16.280Z",
+      "last_ok": "2026-12-10T19:39:11.547Z",
+      "last_attempt": "2026-12-10T19:39:11.547Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:17.633Z",
-      "last_attempt": "2026-12-10T02:58:17.633Z",
+      "last_ok": "2026-12-10T19:39:13.227Z",
+      "last_attempt": "2026-12-10T19:39:13.227Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:17.953Z",
-      "last_attempt": "2026-12-10T02:58:17.953Z",
+      "last_ok": "2026-12-10T19:39:13.485Z",
+      "last_attempt": "2026-12-10T19:39:13.485Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-10T02:58:21.380Z",
-      "last_attempt": "2026-12-10T02:58:21.380Z",
+      "last_ok": "2026-12-10T19:39:16.200Z",
+      "last_attempt": "2026-12-10T19:39:16.200Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-10T02:58:22.638Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-02&end_date=2027-04-08"
+      "last_attempt": "2026-12-10T19:39:17.788Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-03&end_date=2027-04-09"
     }
   },
   "venues": {
@@ -8290,17 +8290,17 @@
       "genres": []
     },
     {
-      "id": "9ed61d2a19c6a0d2",
+      "id": "185fc55da3bde3a4",
       "date": "2027-01-30",
       "start_raw": "1500",
       "end_raw": "1700",
       "end_estimated": false,
-      "musician": "Chamber Music Concerts presents the Aris Quartett",
+      "musician": "Chamber Music Concerts presents the Dudok Quartet Amsterdam",
       "genre": "",
       "link": "",
       "link_name": "",
       "venue": "SOU Music Recital Hall",
-      "notes": "Expressive, dynamic, spectacular — the Aris Quartet has been at home on international stages for more than a decade. Founded in Frankfurt am Main in 2009, the musicians have performed in venues includ",
+      "notes": "“The Dudok Quartet Amsterdam was quite simply revelatory. The players’ persistent delicacy, the freshly thought out balances between instrumental lines, the communication of music so familiar as somet",
       "event_type": "Band",
       "source": "sou_localist",
       "source_url": null,
