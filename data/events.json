@@ -1,126 +1,126 @@
 {
-  "generated_at": "2026-12-11T10:13:20.574Z",
+  "generated_at": "2026-12-12T05:52:21.980Z",
   "source_timestamp": "12/10/2026 14:27",
-  "content_hash": "8d01bee9f2c6697c",
+  "content_hash": "44d9a9376738ac47",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 176,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-11T10:12:16.404Z",
-      "last_attempt": "2026-12-11T10:12:16.404Z",
+      "last_ok": "2026-12-12T05:51:14.586Z",
+      "last_attempt": "2026-12-12T05:51:14.586Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 12,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:16.615Z",
-      "last_attempt": "2026-12-11T10:12:16.615Z",
+      "last_ok": "2026-12-12T05:51:14.910Z",
+      "last_attempt": "2026-12-12T05:51:14.910Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 10,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:21.305Z",
-      "last_attempt": "2026-12-11T10:12:21.305Z",
+      "last_ok": "2026-12-12T05:51:19.295Z",
+      "last_attempt": "2026-12-12T05:51:19.295Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:21.607Z",
-      "last_attempt": "2026-12-11T10:12:21.607Z",
+      "last_ok": "2026-12-12T05:51:19.880Z",
+      "last_attempt": "2026-12-12T05:51:19.880Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:24.699Z",
-      "last_attempt": "2026-12-11T10:12:24.699Z",
+      "last_ok": "2026-12-12T05:51:22.967Z",
+      "last_attempt": "2026-12-12T05:51:22.967Z",
       "error": null
     },
     "mt_ashland": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:25.197Z",
-      "last_attempt": "2026-12-11T10:12:25.197Z",
+      "last_ok": "2026-12-12T05:51:23.435Z",
+      "last_attempt": "2026-12-12T05:51:23.435Z",
       "error": null
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:28.778Z",
-      "last_attempt": "2026-12-11T10:12:28.778Z",
+      "last_ok": "2026-12-12T05:51:26.233Z",
+      "last_attempt": "2026-12-12T05:51:26.233Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:12:29.299Z",
-      "last_attempt": "2026-12-11T10:12:29.299Z",
+      "last_ok": "2026-12-12T05:51:26.908Z",
+      "last_attempt": "2026-12-12T05:51:26.908Z",
       "error": null
     },
     "holly": {
       "ok": true,
-      "count": 13,
+      "count": 12,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:07.607Z",
-      "last_attempt": "2026-12-11T10:13:07.607Z",
+      "last_ok": "2026-12-12T05:52:08.748Z",
+      "last_attempt": "2026-12-12T05:52:08.748Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 75,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:07.868Z",
-      "last_attempt": "2026-12-11T10:13:07.868Z",
+      "last_ok": "2026-12-12T05:52:09.004Z",
+      "last_attempt": "2026-12-12T05:52:09.004Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:14.291Z",
-      "last_attempt": "2026-12-11T10:13:14.291Z",
+      "last_ok": "2026-12-12T05:52:15.819Z",
+      "last_attempt": "2026-12-12T05:52:15.819Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:15.446Z",
-      "last_attempt": "2026-12-11T10:13:15.446Z",
+      "last_ok": "2026-12-12T05:52:17.101Z",
+      "last_attempt": "2026-12-12T05:52:17.101Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:15.571Z",
-      "last_attempt": "2026-12-11T10:13:15.571Z",
+      "last_ok": "2026-12-12T05:52:17.586Z",
+      "last_attempt": "2026-12-12T05:52:17.586Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:15.968Z",
-      "last_attempt": "2026-12-11T10:13:15.968Z",
+      "last_ok": "2026-12-12T05:52:17.899Z",
+      "last_attempt": "2026-12-12T05:52:17.899Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 28,
       "strategy": "live",
-      "last_ok": "2026-12-11T10:13:19.512Z",
-      "last_attempt": "2026-12-11T10:13:19.512Z",
+      "last_ok": "2026-12-12T05:52:20.464Z",
+      "last_attempt": "2026-12-12T05:52:20.464Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-11T10:13:20.465Z",
+      "last_attempt": "2026-12-12T05:52:21.766Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-04&end_date=2027-04-10"
     }
   },
@@ -4773,23 +4773,6 @@
       "genres": []
     },
     {
-      "id": "90e4b718b65cd493",
-      "date": "2026-12-11",
-      "start_raw": "1930",
-      "end_raw": "2130",
-      "end_estimated": true,
-      "musician": "Garrison Keillor",
-      "genre": "",
-      "link": "https://hollytheatre.ticketspice.com/garrison-keillor",
-      "link_name": "",
-      "venue": "Holly Theater",
-      "notes": "Doors 6:30 PM",
-      "event_type": "Band",
-      "source": "holly",
-      "source_url": "https://hollytheatre.ticketspice.com/garrison-keillor",
-      "genres": []
-    },
-    {
       "id": "46a4c5a331389844",
       "date": "2026-12-11",
       "start_raw": "2000",
@@ -4816,7 +4799,7 @@
       "link": "https://theroguetheatre.ticketspice.com/pablo-cruise-live-26",
       "link_name": "",
       "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
+      "notes": "",
       "event_type": "Band",
       "source": "rogue_theatre",
       "source_url": "https://theroguetheatre.ticketspice.com/pablo-cruise-live-26",
@@ -4839,26 +4822,6 @@
       "source_url": "https://local31pub.ai/events/the-collection-2/",
       "genres": [
         "Rock"
-      ]
-    },
-    {
-      "id": "c2ecf9ffccab49e8",
-      "date": "2026-12-11",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
       ]
     },
     {
@@ -5189,6 +5152,26 @@
         "Punk / Metal",
         "Rock",
         "Pop"
+      ]
+    },
+    {
+      "id": "214db3b42c07f984",
+      "date": "2026-12-12",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
       ]
     },
     {
