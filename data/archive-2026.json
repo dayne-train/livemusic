@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2680,
+  "event_count": 2683,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -210,8 +210,7 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt",
-        "code4"
+        "musiclist_txt"
       ]
     },
     "Common Block Brewing": {
@@ -45760,6 +45759,57 @@
       "event_type": "Band",
       "source": "talent_club",
       "source_url": "https://talentclublive.com/event/erik-koskinen-with-special-guest-jon-neufeld/",
+      "genres": []
+    },
+    {
+      "id": "9cac2131b2f5ff5d",
+      "date": "2026-12-14",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Bluegrass Jam",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Jam",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Bluegrass"
+      ]
+    },
+    {
+      "id": "6f321295824e78fc",
+      "date": "2026-12-14",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-35/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
+      "genres": []
+    },
+    {
+      "id": "402877f0d318ac10",
+      "date": "2026-12-14",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Paul Schmeling Quartet",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Martino's Upstairs",
+      "notes": "Instrumentation is sax, bass, guitar and a female singer",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     }
   ]
