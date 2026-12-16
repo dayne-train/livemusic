@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2683,
+  "event_count": 2686,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -210,7 +210,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Common Block Brewing": {
@@ -45807,6 +45808,57 @@
       "link_name": "",
       "venue": "Martino's Upstairs",
       "notes": "Instrumentation is sax, bass, guitar and a female singer",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "59068cb3e692f2fb",
+      "date": "2026-12-15",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Taurus Moon",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "92432b2187b0428a",
+      "date": "2026-12-15",
+      "start_raw": "1900",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Nutcracker: Symphony of Lights",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "Grand Kyiv returns to OCA for The Nutcracker!\n\n \n\nThe Nutcracker: Symphony of Lights brings the beloved holiday classic to life through classical ballet, Tchaikovsky’s iconic music, dazzling illuminat",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
+      "id": "c7e633884b5e9ee2",
+      "date": "2026-12-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Live Music",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Annex Dance Studio",
+      "notes": "Luna Tango with live music",
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
