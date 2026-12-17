@@ -1,126 +1,126 @@
 {
-  "generated_at": "2026-12-16T23:02:47.429Z",
+  "generated_at": "2026-12-17T05:48:47.729Z",
   "source_timestamp": "12/13/2026 13:27",
-  "content_hash": "33fa37930d088a0a",
+  "content_hash": "51be0a39db820a3f",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 198,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-16T23:01:47.171Z",
-      "last_attempt": "2026-12-16T23:01:47.171Z",
+      "last_ok": "2026-12-17T05:47:47.067Z",
+      "last_attempt": "2026-12-17T05:47:47.067Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:01:47.316Z",
-      "last_attempt": "2026-12-16T23:01:47.316Z",
+      "last_ok": "2026-12-17T05:47:47.229Z",
+      "last_attempt": "2026-12-17T05:47:47.229Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:01:48.775Z",
-      "last_attempt": "2026-12-16T23:01:48.775Z",
+      "last_ok": "2026-12-17T05:47:48.614Z",
+      "last_attempt": "2026-12-17T05:47:48.614Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:01:49.048Z",
-      "last_attempt": "2026-12-16T23:01:49.048Z",
+      "last_ok": "2026-12-17T05:47:48.910Z",
+      "last_attempt": "2026-12-17T05:47:48.910Z",
       "error": null
     },
     "ashland_city": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "strategy": "live",
+      "strategy": null,
       "last_ok": "2026-12-16T23:01:52.389Z",
-      "last_attempt": "2026-12-16T23:01:52.389Z",
-      "error": null
+      "last_attempt": "2026-12-17T05:47:52.993Z",
+      "error": "fetch failed"
     },
     "mt_ashland": {
       "ok": false,
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-16T23:01:52.779Z",
+      "last_attempt": "2026-12-17T05:48:03.482Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:01:56.609Z",
-      "last_attempt": "2026-12-16T23:01:56.609Z",
+      "last_ok": "2026-12-17T05:48:06.029Z",
+      "last_attempt": "2026-12-17T05:48:06.029Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:01:57.812Z",
-      "last_attempt": "2026-12-16T23:01:57.812Z",
+      "last_ok": "2026-12-17T05:48:06.859Z",
+      "last_attempt": "2026-12-17T05:48:06.859Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 12,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:34.148Z",
-      "last_attempt": "2026-12-16T23:02:34.148Z",
+      "last_ok": "2026-12-17T05:48:36.035Z",
+      "last_attempt": "2026-12-17T05:48:36.035Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 70,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:34.407Z",
-      "last_attempt": "2026-12-16T23:02:34.407Z",
+      "last_ok": "2026-12-17T05:48:36.453Z",
+      "last_attempt": "2026-12-17T05:48:36.453Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:41.201Z",
-      "last_attempt": "2026-12-16T23:02:41.201Z",
+      "last_ok": "2026-12-17T05:48:42.114Z",
+      "last_attempt": "2026-12-17T05:48:42.114Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:42.346Z",
-      "last_attempt": "2026-12-16T23:02:42.346Z",
+      "last_ok": "2026-12-17T05:48:43.385Z",
+      "last_attempt": "2026-12-17T05:48:43.385Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:43.506Z",
-      "last_attempt": "2026-12-16T23:02:43.506Z",
+      "last_ok": "2026-12-17T05:48:43.800Z",
+      "last_attempt": "2026-12-17T05:48:43.800Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:43.679Z",
-      "last_attempt": "2026-12-16T23:02:43.679Z",
+      "last_ok": "2026-12-17T05:48:43.909Z",
+      "last_attempt": "2026-12-17T05:48:43.909Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 29,
       "strategy": "live",
-      "last_ok": "2026-12-16T23:02:45.784Z",
-      "last_attempt": "2026-12-16T23:02:45.784Z",
+      "last_ok": "2026-12-17T05:48:46.408Z",
+      "last_attempt": "2026-12-17T05:48:46.408Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-16T23:02:47.216Z",
+      "last_attempt": "2026-12-17T05:48:47.631Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-09&end_date=2027-04-15"
     }
   },
@@ -5335,26 +5335,6 @@
       "genres": []
     },
     {
-      "id": "605677a2c1102570",
-      "date": "2026-12-16",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "00434dc50ca18a3f",
       "date": "2026-12-17",
       "start_raw": "1700",
@@ -5467,6 +5447,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "b84235ffa7bab9c8",
+      "date": "2026-12-17",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "df801155c64b8283",
@@ -7474,14 +7474,14 @@
       "id": "8cad22e0f2ac2ba0",
       "date": "2027-01-13",
       "start_raw": "2000",
-      "end_raw": "2330",
-      "end_estimated": false,
+      "end_raw": "2300",
+      "end_estimated": true,
       "musician": "Destroy All! Humans, dont fear the end, Once Stars Die, I Can't Help Myself",
       "genre": "",
       "link": "https://rockafairy.betterworld.org/events/jan13",
       "link_name": "",
       "venue": "Rockafairy",
-      "notes": "$12 Advance / $15 Day Of Show. Doors 7:00PM, Music 8:00PM. All ages",
+      "notes": "",
       "event_type": "Band",
       "source": "rockafairy",
       "source_url": "https://rockafairy.betterworld.org/events/jan13",
