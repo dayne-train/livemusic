@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2686,
+  "event_count": 2691,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -72,12 +72,11 @@
       "url": "https://www.liveatthearmory.com/",
       "city": "Ashland",
       "notes": "",
-      "address": "208 Oak St, Ashland OR",
+      "address": "",
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt",
-        "armory"
+        "musiclist_txt"
       ]
     },
     "Bayer Family Estate": {
@@ -210,8 +209,7 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt",
-        "code4"
+        "musiclist_txt"
       ]
     },
     "Common Block Brewing": {
@@ -608,8 +606,7 @@
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt",
-        "la_baguette"
+        "musiclist_txt"
       ]
     },
     "La Boveda Labs": {
@@ -715,12 +712,11 @@
       "url": "https://local31pub.ai/",
       "city": "Ashland",
       "notes": "",
-      "address": "31 Water St, Ashland OR",
+      "address": "",
       "region": "Ashland",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt",
-        "venue_ics"
+        "musiclist_txt"
       ]
     },
     "Local Vines Wine Bar": {
@@ -44604,13 +44600,13 @@
       "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "link": "",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "source_url": null,
       "genres": []
     },
     {
@@ -45213,13 +45209,13 @@
       "end_raw": "1300",
       "musician": "Nina & The Notes",
       "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
+      "link": "",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
+      "source_url": null,
       "genres": []
     },
     {
@@ -45859,6 +45855,86 @@
       "link_name": "",
       "venue": "The Annex Dance Studio",
       "notes": "Luna Tango with live music",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "7aeefd155e885196",
+      "date": "2026-12-16",
+      "start_raw": "1030",
+      "end_raw": "1300",
+      "musician": "House Band",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "75e2ddb8c5ada143",
+      "date": "2026-12-16",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "75f3d5c6a968b129",
+      "date": "2026-12-16",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Velvet Cheeta",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Somar Family Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "03c0070a8405a082",
+      "date": "2026-12-16",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Phillip Reed",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Weekend Beer Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "13e10bf5f926419b",
+      "date": "2026-12-16",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Nick Garrett-Powell",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "South Stage Cellars",
+      "notes": "$5",
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
