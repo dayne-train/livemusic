@@ -72,11 +72,12 @@
       "url": "https://www.liveatthearmory.com/",
       "city": "Ashland",
       "notes": "",
-      "address": "",
+      "address": "208 Oak St, Ashland OR",
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "armory"
       ]
     },
     "Bayer Family Estate": {
@@ -209,7 +210,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Common Block Brewing": {
@@ -606,7 +608,8 @@
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "la_baguette"
       ]
     },
     "La Boveda Labs": {
@@ -712,11 +715,12 @@
       "url": "https://local31pub.ai/",
       "city": "Ashland",
       "notes": "",
-      "address": "",
+      "address": "31 Water St, Ashland OR",
       "region": "Ashland",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "venue_ics"
       ]
     },
     "Local Vines Wine Bar": {
@@ -44600,13 +44604,13 @@
       "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
       "genres": []
     },
     {
@@ -45209,13 +45213,13 @@
       "end_raw": "1300",
       "musician": "Nina & The Notes",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
       "genres": []
     },
     {
@@ -45867,13 +45871,13 @@
       "end_raw": "1300",
       "musician": "House Band",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
       "genres": []
     },
     {

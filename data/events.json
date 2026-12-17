@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-17T15:02:57.951Z",
+  "generated_at": "2026-12-17T20:33:20.672Z",
   "source_timestamp": "12/13/2026 13:27",
-  "content_hash": "3261353088d322fa",
+  "content_hash": "946b6cd2ab2842da",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 198,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-17T15:02:44.331Z",
-      "last_attempt": "2026-12-17T15:02:44.331Z",
+      "last_ok": "2026-12-17T20:33:00.960Z",
+      "last_attempt": "2026-12-17T20:33:00.960Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:44.541Z",
-      "last_attempt": "2026-12-17T15:02:44.541Z",
+      "last_ok": "2026-12-17T20:33:01.183Z",
+      "last_attempt": "2026-12-17T20:33:01.183Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
@@ -24,23 +24,23 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-17T05:47:48.614Z",
-      "last_attempt": "2026-12-17T15:02:46.360Z",
+      "last_attempt": "2026-12-17T20:33:02.571Z",
       "error": "page missing event blocks"
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:46.645Z",
-      "last_attempt": "2026-12-17T15:02:46.645Z",
+      "last_ok": "2026-12-17T20:33:02.848Z",
+      "last_attempt": "2026-12-17T20:33:02.848Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:50.230Z",
-      "last_attempt": "2026-12-17T15:02:50.230Z",
+      "last_ok": "2026-12-17T20:33:05.610Z",
+      "last_attempt": "2026-12-17T20:33:05.610Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,15 +48,15 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-17T15:02:50.772Z",
+      "last_attempt": "2026-12-17T20:33:06.142Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:54.045Z",
-      "last_attempt": "2026-12-17T15:02:54.045Z",
+      "last_ok": "2026-12-17T20:33:10.877Z",
+      "last_attempt": "2026-12-17T20:33:10.877Z",
       "error": null
     },
     "craterian": {
@@ -64,47 +64,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-17T05:48:06.859Z",
-      "last_attempt": "2026-12-17T15:02:55.430Z",
+      "last_attempt": "2026-12-17T20:33:11.444Z",
       "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-10"
     },
     "holly": {
       "ok": true,
       "count": 12,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:55.495Z",
-      "last_attempt": "2026-12-17T15:02:55.495Z",
+      "last_ok": "2026-12-17T20:33:11.962Z",
+      "last_attempt": "2026-12-17T20:33:11.962Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 47,
+      "count": 70,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:55.838Z",
-      "last_attempt": "2026-12-17T15:02:55.838Z",
-      "error": "local31: local31 no VEVENT in response"
+      "last_ok": "2026-12-17T20:33:12.396Z",
+      "last_attempt": "2026-12-17T20:33:12.396Z",
+      "error": null
     },
     "code4": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-17T05:48:42.114Z",
-      "last_attempt": "2026-12-17T15:02:56.581Z",
-      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-10"
+      "ok": true,
+      "count": 5,
+      "strategy": "live",
+      "last_ok": "2026-12-17T20:33:16.872Z",
+      "last_attempt": "2026-12-17T20:33:16.872Z",
+      "error": null
     },
     "armory": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-17T05:48:43.385Z",
-      "last_attempt": "2026-12-17T15:02:56.744Z",
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 4,
+      "strategy": "live",
+      "last_ok": "2026-12-17T20:33:18.400Z",
+      "last_attempt": "2026-12-17T20:33:18.400Z",
+      "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-17T15:02:57.013Z",
-      "last_attempt": "2026-12-17T15:02:57.013Z",
+      "last_ok": "2026-12-17T20:33:18.812Z",
+      "last_attempt": "2026-12-17T20:33:18.812Z",
       "error": null
     },
     "rogue_theatre": {
@@ -112,23 +112,23 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-17T05:48:43.909Z",
-      "last_attempt": "2026-12-17T15:02:57.234Z",
+      "last_attempt": "2026-12-17T20:33:19.173Z",
       "error": "no show cards found"
     },
     "la_baguette": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-17T05:48:46.408Z",
-      "last_attempt": "2026-12-17T15:02:57.422Z",
-      "error": "HTTP 429 for november-2026"
+      "ok": true,
+      "count": 29,
+      "strategy": "live",
+      "last_ok": "2026-12-17T20:33:19.549Z",
+      "last_attempt": "2026-12-17T20:33:19.549Z",
+      "error": null
     },
     "ashland_news": {
       "ok": false,
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-17T15:02:57.666Z",
+      "last_attempt": "2026-12-17T20:33:20.524Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-10&end_date=2027-04-16"
     }
   },
@@ -324,11 +324,12 @@
       "url": "https://www.liveatthearmory.com/",
       "city": "Ashland",
       "notes": "",
-      "address": "",
+      "address": "208 Oak St, Ashland OR",
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "armory"
       ]
     },
     "Ashland Art Works": {
@@ -758,7 +759,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Columbia Hotel": {
@@ -1683,7 +1685,8 @@
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "la_baguette"
       ]
     },
     "La Boveda Labs": {
@@ -1833,11 +1836,12 @@
       "url": "https://local31pub.ai/",
       "city": "Ashland",
       "notes": "",
-      "address": "",
+      "address": "31 Water St, Ashland OR",
       "region": "Ashland",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "venue_ics"
       ]
     },
     "Local Vines Wine Bar": {
@@ -3884,19 +3888,131 @@
   },
   "events": [
     {
+      "id": "4896101dd1dfcc01",
+      "date": "2026-11-18",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd",
+      "genres": [
+        "Country"
+      ]
+    },
+    {
+      "id": "70169d56abe5e13e",
+      "date": "2026-11-21",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Paul Jenny and Tom Freeman",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/21/paul-jenny-and-tom-freeman",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/21/paul-jenny-and-tom-freeman",
+      "genres": []
+    },
+    {
+      "id": "35eef7958b2d93a6",
+      "date": "2026-11-25",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-zjncd",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-zjncd",
+      "genres": []
+    },
+    {
+      "id": "d262bbe53499b012",
+      "date": "2026-11-28",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Jim Quinby",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/28/jim-quinby",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/28/jim-quinby",
+      "genres": []
+    },
+    {
+      "id": "c434c90b28cf1ceb",
+      "date": "2026-12-02",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-wl7gc",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-wl7gc",
+      "genres": [
+        "Country"
+      ]
+    },
+    {
+      "id": "68f8e91c0f793816",
+      "date": "2026-12-05",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Baguette ala Bossa",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/5/baguette-ala-bossa",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/5/baguette-ala-bossa",
+      "genres": []
+    },
+    {
       "id": "a34c6d56344c98e7",
       "date": "2026-12-09",
       "start_raw": "1030",
       "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "40c2fdf80eb04615"
+        }
+      ],
       "genres": []
     },
     {
@@ -4202,6 +4318,23 @@
       "genres": []
     },
     {
+      "id": "948beaf6fe33f733",
+      "date": "2026-12-11",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Stone and Lace",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-stone-and-lace/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-stone-and-lace/",
+      "genres": []
+    },
+    {
       "id": "95387830dd9d041c",
       "date": "2026-12-11",
       "start_raw": "1730",
@@ -4426,20 +4559,43 @@
       "genres": []
     },
     {
+      "id": "83b40a3440deaa62",
+      "date": "2026-12-11",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "The Collection",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-collection-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Original rock-n-roll featuring the talents of Chris von Chamier and Paul Deller. Always tasty! https://www.youtube.com/channel/UCeBBUDgyp-CoCkuzJ-M9PZg/videos ( https://www.youtube.com/channel/UCeBBUD",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-collection-2/",
+      "genres": [
+        "Rock"
+      ]
+    },
+    {
       "id": "85ce794d0ae5ca9d",
       "date": "2026-12-12",
       "start_raw": "1030",
       "end_raw": "1300",
       "musician": "Nina & The Notes",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
       "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "add8dd4350cb775c"
+        },
         {
           "source": "musiclist_txt",
           "id": "1e82fead37ca3b6b"
@@ -4478,6 +4634,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "3a5e145beae5cbdd",
+      "date": "2026-12-12",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "a5f8c1899cdcda4d",
@@ -4702,6 +4877,27 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "6349f8b7e70f671d",
+      "date": "2026-12-12",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "Bad BBQ, Bite the Nail and Jimb",
+      "genre": "",
+      "link": "https://local31pub.ai/events/bad-bbq-bite-the-nail-and-jimb/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Home of Bad BBQ ( https://badbbq.band/ ) GOOD TIMES. GREAT TUNES. BAD BBQ! Southern Oregon’s High Octane Pop-Punk & Alt Rock Cover Band. Bad BBQ delivers crowd-pleasing live shows packed with nostalgi",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/bad-bbq-bite-the-nail-and-jimb/",
+      "genres": [
+        "Punk / Metal",
+        "Rock",
+        "Pop"
+      ]
     },
     {
       "id": "20340e1a395c95c6",
@@ -4955,6 +5151,23 @@
       ]
     },
     {
+      "id": "6f321295824e78fc",
+      "date": "2026-12-14",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-35/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
+      "genres": []
+    },
+    {
       "id": "402877f0d318ac10",
       "date": "2026-12-14",
       "start_raw": "1900",
@@ -5009,13 +5222,19 @@
       "end_raw": "1300",
       "musician": "House Band",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "0c25a7cb07bc3545"
+        }
+      ],
       "genres": []
     },
     {
@@ -5195,6 +5414,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "b84235ffa7bab9c8",
+      "date": "2026-12-17",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "df801155c64b8283",
@@ -5506,13 +5745,19 @@
       "end_raw": "1300",
       "musician": "Iryna K",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "f26d6b0b67436f08"
+        }
+      ],
       "genres": []
     },
     {
@@ -5578,6 +5823,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "ff1e8aa8ddf31aa4",
+      "date": "2026-12-19",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "b09781d6458e5038",
@@ -5732,6 +5996,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "c7ac32215cbfc75c",
+      "date": "2026-12-19",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": false,
+      "musician": "Eight Dollar Mountain",
+      "genre": "",
+      "link": "https://local31pub.ai/events/eight-dollar-mountain-3/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Eight Dollar Mountain is getting back on the train and heading to Local 31 Pub! Southern Oregon’s own Eight Dollar Mountain has been delivering their high-energy take on bluegrass for over 15 years to",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/eight-dollar-mountain-3/",
+      "genres": [
+        "Bluegrass"
+      ]
     },
     {
       "id": "1a47fa45245cce50",
@@ -6058,6 +6341,23 @@
       "genres": []
     },
     {
+      "id": "c6ac93375c2d9a6a",
+      "date": "2026-12-21",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-36/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
+      "genres": []
+    },
+    {
       "id": "fa151bbf83854dcd",
       "date": "2026-12-21",
       "start_raw": "1900",
@@ -6096,13 +6396,19 @@
       "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-57wkx",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-57wkx",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "6657f9c8cd48664d"
+        }
+      ],
       "genres": []
     },
     {
@@ -6135,6 +6441,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "804b0bf135308eb6",
+      "date": "2026-12-24",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Nathan Stone",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
       "genres": []
     },
     {
@@ -6216,6 +6539,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "e9ce9ff916b146c3",
+      "date": "2026-12-26",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "5de4e556f41ef7cd",
@@ -6492,6 +6834,23 @@
       "genres": []
     },
     {
+      "id": "5b440f9d393d3941",
+      "date": "2026-12-28",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-37/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
+      "genres": []
+    },
+    {
       "id": "add72b358df0a9a4",
       "date": "2026-12-28",
       "start_raw": "1800",
@@ -6546,13 +6905,19 @@
       "end_raw": "1300",
       "musician": "House Band",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-w9mjb",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-w9mjb",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "290958a16c1f8b67"
+        }
+      ],
       "genres": []
     },
     {
@@ -6616,6 +6981,23 @@
       "genres": []
     },
     {
+      "id": "8a1ff477a400b7d7",
+      "date": "2026-12-31",
+      "start_raw": "2000",
+      "end_raw": "2359",
+      "end_estimated": false,
+      "musician": "NYE 2027 at the Armory!",
+      "genre": "",
+      "link": "https://www.liveatthearmory.com/calendar-of-events/2026/12/31/nye-2027-at-the-armory",
+      "link_name": "",
+      "venue": "Ashland Armory",
+      "notes": "Doors at 8:00 PM / tickets $30. Doors at 8:00 PM / tickets $30. All Ages Welcome; Full Bar for 21+",
+      "event_type": "Band",
+      "source": "armory",
+      "source_url": "https://www.liveatthearmory.com/calendar-of-events/2026/12/31/nye-2027-at-the-armory",
+      "genres": []
+    },
+    {
       "id": "940bdbf8d8dae46c",
       "date": "2026-12-31",
       "start_raw": "2030",
@@ -6651,6 +7033,25 @@
       ]
     },
     {
+      "id": "e484297f81f84af6",
+      "date": "2027-01-02",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "a1a91ebf3fbe981d",
       "date": "2027-01-02",
       "start_raw": "1700",
@@ -6665,6 +7066,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "63b702abf60e2805",
+      "date": "2027-01-02",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "BeErs",
+      "genre": "",
+      "link": "https://local31pub.ai/events/beers/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "A local Ashland-area dance and rock band featuring members Skyler Squglio, Dan Popelka, Michael O’Donnell, and Larry Cable.",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/beers/",
+      "genres": [
+        "Rock"
+      ]
     },
     {
       "id": "3d39aae9b58a3727",
@@ -6719,6 +7139,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "ed48b7e255a24f02",
+      "date": "2027-01-06",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-mxees",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-mxees",
       "genres": []
     },
     {
@@ -6792,6 +7229,42 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "d753ed610d05338d",
+      "date": "2027-01-09",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Petet Anestos",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/9/petet-ansetts",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/9/petet-ansetts",
+      "genres": []
+    },
+    {
+      "id": "12216ae08fadc193",
+      "date": "2027-01-09",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "834e801d7983d814",
@@ -6893,17 +7366,36 @@
       "genres": []
     },
     {
+      "id": "e58ceb809195832f",
+      "date": "2027-01-13",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-djjla",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-djjla",
+      "genres": [
+        "Country"
+      ]
+    },
+    {
       "id": "8cad22e0f2ac2ba0",
       "date": "2027-01-13",
       "start_raw": "2000",
-      "end_raw": "2330",
-      "end_estimated": false,
+      "end_raw": "2300",
+      "end_estimated": true,
       "musician": "Destroy All! Humans, dont fear the end, Once Stars Die, I Can't Help Myself",
       "genre": "",
       "link": "https://rockafairy.betterworld.org/events/jan13",
       "link_name": "",
       "venue": "Rockafairy",
-      "notes": "$12 Advance / $15 Day Of Show. Doors 7:00PM, Music 8:00PM. All ages",
+      "notes": "",
       "event_type": "Band",
       "source": "rockafairy",
       "source_url": "https://rockafairy.betterworld.org/events/jan13",
@@ -6976,6 +7468,42 @@
       "source": "sou_localist",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "e361267a335c994b",
+      "date": "2027-01-16",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Clementine",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/16/clementine",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/16/clementine",
+      "genres": []
+    },
+    {
+      "id": "9d2780bc230b7e2f",
+      "date": "2027-01-16",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "bbe2c04b7db7f19f",
@@ -7062,20 +7590,62 @@
       "genres": []
     },
     {
+      "id": "210284efd0a57ecc",
+      "date": "2027-01-20",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-j4ett",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-j4ett",
+      "genres": []
+    },
+    {
       "id": "1005919846892d7a",
       "date": "2027-01-23",
       "start_raw": "1030",
       "end_raw": "1230",
       "musician": "Dave Miller Trio",
       "genre": "",
-      "link": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/23/dave-amp-tim-with-singer-megan",
       "link_name": "",
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/23/dave-amp-tim-with-singer-megan",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "6b16f20dd9a846da"
+        }
+      ],
       "genres": []
+    },
+    {
+      "id": "2372ab8f35c0676e",
+      "date": "2027-01-23",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "b05f3ba179150152",
@@ -7160,6 +7730,25 @@
       "genres": []
     },
     {
+      "id": "60e75e7cab9a6705",
+      "date": "2027-01-27",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-7y7bg",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-7y7bg",
+      "genres": [
+        "Country"
+      ]
+    },
+    {
       "id": "7f445f0f5908f230",
       "date": "2027-01-28",
       "start_raw": "1800",
@@ -7195,6 +7784,23 @@
       ]
     },
     {
+      "id": "81948ae9782e291a",
+      "date": "2027-01-30",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Denise Deneaux",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/30/denise-deneaux",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/30/denise-deneaux",
+      "genres": []
+    },
+    {
       "id": "185fc55da3bde3a4",
       "date": "2027-01-30",
       "start_raw": "1500",
@@ -7211,6 +7817,25 @@
       "source_url": null,
       "genres": [
         "Classical"
+      ]
+    },
+    {
+      "id": "c90975b4114b87b2",
+      "date": "2027-01-30",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
       ]
     },
     {
@@ -7280,6 +7905,23 @@
       "genres": []
     },
     {
+      "id": "49037cec13835633",
+      "date": "2027-02-03",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-9apja",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-9apja",
+      "genres": []
+    },
+    {
       "id": "cb0b0d8ca8e68b2a",
       "date": "2027-02-04",
       "start_raw": "1800",
@@ -7295,6 +7937,42 @@
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
+    },
+    {
+      "id": "f13efb60be7b41e9",
+      "date": "2027-02-06",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Tres Paloma",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/6/tres-paloma",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/6/tres-paloma",
+      "genres": []
+    },
+    {
+      "id": "727a2b536302b635",
+      "date": "2027-02-06",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "5371576e53d0ba34",
@@ -7345,6 +8023,25 @@
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
+    },
+    {
+      "id": "5cf0f7f19da7156c",
+      "date": "2027-02-10",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-yy665",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-yy665",
+      "genres": [
+        "Country"
+      ]
     },
     {
       "id": "f952f7349b8f1379",
@@ -7398,6 +8095,42 @@
       "source_url": null,
       "genres": [
         "Classical"
+      ]
+    },
+    {
+      "id": "8969fc63226c4e23",
+      "date": "2027-02-13",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Love Songs",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/13/love-songs",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/13/love-songs",
+      "genres": []
+    },
+    {
+      "id": "0f14315d23e14d0e",
+      "date": "2027-02-13",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
       ]
     },
     {
@@ -7486,6 +8219,23 @@
       "genres": []
     },
     {
+      "id": "84cf5108e4d4901f",
+      "date": "2027-02-17",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-7f7r4",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-7f7r4",
+      "genres": []
+    },
+    {
       "id": "db1e392c03b179cf",
       "date": "2027-02-18",
       "start_raw": "1530",
@@ -7537,6 +8287,25 @@
       ]
     },
     {
+      "id": "e1d19cd59ce8626c",
+      "date": "2027-02-20",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "011a5b62aacd3083",
       "date": "2027-02-21",
       "start_raw": "1700",
@@ -7571,6 +8340,25 @@
       "genres": []
     },
     {
+      "id": "9fd670881ba9aa9e",
+      "date": "2027-02-24",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-by7cx",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-by7cx",
+      "genres": [
+        "Country"
+      ]
+    },
+    {
       "id": "fb8ffcb727e6187c",
       "date": "2027-02-24",
       "start_raw": "1930",
@@ -7585,6 +8373,23 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/the-mavericks-and-friends",
+      "genres": []
+    },
+    {
+      "id": "e33a31c54008a4e5",
+      "date": "2027-02-25",
+      "start_raw": "1900",
+      "end_raw": "2300",
+      "end_estimated": false,
+      "musician": "Whitey Morgan and The 78's",
+      "genre": "",
+      "link": "https://www.ticketweb.com/event/whitey-morgan-the-78s-the-historic-ashland-armory-tickets/15086193?theme=jmx",
+      "link_name": "",
+      "venue": "Ashland Armory",
+      "notes": "Tickets only $25. Doors 7:00 PM. All Ages",
+      "event_type": "Band",
+      "source": "armory",
+      "source_url": "https://www.liveatthearmory.com/calendar-of-events/2027/2/25/whitey-morgan-and-the-78s",
       "genres": []
     },
     {
@@ -7607,6 +8412,23 @@
       ]
     },
     {
+      "id": "a12ecab95192708d",
+      "date": "2027-02-26",
+      "start_raw": "1930",
+      "end_raw": "2359",
+      "end_estimated": false,
+      "musician": "High Step Society & MarchFourth",
+      "genre": "",
+      "link": "https://www.liveatthearmory.com/calendar-of-events/2027/2/26/high-step-society-marchfourth",
+      "link_name": "",
+      "venue": "Ashland Armory",
+      "notes": "$35 advance / $40 day of show. Doors at 7:00 PM / Show at 8:00 PM. All Ages Welcome; Full Bar for 21+",
+      "event_type": "Band",
+      "source": "armory",
+      "source_url": "https://www.liveatthearmory.com/calendar-of-events/2027/2/26/high-step-society-marchfourth",
+      "genres": []
+    },
+    {
       "id": "6e63f9ade8371508",
       "date": "2027-02-26",
       "start_raw": "2000",
@@ -7626,6 +8448,23 @@
       ]
     },
     {
+      "id": "008df6e93352b940",
+      "date": "2027-02-27",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Dane Miller Trio with Jenika",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/27/tim-amp-dave-with-jenika",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/27/tim-amp-dave-with-jenika",
+      "genres": []
+    },
+    {
       "id": "e9c9a377d681066f",
       "date": "2027-02-27",
       "start_raw": "1500",
@@ -7643,6 +8482,25 @@
       "genres": [
         "Classical",
         "Jazz"
+      ]
+    },
+    {
+      "id": "86b841f5d3867cd5",
+      "date": "2027-02-27",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
       ]
     },
     {
@@ -7696,6 +8554,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "e003d27e3fd64431",
+      "date": "2027-03-03",
+      "start_raw": "1900",
+      "end_raw": "2300",
+      "end_estimated": false,
+      "musician": "Dirtwire: Zodiac Tour",
+      "genre": "",
+      "link": "https://www.tixr.com/e/215175",
+      "link_name": "",
+      "venue": "Ashland Armory",
+      "notes": "TICKETS $35. Doors 7:00pm. ALL AGES!",
+      "event_type": "Band",
+      "source": "armory",
+      "source_url": "https://www.liveatthearmory.com/calendar-of-events/2027/3/20/dirtwire-zodiac-tour",
       "genres": []
     },
     {
@@ -7793,6 +8668,25 @@
       ],
       "genres": [
         "Classical"
+      ]
+    },
+    {
+      "id": "f571a0ee12b5e79c",
+      "date": "2027-03-06",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
       ]
     },
     {
@@ -7940,6 +8834,25 @@
       "genres": []
     },
     {
+      "id": "430e0b557aa71bcf",
+      "date": "2027-03-13",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "edbf3f3122a822d3",
       "date": "2027-03-14",
       "start_raw": "1700",
@@ -8005,6 +8918,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "811ed2e595fdbfb2",
+      "date": "2027-03-20",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "5f02abe2983a0b11",
@@ -8092,6 +9024,25 @@
       "genres": []
     },
     {
+      "id": "74f09a2ffabc25cb",
+      "date": "2027-03-27",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "04224902015efa4e",
       "date": "2027-03-27",
       "start_raw": "1700",
@@ -8175,6 +9126,25 @@
       "genres": []
     },
     {
+      "id": "49c8050d8ec0db4d",
+      "date": "2027-04-03",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "87ba8f5dff831f0a",
       "date": "2027-04-04",
       "start_raw": "1700",
@@ -8242,6 +9212,25 @@
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": [
         "Country"
+      ]
+    },
+    {
+      "id": "c6dbf8cd9d5e38dc",
+      "date": "2027-04-10",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
       ]
     },
     {
