@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2691,
+  "event_count": 2700,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -1262,7 +1262,8 @@
       "region": "Medford",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "tap_and_vine"
       ]
     },
     "Taproots Nursery": {
@@ -44597,6 +44598,23 @@
       ]
     },
     {
+      "id": "40c2fdf80eb04615",
+      "date": "2026-12-09",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-4hshe",
+      "genres": []
+    },
+    {
       "id": "a34c6d56344c98e7",
       "date": "2026-12-09",
       "start_raw": "1030",
@@ -45222,6 +45240,23 @@
       "genres": []
     },
     {
+      "id": "add8dd4350cb775c",
+      "date": "2026-12-12",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Nina and the Notes",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
+      "genres": []
+    },
+    {
       "id": "97d6137943ab265c",
       "date": "2026-12-12",
       "start_raw": "1300",
@@ -45664,6 +45699,23 @@
       "genres": []
     },
     {
+      "id": "2c8314b8daf6b30c",
+      "date": "2026-12-13",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Jim Quinby",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
       "id": "47416183055bf51d",
       "date": "2026-12-13",
       "start_raw": "1700",
@@ -45938,6 +45990,104 @@
       "link_name": "",
       "venue": "South Stage Cellars",
       "notes": "$5",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "00434dc50ca18a3f",
+      "date": "2026-12-17",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Lisa and Dean",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "2c189f0e7a5b1f65",
+      "date": "2026-12-17",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Traditional Irish and Celtic Music",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dunbar Farms",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "1e38cc052d85f635",
+      "date": "2026-12-17",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Steven Swift",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Miner's Bazaar",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "63f97174614d1e65",
+      "date": "2026-12-17",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Margaret Reno",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "f3b185794f80b916",
+      "date": "2026-12-17",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Wildegeeses",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "e7d5c384c3ac8ffa",
+      "date": "2026-12-17",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Paul Jenny & Tom Freeman",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
