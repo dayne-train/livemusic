@@ -210,8 +210,7 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt",
-        "code4"
+        "musiclist_txt"
       ]
     },
     "Common Block Brewing": {
@@ -715,12 +714,11 @@
       "url": "https://local31pub.ai/",
       "city": "Ashland",
       "notes": "",
-      "address": "31 Water St, Ashland OR",
+      "address": "",
       "region": "Ashland",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt",
-        "venue_ics"
+        "musiclist_txt"
       ]
     },
     "Local Vines Wine Bar": {
@@ -1262,8 +1260,7 @@
       "region": "Medford",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt",
-        "tap_and_vine"
+        "musiclist_txt"
       ]
     },
     "Taproots Nursery": {
