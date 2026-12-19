@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-18T20:30:28.759Z",
+  "generated_at": "2026-12-19T05:06:01.615Z",
   "source_timestamp": "12/17/2026 15:18",
-  "content_hash": "9104c7fa94803a5b",
+  "content_hash": "91014b9cfd464863",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 163,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-18T20:30:19.460Z",
-      "last_attempt": "2026-12-18T20:30:19.460Z",
+      "last_ok": "2026-12-19T05:05:52.879Z",
+      "last_attempt": "2026-12-19T05:05:52.879Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:19.678Z",
-      "last_attempt": "2026-12-18T20:30:19.678Z",
+      "last_ok": "2026-12-19T05:05:53.004Z",
+      "last_attempt": "2026-12-19T05:05:53.004Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
@@ -24,23 +24,23 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-18T14:59:08.304Z",
-      "last_attempt": "2026-12-18T20:30:20.540Z",
+      "last_attempt": "2026-12-19T05:05:53.850Z",
       "error": "page missing event blocks"
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:20.668Z",
-      "last_attempt": "2026-12-18T20:30:20.668Z",
+      "last_ok": "2026-12-19T05:05:54.108Z",
+      "last_attempt": "2026-12-19T05:05:54.108Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:22.765Z",
-      "last_attempt": "2026-12-18T20:30:22.765Z",
+      "last_ok": "2026-12-19T05:05:56.731Z",
+      "last_attempt": "2026-12-19T05:05:56.731Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,15 +48,15 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-18T20:30:23.251Z",
+      "last_attempt": "2026-12-19T05:05:57.417Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:24.959Z",
-      "last_attempt": "2026-12-18T20:30:24.959Z",
+      "last_ok": "2026-12-19T05:05:57.504Z",
+      "last_attempt": "2026-12-19T05:05:57.504Z",
       "error": null
     },
     "craterian": {
@@ -64,23 +64,23 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-18T14:59:12.340Z",
-      "last_attempt": "2026-12-18T20:30:25.759Z",
+      "last_attempt": "2026-12-19T05:05:58.274Z",
       "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-11"
     },
     "holly": {
       "ok": true,
       "count": 12,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:26.031Z",
-      "last_attempt": "2026-12-18T20:30:26.031Z",
+      "last_ok": "2026-12-19T05:05:58.459Z",
+      "last_attempt": "2026-12-19T05:05:58.459Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 46,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:26.277Z",
-      "last_attempt": "2026-12-18T20:30:26.277Z",
+      "last_ok": "2026-12-19T05:05:58.714Z",
+      "last_attempt": "2026-12-19T05:05:58.714Z",
       "error": "local31: local31 no VEVENT in response"
     },
     "code4": {
@@ -88,39 +88,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-18T14:59:50.781Z",
-      "last_attempt": "2026-12-18T20:30:26.802Z",
+      "last_attempt": "2026-12-19T05:05:59.287Z",
       "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-11"
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:26.991Z",
-      "last_attempt": "2026-12-18T20:30:26.991Z",
+      "last_ok": "2026-12-19T05:05:59.469Z",
+      "last_attempt": "2026-12-19T05:05:59.469Z",
       "error": null
     },
     "tap_and_vine": {
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-18T14:59:52.335Z",
-      "last_attempt": "2026-12-18T20:30:27.466Z",
-      "error": "HTTP 403"
+      "strategy": "live",
+      "last_ok": "2026-12-19T05:05:59.920Z",
+      "last_attempt": "2026-12-19T05:05:59.920Z",
+      "error": null
     },
     "rogue_theatre": {
       "ok": false,
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-18T14:59:52.665Z",
-      "last_attempt": "2026-12-18T20:30:27.666Z",
+      "last_attempt": "2026-12-19T05:06:00.197Z",
       "error": "no show cards found"
     },
     "la_baguette": {
       "ok": true,
       "count": 29,
       "strategy": "live",
-      "last_ok": "2026-12-18T20:30:27.875Z",
-      "last_attempt": "2026-12-18T20:30:27.875Z",
+      "last_ok": "2026-12-19T05:06:00.377Z",
+      "last_attempt": "2026-12-19T05:06:00.377Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-18T20:30:28.570Z",
+      "last_attempt": "2026-12-19T05:06:01.497Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-11&end_date=2027-04-17"
     }
   },
@@ -3052,7 +3052,8 @@
       "region": "Medford",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "tap_and_vine"
       ]
     },
     "Taprock Northwest Grill": {
