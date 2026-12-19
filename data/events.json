@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-19T05:06:01.615Z",
+  "generated_at": "2026-12-19T14:07:25.383Z",
   "source_timestamp": "12/17/2026 15:18",
-  "content_hash": "91014b9cfd464863",
+  "content_hash": "8e781440cf03aed6",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 163,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-19T05:05:52.879Z",
-      "last_attempt": "2026-12-19T05:05:52.879Z",
+      "last_ok": "2026-12-19T14:06:38.353Z",
+      "last_attempt": "2026-12-19T14:06:38.353Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:53.004Z",
-      "last_attempt": "2026-12-19T05:05:53.004Z",
+      "last_ok": "2026-12-19T14:06:38.763Z",
+      "last_attempt": "2026-12-19T14:06:38.763Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
@@ -24,23 +24,23 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-18T14:59:08.304Z",
-      "last_attempt": "2026-12-19T05:05:53.850Z",
+      "last_attempt": "2026-12-19T14:06:39.857Z",
       "error": "page missing event blocks"
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:54.108Z",
-      "last_attempt": "2026-12-19T05:05:54.108Z",
+      "last_ok": "2026-12-19T14:06:40.127Z",
+      "last_attempt": "2026-12-19T14:06:40.127Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:56.731Z",
-      "last_attempt": "2026-12-19T05:05:56.731Z",
+      "last_ok": "2026-12-19T14:06:43.059Z",
+      "last_attempt": "2026-12-19T14:06:43.059Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-19T05:05:57.417Z",
-      "error": "page missing event share blocks"
+      "last_attempt": "2026-12-19T14:06:43.626Z",
+      "error": "HTTP 500"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:57.504Z",
-      "last_attempt": "2026-12-19T05:05:57.504Z",
+      "last_ok": "2026-12-19T14:06:45.115Z",
+      "last_attempt": "2026-12-19T14:06:45.115Z",
       "error": null
     },
     "craterian": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-18T14:59:12.340Z",
-      "last_attempt": "2026-12-19T05:05:58.274Z",
-      "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-11"
+      "ok": true,
+      "count": 9,
+      "strategy": "live",
+      "last_ok": "2026-12-19T14:06:45.643Z",
+      "last_attempt": "2026-12-19T14:06:45.643Z",
+      "error": null
     },
     "holly": {
       "ok": true,
-      "count": 12,
+      "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:58.459Z",
-      "last_attempt": "2026-12-19T05:05:58.459Z",
+      "last_ok": "2026-12-19T14:07:10.609Z",
+      "last_attempt": "2026-12-19T14:07:10.609Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 46,
+      "count": 73,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:58.714Z",
-      "last_attempt": "2026-12-19T05:05:58.714Z",
-      "error": "local31: local31 no VEVENT in response"
+      "last_ok": "2026-12-19T14:07:10.899Z",
+      "last_attempt": "2026-12-19T14:07:10.899Z",
+      "error": null
     },
     "code4": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-18T14:59:50.781Z",
-      "last_attempt": "2026-12-19T05:05:59.287Z",
-      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-11"
+      "ok": true,
+      "count": 4,
+      "strategy": "live",
+      "last_ok": "2026-12-19T14:07:18.201Z",
+      "last_attempt": "2026-12-19T14:07:18.201Z",
+      "error": null
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:59.469Z",
-      "last_attempt": "2026-12-19T05:05:59.469Z",
+      "last_ok": "2026-12-19T14:07:19.517Z",
+      "last_attempt": "2026-12-19T14:07:19.517Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:05:59.920Z",
-      "last_attempt": "2026-12-19T05:05:59.920Z",
+      "last_ok": "2026-12-19T14:07:20.464Z",
+      "last_attempt": "2026-12-19T14:07:20.464Z",
       "error": null
     },
     "rogue_theatre": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-18T14:59:52.665Z",
-      "last_attempt": "2026-12-19T05:06:00.197Z",
-      "error": "no show cards found"
+      "ok": true,
+      "count": 6,
+      "strategy": "live",
+      "last_ok": "2026-12-19T14:07:20.939Z",
+      "last_attempt": "2026-12-19T14:07:20.939Z",
+      "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 29,
       "strategy": "live",
-      "last_ok": "2026-12-19T05:06:00.377Z",
-      "last_attempt": "2026-12-19T05:06:00.377Z",
+      "last_ok": "2026-12-19T14:07:24.139Z",
+      "last_attempt": "2026-12-19T14:07:24.139Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-19T05:06:01.497Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-11&end_date=2027-04-17"
+      "last_attempt": "2026-12-19T14:07:25.213Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-12&end_date=2027-04-18"
     }
   },
   "venues": {
@@ -759,7 +759,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Columbia Hotel": {
@@ -1835,11 +1836,12 @@
       "url": "https://local31pub.ai/",
       "city": "Ashland",
       "notes": "",
-      "address": "",
+      "address": "31 Water St, Ashland OR",
       "region": "Ashland",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "venue_ics"
       ]
     },
     "Local Vines Wine Bar": {
@@ -3861,6 +3863,28 @@
         "musiclist_txt"
       ]
     },
+    "Craterian Theater": {
+      "url": "https://craterian.org/",
+      "city": "Medford",
+      "notes": "",
+      "address": "23 S Central Ave, Medford OR",
+      "region": "Medford",
+      "type": "Other",
+      "_sources": [
+        "craterian"
+      ]
+    },
+    "Rogue Theatre": {
+      "url": "https://www.roguetheatre.org/",
+      "city": "Grants Pass",
+      "notes": "",
+      "address": "",
+      "region": "GrantsPass",
+      "type": "Other",
+      "_sources": [
+        "rogue_theatre"
+      ]
+    },
     "SOU Main Stage Theatre": {
       "url": "https://events.sou.edu",
       "city": "Ashland",
@@ -3885,25 +3909,6 @@
     }
   },
   "events": [
-    {
-      "id": "4896101dd1dfcc01",
-      "date": "2026-11-18",
-      "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "House Country Band",
-      "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd",
-      "link_name": "",
-      "venue": "La Baguette",
-      "notes": "",
-      "event_type": "Band",
-      "source": "la_baguette",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd",
-      "genres": [
-        "Country"
-      ]
-    },
     {
       "id": "70169d56abe5e13e",
       "date": "2026-11-21",
@@ -4026,6 +4031,46 @@
       "genres": []
     },
     {
+      "id": "3a5e145beae5cbdd",
+      "date": "2026-12-12",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "6349f8b7e70f671d",
+      "date": "2026-12-12",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "Bad BBQ, Bite the Nail and Jimb",
+      "genre": "",
+      "link": "https://local31pub.ai/events/bad-bbq-bite-the-nail-and-jimb/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Home of Bad BBQ ( https://badbbq.band/ ) GOOD TIMES. GREAT TUNES. BAD BBQ! Southern Oregon’s High Octane Pop-Punk & Alt Rock Cover Band. Bad BBQ delivers crowd-pleasing live shows packed with nostalgi",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/bad-bbq-bite-the-nail-and-jimb/",
+      "genres": [
+        "Punk / Metal",
+        "Rock",
+        "Pop"
+      ]
+    },
+    {
       "id": "2c8314b8daf6b30c",
       "date": "2026-12-13",
       "start_raw": "1700",
@@ -4057,6 +4102,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "6f321295824e78fc",
+      "date": "2026-12-14",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-35/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
       "genres": []
     },
     {
@@ -4370,24 +4432,14 @@
       "end_raw": "1930",
       "musician": "Jeff Kloetzel",
       "genre": "Rhythmic Guitar",
-      "link": "https://bellefiorewine.com/event/live-music-jeff-kloetzel-2/",
+      "link": "",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "Solo singer, songwriter and guitarist who has played at Belle Fiore since our beginning! Jeff’s genre is a wide range from modern folk pop to soul, country-tinged rock to Americana and simple songwrit",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-jeff-kloetzel-2/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "75627bce11e9284e"
-        }
-      ],
-      "genres": [
-        "Country",
-        "Folk",
-        "Funk / Soul"
-      ]
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "3f672965c3a24a9a",
@@ -4600,23 +4652,6 @@
       "genres": []
     },
     {
-      "id": "7ce4a79fd51a8fed",
-      "date": "2026-12-18",
-      "start_raw": "1930",
-      "end_raw": "2130",
-      "end_estimated": true,
-      "musician": "A Scattered Light in Winter",
-      "genre": "",
-      "link": "https://hollytheatre.ticketspice.com/sors-a-scattered-light-in-winter",
-      "link_name": "",
-      "venue": "Holly Theater",
-      "notes": "Doors 6:30 PM",
-      "event_type": "Band",
-      "source": "holly",
-      "source_url": "https://hollytheatre.ticketspice.com/sors-a-scattered-light-in-winter",
-      "genres": []
-    },
-    {
       "id": "bcda793474fdfa04",
       "date": "2026-12-18",
       "start_raw": "2000",
@@ -4647,6 +4682,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "2548cdd3216990bf",
+      "date": "2026-12-18",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": false,
+      "musician": "Josh Gross Troubadour Extraordinaire",
+      "genre": "",
+      "link": "https://local31pub.ai/events/josh-gross-troubadour-extraordinaire/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Solo folk-rock. His 2026 solo album, Late Bloomer, highlights acoustic songwriting, fingerstyle guitar, and storytelling, including a folk tribute to Oregon’s exploding whale. Band projects. Outside o",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/josh-gross-troubadour-extraordinaire/",
+      "genres": [
+        "Folk",
+        "Rock"
+      ]
     },
     {
       "id": "206b6a45368dc7a9",
@@ -4733,6 +4788,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "ff1e8aa8ddf31aa4",
+      "date": "2026-12-19",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "b09781d6458e5038",
@@ -4955,6 +5029,45 @@
       ]
     },
     {
+      "id": "c7ac32215cbfc75c",
+      "date": "2026-12-19",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": false,
+      "musician": "Eight Dollar Mountain",
+      "genre": "",
+      "link": "https://local31pub.ai/events/eight-dollar-mountain-3/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Eight Dollar Mountain is getting back on the train and heading to Local 31 Pub! Southern Oregon’s own Eight Dollar Mountain has been delivering their high-energy take on bluegrass for over 15 years to",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/eight-dollar-mountain-3/",
+      "genres": [
+        "Bluegrass"
+      ]
+    },
+    {
+      "id": "272a96d324803816",
+      "date": "2026-12-19",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
+    },
+    {
       "id": "1a47fa45245cce50",
       "date": "2026-12-20",
       "start_raw": "1130",
@@ -5084,6 +5197,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "43d246a699bf4856",
+      "date": "2026-12-20",
+      "start_raw": "1500",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Tomáseen Foley’s A Celtic Christmas",
+      "genre": "",
+      "link": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$30-$48 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "6062bda659952026",
@@ -5295,6 +5427,23 @@
       "genres": []
     },
     {
+      "id": "c6ac93375c2d9a6a",
+      "date": "2026-12-21",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-36/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
+      "genres": []
+    },
+    {
       "id": "fa151bbf83854dcd",
       "date": "2026-12-21",
       "start_raw": "1900",
@@ -5413,6 +5562,23 @@
       "genres": []
     },
     {
+      "id": "804b0bf135308eb6",
+      "date": "2026-12-24",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Nathan Stone",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
+      "genres": []
+    },
+    {
       "id": "3362818fa20c2b2a",
       "date": "2026-12-24",
       "start_raw": "1800",
@@ -5491,6 +5657,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "e9ce9ff916b146c3",
+      "date": "2026-12-26",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "dbd91a1c5007ab76",
@@ -5863,6 +6048,23 @@
       "genres": []
     },
     {
+      "id": "5b440f9d393d3941",
+      "date": "2026-12-28",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-37/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
+      "genres": []
+    },
+    {
       "id": "add72b358df0a9a4",
       "date": "2026-12-28",
       "start_raw": "1800",
@@ -6177,6 +6379,25 @@
       "genres": []
     },
     {
+      "id": "5aae0b932a445041",
+      "date": "2026-12-31",
+      "start_raw": "2100",
+      "end_raw": "2359",
+      "end_estimated": false,
+      "musician": "NYE 2027 at Local 31 Pub",
+      "genre": "",
+      "link": "https://local31pub.ai/events/nye-2027-at-local-31-pub/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "This is going to be a fantastic party to celebrate the New Year! Specialty cocktails, champagne toast at midnight, and best of all, music by the funkiest Cats around – Cool Cat Funk! These Cats will k",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/nye-2027-at-local-31-pub/",
+      "genres": [
+        "Funk / Soul"
+      ]
+    },
+    {
       "id": "9b506a6a033e26ca",
       "date": "2027-01-02",
       "start_raw": "1600",
@@ -6196,6 +6417,25 @@
       ]
     },
     {
+      "id": "e484297f81f84af6",
+      "date": "2027-01-02",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "a1a91ebf3fbe981d",
       "date": "2027-01-02",
       "start_raw": "1700",
@@ -6210,6 +6450,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "63b702abf60e2805",
+      "date": "2027-01-02",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "BeErs",
+      "genre": "",
+      "link": "https://local31pub.ai/events/beers/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "A local Ashland-area dance and rock band featuring members Skyler Squglio, Dan Popelka, Michael O’Donnell, and Larry Cable.",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/beers/",
+      "genres": [
+        "Rock"
+      ]
     },
     {
       "id": "347b9e451d6a73b7",
@@ -6389,6 +6648,25 @@
       "genres": []
     },
     {
+      "id": "12216ae08fadc193",
+      "date": "2027-01-09",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "834e801d7983d814",
       "date": "2027-01-09",
       "start_raw": "1700",
@@ -6526,14 +6804,14 @@
       "id": "8cad22e0f2ac2ba0",
       "date": "2027-01-13",
       "start_raw": "2000",
-      "end_raw": "2330",
-      "end_estimated": false,
+      "end_raw": "2300",
+      "end_estimated": true,
       "musician": "Destroy All! Humans, dont fear the end, Once Stars Die, I Can't Help Myself",
       "genre": "",
       "link": "https://rockafairy.betterworld.org/events/jan13",
       "link_name": "",
       "venue": "Rockafairy",
-      "notes": "$12 Advance / $15 Day Of Show. Doors 7:00PM, Music 8:00PM. All ages",
+      "notes": "",
       "event_type": "Band",
       "source": "rockafairy",
       "source_url": "https://rockafairy.betterworld.org/events/jan13",
@@ -6623,6 +6901,25 @@
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/16/clementine",
       "genres": []
+    },
+    {
+      "id": "9d2780bc230b7e2f",
+      "date": "2027-01-16",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "bbe2c04b7db7f19f",
@@ -6764,6 +7061,25 @@
       "genres": []
     },
     {
+      "id": "2372ab8f35c0676e",
+      "date": "2027-01-23",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "b05f3ba179150152",
       "date": "2027-01-23",
       "start_raw": "1900",
@@ -6809,6 +7125,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "43849e1128bed3de",
+      "date": "2027-01-24",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Naturally 7",
+      "genre": "",
+      "link": "https://craterian.org/event/naturally-7/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$32-$50 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/naturally-7/",
       "genres": []
     },
     {
@@ -6968,6 +7301,25 @@
       ]
     },
     {
+      "id": "c90975b4114b87b2",
+      "date": "2027-01-30",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "9222278cf0a41f9e",
       "date": "2027-01-30",
       "start_raw": "1700",
@@ -6981,6 +7333,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "35129de2283144ce",
+      "date": "2027-01-30",
+      "start_raw": "1900",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "3 Redneck Tenors",
+      "genre": "",
+      "link": "https://craterian.org/event/3-redneck-tenors/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$24-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/3-redneck-tenors/",
       "genres": []
     },
     {
@@ -7083,6 +7452,25 @@
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/6/tres-paloma",
       "genres": []
+    },
+    {
+      "id": "727a2b536302b635",
+      "date": "2027-02-06",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "5371576e53d0ba34",
@@ -7189,6 +7577,23 @@
       "genres": []
     },
     {
+      "id": "ab040221abc76db7",
+      "date": "2027-02-12",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "80s kids",
+      "genre": "",
+      "link": "https://craterian.org/event/80s-kids/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$36-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/80s-kids/",
+      "genres": []
+    },
+    {
       "id": "f54758098e6babd3",
       "date": "2027-02-12",
       "start_raw": "1930",
@@ -7223,6 +7628,25 @@
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/13/love-songs",
       "genres": []
+    },
+    {
+      "id": "0f14315d23e14d0e",
+      "date": "2027-02-13",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "5ea5281799cd24c7",
@@ -7375,6 +7799,25 @@
       "source_url": null,
       "genres": [
         "Classical"
+      ]
+    },
+    {
+      "id": "e1d19cd59ce8626c",
+      "date": "2027-02-20",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
       ]
     },
     {
@@ -7557,6 +8000,25 @@
       ]
     },
     {
+      "id": "86b841f5d3867cd5",
+      "date": "2027-02-27",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "2ceb731a59f2b79d",
       "date": "2027-02-27",
       "start_raw": "2000",
@@ -7724,6 +8186,25 @@
       ]
     },
     {
+      "id": "f571a0ee12b5e79c",
+      "date": "2027-03-06",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "4be8ccea7d532572",
       "date": "2027-03-07",
       "start_raw": "1400",
@@ -7852,6 +8333,23 @@
       ]
     },
     {
+      "id": "c2bd7b0b0ce4dc04",
+      "date": "2027-03-12",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "History That Doesn't Suck! w/ Prof. Greg Jackson",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
+      "genres": []
+    },
+    {
       "id": "136a49c2c113c4ad",
       "date": "2027-03-13",
       "start_raw": "1600",
@@ -7866,6 +8364,25 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "430e0b557aa71bcf",
+      "date": "2027-03-13",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
     },
     {
       "id": "edbf3f3122a822d3",
@@ -7932,6 +8449,42 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "811ed2e595fdbfb2",
+      "date": "2027-03-20",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "0803bf9150b9d1bc",
+      "date": "2027-03-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Patrick Warburton Standup Comedy",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
       "genres": []
     },
     {
@@ -8020,6 +8573,25 @@
       "genres": []
     },
     {
+      "id": "74f09a2ffabc25cb",
+      "date": "2027-03-27",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "04224902015efa4e",
       "date": "2027-03-27",
       "start_raw": "1700",
@@ -8103,6 +8675,42 @@
       "genres": []
     },
     {
+      "id": "49c8050d8ec0db4d",
+      "date": "2027-04-03",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "8d8363ddeb814cc4",
+      "date": "2027-04-03",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Phat Cat Swinger",
+      "genre": "",
+      "link": "https://craterian.org/event/phat-cat-swinger/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$46-$58 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/phat-cat-swinger/",
+      "genres": []
+    },
+    {
       "id": "87ba8f5dff831f0a",
       "date": "2027-04-04",
       "start_raw": "1700",
@@ -8173,6 +8781,44 @@
       ]
     },
     {
+      "id": "c01b9707d2a42613",
+      "date": "2027-04-09",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "One Of These Nights: Eagles Tribute",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "genres": [
+        "Other"
+      ]
+    },
+    {
+      "id": "c6dbf8cd9d5e38dc",
+      "date": "2027-04-10",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "ed391987fac9d867",
       "date": "2027-04-11",
       "start_raw": "1600",
@@ -8239,6 +8885,76 @@
       "genres": []
     },
     {
+      "id": "d4db4fcdb6efd51e",
+      "date": "2027-04-16",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "end_estimated": true,
+      "musician": "Take3 Dancing Queens: an ABBA Remix Party",
+      "genre": "",
+      "link": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$27-$42 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "genres": []
+    },
+    {
+      "id": "ca7bd573651ff2a3",
+      "date": "2027-04-17",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "e914ee5bfaaf72b0",
+      "date": "2027-04-18",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Jim Quinby",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "4395e931d0c57619",
+      "date": "2027-04-18",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Open Mic",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Open Mic",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
       "id": "51fcedc66a25a198",
       "date": "2027-04-23",
       "start_raw": "1730",
@@ -8252,6 +8968,40 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "9885a6f373c69c62",
+      "date": "2027-04-24",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Pigs on the Wing: Beyond Pompeii Tickets | Rogue Theatre",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "genres": []
+    },
+    {
+      "id": "3fbd270f9e2fac13",
+      "date": "2027-05-01",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Mat & Savanna Shaw",
+      "genre": "",
+      "link": "https://craterian.org/event/mat-savanna-shaw/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$23-$46 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/mat-savanna-shaw/",
       "genres": []
     },
     {
@@ -8319,6 +9069,76 @@
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/cal-acdc-highway-to-hell",
       "genres": []
+    },
+    {
+      "id": "1415d3a78f50022c",
+      "date": "2027-05-14",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Amy Grant The Me That Remains Tour",
+      "genre": "",
+      "link": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$98-$114 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "genres": []
+    },
+    {
+      "id": "0f7b693a6283c9de",
+      "date": "2027-05-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "PEACHERINE RAGTIME SOCIETY ORCHESTRA",
+      "genre": "",
+      "link": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$34-$52 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "genres": []
+    },
+    {
+      "id": "7c00ba31e2d0039f",
+      "date": "2027-05-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Christopher Titus: Raised By Wolves",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "genres": []
+    },
+    {
+      "id": "635b1dfe669280de",
+      "date": "2027-05-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Wild Rumours Fleetwood Mac Tribute Tickets | Rogue Theatre",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "genres": [
+        "Other"
+      ]
     },
     {
       "id": "ef14baa70ecddca6",
