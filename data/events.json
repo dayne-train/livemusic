@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-20T04:56:40.712Z",
+  "generated_at": "2026-12-20T14:31:25.355Z",
   "source_timestamp": "12/17/2026 15:18",
-  "content_hash": "069e9d8b47d65cba",
+  "content_hash": "5a24fbeee8b9cca2",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 163,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-20T04:55:18.782Z",
-      "last_attempt": "2026-12-20T04:55:18.782Z",
+      "last_ok": "2026-12-20T14:30:29.583Z",
+      "last_attempt": "2026-12-20T14:30:29.583Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:55:18.947Z",
-      "last_attempt": "2026-12-20T04:55:18.947Z",
+      "last_ok": "2026-12-20T14:30:29.907Z",
+      "last_attempt": "2026-12-20T14:30:29.907Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:55:40.900Z",
-      "last_attempt": "2026-12-20T04:55:40.900Z",
+      "last_ok": "2026-12-20T14:30:30.811Z",
+      "last_attempt": "2026-12-20T14:30:30.811Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:55:41.232Z",
-      "last_attempt": "2026-12-20T04:55:41.232Z",
+      "last_ok": "2026-12-20T14:30:31.296Z",
+      "last_attempt": "2026-12-20T14:30:31.296Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:55:49.076Z",
-      "last_attempt": "2026-12-20T04:55:49.076Z",
+      "last_ok": "2026-12-20T14:30:34.812Z",
+      "last_attempt": "2026-12-20T14:30:34.812Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-20T04:55:49.488Z",
+      "last_attempt": "2026-12-20T14:30:35.271Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:55:54.000Z",
-      "last_attempt": "2026-12-20T04:55:54.000Z",
+      "last_ok": "2026-12-20T14:30:40.303Z",
+      "last_attempt": "2026-12-20T14:30:40.303Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:55:54.620Z",
-      "last_attempt": "2026-12-20T04:55:54.620Z",
+      "last_ok": "2026-12-20T14:30:41.447Z",
+      "last_attempt": "2026-12-20T14:30:41.447Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 11,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:56:30.358Z",
-      "last_attempt": "2026-12-20T04:56:30.358Z",
+      "last_ok": "2026-12-20T14:31:15.597Z",
+      "last_attempt": "2026-12-20T14:31:15.597Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 73,
+      "count": 71,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:56:30.833Z",
-      "last_attempt": "2026-12-20T04:56:30.833Z",
+      "last_ok": "2026-12-20T14:31:15.844Z",
+      "last_attempt": "2026-12-20T14:31:15.844Z",
       "error": null
     },
     "code4": {
-      "ok": true,
-      "count": 4,
-      "strategy": "live",
+      "ok": false,
+      "count": 0,
+      "strategy": null,
       "last_ok": "2026-12-20T04:56:35.222Z",
-      "last_attempt": "2026-12-20T04:56:35.222Z",
-      "error": null
+      "last_attempt": "2026-12-20T14:31:20.021Z",
+      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-13"
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:56:36.565Z",
-      "last_attempt": "2026-12-20T04:56:36.565Z",
+      "last_ok": "2026-12-20T14:31:20.181Z",
+      "last_attempt": "2026-12-20T14:31:20.181Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:56:37.142Z",
-      "last_attempt": "2026-12-20T04:56:37.142Z",
+      "last_ok": "2026-12-20T14:31:21.027Z",
+      "last_attempt": "2026-12-20T14:31:21.027Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:56:37.395Z",
-      "last_attempt": "2026-12-20T04:56:37.395Z",
+      "last_ok": "2026-12-20T14:31:21.284Z",
+      "last_attempt": "2026-12-20T14:31:21.284Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 29,
       "strategy": "live",
-      "last_ok": "2026-12-20T04:56:39.712Z",
-      "last_attempt": "2026-12-20T04:56:39.712Z",
+      "last_ok": "2026-12-20T14:31:23.671Z",
+      "last_attempt": "2026-12-20T14:31:23.671Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-20T04:56:40.550Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-12&end_date=2027-04-18"
+      "last_attempt": "2026-12-20T14:31:24.892Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-13&end_date=2027-04-19"
     }
   },
   "venues": {
@@ -759,8 +759,7 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt",
-        "code4"
+        "musiclist_txt"
       ]
     },
     "Columbia Hotel": {
@@ -4042,46 +4041,6 @@
       "genres": []
     },
     {
-      "id": "3a5e145beae5cbdd",
-      "date": "2026-12-12",
-      "start_raw": "1630",
-      "end_raw": "1830",
-      "end_estimated": false,
-      "musician": "The Fluid Druids",
-      "genre": "",
-      "link": "https://local31pub.ai/events/the-fluid-druids/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
-      "genres": [
-        "Celtic"
-      ]
-    },
-    {
-      "id": "6349f8b7e70f671d",
-      "date": "2026-12-12",
-      "start_raw": "2100",
-      "end_raw": "2355",
-      "end_estimated": false,
-      "musician": "Bad BBQ, Bite the Nail and Jimb",
-      "genre": "",
-      "link": "https://local31pub.ai/events/bad-bbq-bite-the-nail-and-jimb/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Home of Bad BBQ ( https://badbbq.band/ ) GOOD TIMES. GREAT TUNES. BAD BBQ! Southern Oregon’s High Octane Pop-Punk & Alt Rock Cover Band. Bad BBQ delivers crowd-pleasing live shows packed with nostalgi",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/bad-bbq-bite-the-nail-and-jimb/",
-      "genres": [
-        "Punk / Metal",
-        "Rock",
-        "Pop"
-      ]
-    },
-    {
       "id": "2c8314b8daf6b30c",
       "date": "2026-12-13",
       "start_raw": "1700",
@@ -4113,23 +4072,6 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "6f321295824e78fc",
-      "date": "2026-12-14",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-35/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
       "genres": []
     },
     {
@@ -4909,19 +4851,13 @@
       "end_raw": "1930",
       "musician": "Blue Lightning",
       "genre": "classic rock",
-      "link": "https://bellefiorewine.com/event/live-music-blue-lightning-2/",
+      "link": "",
       "link_name": "",
       "venue": "Belle Fiore",
       "notes": "$8",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-blue-lightning-2/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "5b92148ab2167833"
-        }
-      ],
+      "source_url": null,
       "genres": [
         "Rock"
       ]
@@ -5472,23 +5408,6 @@
       ]
     },
     {
-      "id": "c6ac93375c2d9a6a",
-      "date": "2026-12-21",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-36/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
-      "genres": []
-    },
-    {
       "id": "fa151bbf83854dcd",
       "date": "2026-12-21",
       "start_raw": "1900",
@@ -5604,23 +5523,6 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
-      "genres": []
-    },
-    {
-      "id": "804b0bf135308eb6",
-      "date": "2026-12-24",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Nathan Stone",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Band",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
       "genres": []
     },
     {
@@ -6090,23 +5992,6 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "5b440f9d393d3941",
-      "date": "2026-12-28",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-37/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
       "genres": []
     },
     {
