@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-20T14:31:25.355Z",
+  "generated_at": "2026-12-20T20:02:46.025Z",
   "source_timestamp": "12/17/2026 15:18",
-  "content_hash": "5a24fbeee8b9cca2",
+  "content_hash": "36efd8443056c4c7",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 163,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-20T14:30:29.583Z",
-      "last_attempt": "2026-12-20T14:30:29.583Z",
+      "last_ok": "2026-12-20T20:01:31.673Z",
+      "last_attempt": "2026-12-20T20:01:31.673Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:30:29.907Z",
-      "last_attempt": "2026-12-20T14:30:29.907Z",
+      "last_ok": "2026-12-20T20:01:31.861Z",
+      "last_attempt": "2026-12-20T20:01:31.861Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:30:30.811Z",
-      "last_attempt": "2026-12-20T14:30:30.811Z",
+      "last_ok": "2026-12-20T20:01:32.950Z",
+      "last_attempt": "2026-12-20T20:01:32.950Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:30:31.296Z",
-      "last_attempt": "2026-12-20T14:30:31.296Z",
+      "last_ok": "2026-12-20T20:01:33.606Z",
+      "last_attempt": "2026-12-20T20:01:33.606Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:30:34.812Z",
-      "last_attempt": "2026-12-20T14:30:34.812Z",
+      "last_ok": "2026-12-20T20:01:36.596Z",
+      "last_attempt": "2026-12-20T20:01:36.596Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-20T14:30:35.271Z",
+      "last_attempt": "2026-12-20T20:01:37.284Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:30:40.303Z",
-      "last_attempt": "2026-12-20T14:30:40.303Z",
+      "last_ok": "2026-12-20T20:01:40.736Z",
+      "last_attempt": "2026-12-20T20:01:40.736Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:30:41.447Z",
-      "last_attempt": "2026-12-20T14:30:41.447Z",
+      "last_ok": "2026-12-20T20:01:41.122Z",
+      "last_attempt": "2026-12-20T20:01:41.122Z",
       "error": null
     },
     "holly": {
       "ok": true,
-      "count": 11,
+      "count": 10,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:31:15.597Z",
-      "last_attempt": "2026-12-20T14:31:15.597Z",
+      "last_ok": "2026-12-20T20:02:33.605Z",
+      "last_attempt": "2026-12-20T20:02:33.605Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 71,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:31:15.844Z",
-      "last_attempt": "2026-12-20T14:31:15.844Z",
+      "last_ok": "2026-12-20T20:02:33.957Z",
+      "last_attempt": "2026-12-20T20:02:33.957Z",
       "error": null
     },
     "code4": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-20T04:56:35.222Z",
-      "last_attempt": "2026-12-20T14:31:20.021Z",
-      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-13"
+      "ok": true,
+      "count": 4,
+      "strategy": "live",
+      "last_ok": "2026-12-20T20:02:38.654Z",
+      "last_attempt": "2026-12-20T20:02:38.654Z",
+      "error": null
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:31:20.181Z",
-      "last_attempt": "2026-12-20T14:31:20.181Z",
+      "last_ok": "2026-12-20T20:02:40.002Z",
+      "last_attempt": "2026-12-20T20:02:40.002Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:31:21.027Z",
-      "last_attempt": "2026-12-20T14:31:21.027Z",
+      "last_ok": "2026-12-20T20:02:40.550Z",
+      "last_attempt": "2026-12-20T20:02:40.550Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:31:21.284Z",
-      "last_attempt": "2026-12-20T14:31:21.284Z",
+      "last_ok": "2026-12-20T20:02:40.882Z",
+      "last_attempt": "2026-12-20T20:02:40.882Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 29,
       "strategy": "live",
-      "last_ok": "2026-12-20T14:31:23.671Z",
-      "last_attempt": "2026-12-20T14:31:23.671Z",
+      "last_ok": "2026-12-20T20:02:43.980Z",
+      "last_attempt": "2026-12-20T20:02:43.980Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-20T14:31:24.892Z",
+      "last_attempt": "2026-12-20T20:02:45.841Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-13&end_date=2027-04-19"
     }
   },
@@ -759,7 +759,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Columbia Hotel": {
@@ -4075,6 +4076,23 @@
       "genres": []
     },
     {
+      "id": "6f321295824e78fc",
+      "date": "2026-12-14",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-35/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
+      "genres": []
+    },
+    {
       "id": "7aeefd155e885196",
       "date": "2026-12-16",
       "start_raw": "1030",
@@ -5029,23 +5047,6 @@
       ]
     },
     {
-      "id": "1a47fa45245cce50",
-      "date": "2026-12-20",
-      "start_raw": "1130",
-      "end_raw": "1330",
-      "end_estimated": true,
-      "musician": "Christmas at the Holly | 11:30 AM",
-      "genre": "",
-      "link": "https://www.hollytheatre.org/events/christmas-at-the-holly-%7C-1130-am",
-      "link_name": "",
-      "venue": "Holly Theater",
-      "notes": "Doors 10:30 AM",
-      "event_type": "Band",
-      "source": "holly",
-      "source_url": "https://www.hollytheatre.org/events/christmas-at-the-holly-%7C-1130-am",
-      "genres": []
-    },
-    {
       "id": "d31b9e53c2da6d69",
       "date": "2026-12-20",
       "start_raw": "1400",
@@ -5378,13 +5379,13 @@
       "end_estimated": true,
       "musician": "Christmas at the Holly | 7:30 PM",
       "genre": "",
-      "link": "https://hollytheatre.ticketspice.com/mtn-church-730",
+      "link": "https://www.hollytheatre.org/events/christmas-at-the-holly-%7C-1130-am",
       "link_name": "",
       "venue": "Holly Theater",
       "notes": "Doors 6:30 PM",
       "event_type": "Band",
       "source": "holly",
-      "source_url": "https://hollytheatre.ticketspice.com/mtn-church-730",
+      "source_url": "https://www.hollytheatre.org/events/christmas-at-the-holly-%7C-1130-am",
       "genres": []
     },
     {
@@ -5406,6 +5407,23 @@
         "Bluegrass",
         "Celtic"
       ]
+    },
+    {
+      "id": "c6ac93375c2d9a6a",
+      "date": "2026-12-21",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-36/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
+      "genres": []
     },
     {
       "id": "fa151bbf83854dcd",
@@ -5523,6 +5541,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "804b0bf135308eb6",
+      "date": "2026-12-24",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Nathan Stone",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
       "genres": []
     },
     {
@@ -5992,6 +6027,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "5b440f9d393d3941",
+      "date": "2026-12-28",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-37/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
       "genres": []
     },
     {
