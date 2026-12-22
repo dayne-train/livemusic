@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-22T02:08:21.273Z",
+  "generated_at": "2026-12-22T11:32:26.714Z",
   "source_timestamp": "12/17/2026 15:18",
-  "content_hash": "e89241e8f1729177",
+  "content_hash": "9f48866c74e3d13b",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 163,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-22T02:07:25.291Z",
-      "last_attempt": "2026-12-22T02:07:25.291Z",
+      "last_ok": "2026-12-22T11:31:26.073Z",
+      "last_attempt": "2026-12-22T11:31:26.073Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:07:25.573Z",
-      "last_attempt": "2026-12-22T02:07:25.573Z",
+      "last_ok": "2026-12-22T11:31:26.294Z",
+      "last_attempt": "2026-12-22T11:31:26.294Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:07:29.523Z",
-      "last_attempt": "2026-12-22T02:07:29.523Z",
+      "last_ok": "2026-12-22T11:31:27.214Z",
+      "last_attempt": "2026-12-22T11:31:27.214Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:07:30.105Z",
-      "last_attempt": "2026-12-22T02:07:30.105Z",
+      "last_ok": "2026-12-22T11:31:27.526Z",
+      "last_attempt": "2026-12-22T11:31:27.526Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:07:33.740Z",
-      "last_attempt": "2026-12-22T02:07:33.740Z",
+      "last_ok": "2026-12-22T11:31:37.269Z",
+      "last_attempt": "2026-12-22T11:31:37.269Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-22T02:07:36.045Z",
+      "last_attempt": "2026-12-22T11:31:38.110Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:07:36.139Z",
-      "last_attempt": "2026-12-22T02:07:36.139Z",
+      "last_ok": "2026-12-22T11:31:38.205Z",
+      "last_attempt": "2026-12-22T11:31:38.205Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:07:37.154Z",
-      "last_attempt": "2026-12-22T02:07:37.154Z",
+      "last_ok": "2026-12-22T11:31:38.613Z",
+      "last_attempt": "2026-12-22T11:31:38.613Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:07.797Z",
-      "last_attempt": "2026-12-22T02:08:07.797Z",
+      "last_ok": "2026-12-22T11:32:12.581Z",
+      "last_attempt": "2026-12-22T11:32:12.581Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 69,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:08.097Z",
-      "last_attempt": "2026-12-22T02:08:08.097Z",
+      "last_ok": "2026-12-22T11:32:12.907Z",
+      "last_attempt": "2026-12-22T11:32:12.907Z",
       "error": null
     },
     "code4": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:15.698Z",
-      "last_attempt": "2026-12-22T02:08:15.698Z",
+      "last_ok": "2026-12-22T11:32:21.089Z",
+      "last_attempt": "2026-12-22T11:32:21.089Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:17.129Z",
-      "last_attempt": "2026-12-22T02:08:17.129Z",
+      "last_ok": "2026-12-22T11:32:22.323Z",
+      "last_attempt": "2026-12-22T11:32:22.323Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:17.820Z",
-      "last_attempt": "2026-12-22T02:08:17.820Z",
+      "last_ok": "2026-12-22T11:32:22.556Z",
+      "last_attempt": "2026-12-22T11:32:22.556Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:17.940Z",
-      "last_attempt": "2026-12-22T02:08:17.940Z",
+      "last_ok": "2026-12-22T11:32:22.941Z",
+      "last_attempt": "2026-12-22T11:32:22.941Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 29,
       "strategy": "live",
-      "last_ok": "2026-12-22T02:08:20.097Z",
-      "last_attempt": "2026-12-22T02:08:20.097Z",
+      "last_ok": "2026-12-22T11:32:25.911Z",
+      "last_attempt": "2026-12-22T11:32:25.911Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-22T02:08:21.051Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-14&end_date=2027-04-20"
+      "last_attempt": "2026-12-22T11:32:26.537Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-15&end_date=2027-04-21"
     }
   },
   "venues": {
@@ -3921,23 +3921,6 @@
   },
   "events": [
     {
-      "id": "70169d56abe5e13e",
-      "date": "2026-11-21",
-      "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Paul Jenny and Tom Freeman",
-      "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/21/paul-jenny-and-tom-freeman",
-      "link_name": "",
-      "venue": "La Baguette",
-      "notes": "",
-      "event_type": "Band",
-      "source": "la_baguette",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/21/paul-jenny-and-tom-freeman",
-      "genres": []
-    },
-    {
       "id": "35eef7958b2d93a6",
       "date": "2026-11-25",
       "start_raw": "1030",
@@ -4039,23 +4022,6 @@
       "event_type": "Band",
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/12/nina-and-the-notes",
-      "genres": []
-    },
-    {
-      "id": "6f321295824e78fc",
-      "date": "2026-12-14",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-35/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-35/",
       "genres": []
     },
     {

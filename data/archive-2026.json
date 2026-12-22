@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2764,
+  "event_count": 2766,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -47167,6 +47167,39 @@
       "link_name": "",
       "venue": "White Rabbit",
       "notes": "w/Blaine Lindsey, Yelena Valerievna, & Luke Lewis; $15/$20",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "c6ac93375c2d9a6a",
+      "date": "2026-12-21",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-36/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
+      "genres": []
+    },
+    {
+      "id": "fa151bbf83854dcd",
+      "date": "2026-12-21",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Paul Schmeling Quartet",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Martino's Upstairs",
+      "notes": "Instrumentation is sax, bass, guitar and a female singer",
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
