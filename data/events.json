@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-23T00:28:01.030Z",
+  "generated_at": "2026-12-23T11:27:44.112Z",
   "source_timestamp": "12/22/2026 13:14",
-  "content_hash": "f8b06f6c6e83d807",
+  "content_hash": "9742662cdeb3f59b",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 163,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-23T00:27:05.802Z",
-      "last_attempt": "2026-12-23T00:27:05.802Z",
+      "last_ok": "2026-12-23T11:26:40.050Z",
+      "last_attempt": "2026-12-23T11:26:40.050Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:06.023Z",
-      "last_attempt": "2026-12-23T00:27:06.023Z",
+      "last_ok": "2026-12-23T11:26:40.258Z",
+      "last_attempt": "2026-12-23T11:26:40.258Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:07.096Z",
-      "last_attempt": "2026-12-23T00:27:07.096Z",
+      "last_ok": "2026-12-23T11:26:41.302Z",
+      "last_attempt": "2026-12-23T11:26:41.302Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:07.302Z",
-      "last_attempt": "2026-12-23T00:27:07.302Z",
+      "last_ok": "2026-12-23T11:26:41.747Z",
+      "last_attempt": "2026-12-23T11:26:41.747Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:09.598Z",
-      "last_attempt": "2026-12-23T00:27:09.598Z",
+      "last_ok": "2026-12-23T11:26:49.256Z",
+      "last_attempt": "2026-12-23T11:26:49.256Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-23T00:27:10.390Z",
+      "last_attempt": "2026-12-23T11:26:49.742Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:12.956Z",
-      "last_attempt": "2026-12-23T00:27:12.956Z",
+      "last_ok": "2026-12-23T11:26:52.133Z",
+      "last_attempt": "2026-12-23T11:26:52.133Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:13.371Z",
-      "last_attempt": "2026-12-23T00:27:13.371Z",
+      "last_ok": "2026-12-23T11:26:52.968Z",
+      "last_attempt": "2026-12-23T11:26:52.968Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:48.636Z",
-      "last_attempt": "2026-12-23T00:27:48.636Z",
+      "last_ok": "2026-12-23T11:27:24.104Z",
+      "last_attempt": "2026-12-23T11:27:24.104Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 69,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:48.866Z",
-      "last_attempt": "2026-12-23T00:27:48.866Z",
+      "last_ok": "2026-12-23T11:27:24.412Z",
+      "last_attempt": "2026-12-23T11:27:24.412Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:55.609Z",
-      "last_attempt": "2026-12-23T00:27:55.609Z",
+      "last_ok": "2026-12-23T11:27:37.733Z",
+      "last_attempt": "2026-12-23T11:27:37.733Z",
       "error": null
     },
     "armory": {
       "ok": true,
       "count": 4,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:57.073Z",
-      "last_attempt": "2026-12-23T00:27:57.073Z",
+      "last_ok": "2026-12-23T11:27:39.222Z",
+      "last_attempt": "2026-12-23T11:27:39.222Z",
       "error": null
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:57.516Z",
-      "last_attempt": "2026-12-23T00:27:57.516Z",
+      "last_ok": "2026-12-23T11:27:40.030Z",
+      "last_attempt": "2026-12-23T11:27:40.030Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:27:57.881Z",
-      "last_attempt": "2026-12-23T00:27:57.881Z",
+      "last_ok": "2026-12-23T11:27:40.274Z",
+      "last_attempt": "2026-12-23T11:27:40.274Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-23T00:28:00.337Z",
-      "last_attempt": "2026-12-23T00:28:00.337Z",
+      "last_ok": "2026-12-23T11:27:42.816Z",
+      "last_attempt": "2026-12-23T11:27:42.816Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-23T00:28:00.934Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-15&end_date=2027-04-21"
+      "last_attempt": "2026-12-23T11:27:43.885Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-16&end_date=2027-04-22"
     }
   },
   "venues": {
@@ -7768,6 +7768,23 @@
       "genres": [
         "Classical"
       ]
+    },
+    {
+      "id": "91aa16cc7f7f74d7",
+      "date": "2027-02-20",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Mark Gostnell",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/20/mark-gostnell",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/20/mark-gostnell",
+      "genres": []
     },
     {
       "id": "e1d19cd59ce8626c",
