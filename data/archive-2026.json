@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2772,
+  "event_count": 2776,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -45937,6 +45937,25 @@
       "genres": []
     },
     {
+      "id": "0c25a7cb07bc3545",
+      "date": "2026-12-16",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "House Country Band",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
+      "genres": [
+        "Country"
+      ]
+    },
+    {
       "id": "7aeefd155e885196",
       "date": "2026-12-16",
       "start_raw": "1030",
@@ -46064,6 +46083,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "3956b4cafe139b57",
+      "date": "2026-12-17",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Wildegeeses",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
     },
     {
@@ -46553,6 +46589,23 @@
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
+      "genres": []
+    },
+    {
+      "id": "f26d6b0b67436f08",
+      "date": "2026-12-19",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Iryna",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
       "genres": []
     },
@@ -47087,6 +47140,23 @@
       "genres": [
         "Rock"
       ]
+    },
+    {
+      "id": "30ef5af5db1b7c06",
+      "date": "2026-12-20",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Jim Quinby",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
     },
     {
       "id": "3e041a8a36a524ab",
