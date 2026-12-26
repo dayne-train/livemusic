@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-25T21:28:37.446Z",
+  "generated_at": "2026-12-26T05:50:09.468Z",
   "source_timestamp": "12/24/2026 13:22",
-  "content_hash": "e2bb3e6a59c89cc7",
+  "content_hash": "cd734ed6df74c01f",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 114,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-25T21:28:01.321Z",
-      "last_attempt": "2026-12-25T21:28:01.321Z",
+      "last_ok": "2026-12-26T05:48:54.253Z",
+      "last_attempt": "2026-12-26T05:48:54.253Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:11.862Z",
-      "last_attempt": "2026-12-25T21:28:11.862Z",
+      "last_ok": "2026-12-26T05:48:54.659Z",
+      "last_attempt": "2026-12-26T05:48:54.659Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
+      "ok": true,
+      "count": 7,
+      "strategy": "live",
+      "last_ok": "2026-12-26T05:48:55.525Z",
+      "last_attempt": "2026-12-26T05:48:55.525Z",
+      "error": null
+    },
+    "sou_localist": {
       "ok": false,
       "count": 0,
       "strategy": null,
-      "last_ok": "2026-12-25T15:41:43.272Z",
-      "last_attempt": "2026-12-25T21:28:12.820Z",
-      "error": "page missing event blocks"
-    },
-    "sou_localist": {
-      "ok": true,
-      "count": 17,
-      "strategy": "live",
       "last_ok": "2026-12-25T21:28:13.046Z",
-      "last_attempt": "2026-12-25T21:28:13.046Z",
-      "error": null
+      "last_attempt": "2026-12-26T05:48:55.834Z",
+      "error": "The operation was aborted due to timeout"
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:16.492Z",
-      "last_attempt": "2026-12-25T21:28:16.492Z",
+      "last_ok": "2026-12-26T05:49:15.835Z",
+      "last_attempt": "2026-12-26T05:49:15.835Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,47 +48,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-25T21:28:16.900Z",
+      "last_attempt": "2026-12-26T05:49:16.278Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:19.292Z",
-      "last_attempt": "2026-12-25T21:28:19.292Z",
+      "last_ok": "2026-12-26T05:49:18.854Z",
+      "last_attempt": "2026-12-26T05:49:18.854Z",
       "error": null
     },
     "craterian": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-25T15:41:49.277Z",
-      "last_attempt": "2026-12-25T21:28:19.770Z",
-      "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-18"
+      "ok": true,
+      "count": 9,
+      "strategy": "live",
+      "last_ok": "2026-12-26T05:49:19.602Z",
+      "last_attempt": "2026-12-26T05:49:19.602Z",
+      "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:20.180Z",
-      "last_attempt": "2026-12-25T21:28:20.180Z",
+      "last_ok": "2026-12-26T05:49:55.358Z",
+      "last_attempt": "2026-12-26T05:49:55.358Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 69,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:20.456Z",
-      "last_attempt": "2026-12-25T21:28:20.456Z",
+      "last_ok": "2026-12-26T05:49:55.598Z",
+      "last_attempt": "2026-12-26T05:49:55.598Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:24.567Z",
-      "last_attempt": "2026-12-25T21:28:24.567Z",
+      "last_ok": "2026-12-26T05:50:02.649Z",
+      "last_attempt": "2026-12-26T05:50:02.649Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-25T21:28:25.764Z",
+      "last_attempt": "2026-12-26T05:50:04.360Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:26.381Z",
-      "last_attempt": "2026-12-25T21:28:26.381Z",
+      "last_ok": "2026-12-26T05:50:05.514Z",
+      "last_attempt": "2026-12-26T05:50:05.514Z",
       "error": null
     },
     "rogue_theatre": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-25T15:42:29.191Z",
-      "last_attempt": "2026-12-25T21:28:26.716Z",
-      "error": "fetch failed"
+      "ok": true,
+      "count": 6,
+      "strategy": "live",
+      "last_ok": "2026-12-26T05:50:05.798Z",
+      "last_attempt": "2026-12-26T05:50:05.798Z",
+      "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-25T21:28:36.871Z",
-      "last_attempt": "2026-12-25T21:28:36.871Z",
+      "last_ok": "2026-12-26T05:50:08.175Z",
+      "last_attempt": "2026-12-26T05:50:08.175Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-25T21:28:37.093Z",
+      "last_attempt": "2026-12-26T05:50:09.242Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-18&end_date=2027-04-24"
     }
   },
@@ -2733,8 +2733,7 @@
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt",
-        "sou_localist"
+        "musiclist_txt"
       ]
     },
     "Sam's Corner": {
@@ -3862,26 +3861,37 @@
         "musiclist_txt"
       ]
     },
-    "SOU Main Stage Theatre": {
-      "url": "https://events.sou.edu",
-      "city": "Ashland",
+    "Craterian Theater": {
+      "url": "https://craterian.org/",
+      "city": "Medford",
       "notes": "",
-      "address": "",
-      "region": "Ashland",
+      "address": "23 S Central Ave, Medford OR",
+      "region": "Medford",
       "type": "Other",
       "_sources": [
-        "sou_localist"
+        "craterian"
       ]
     },
-    "SOU": {
-      "url": "https://events.sou.edu",
-      "city": "Ashland",
+    "Rogue Theatre": {
+      "url": "https://www.roguetheatre.org/",
+      "city": "Grants Pass",
+      "notes": "",
+      "address": "",
+      "region": "GrantsPass",
+      "type": "Other",
+      "_sources": [
+        "rogue_theatre"
+      ]
+    },
+    "The Talent Club": {
+      "url": "https://talentclublive.com",
+      "city": "Talent",
       "notes": "",
       "address": "",
       "region": "Ashland",
-      "type": "Other",
+      "type": "Bar",
       "_sources": [
-        "sou_localist"
+        "talent_club"
       ]
     }
   },
@@ -4085,6 +4095,25 @@
       ]
     },
     {
+      "id": "43d246a699bf4856",
+      "date": "2026-12-20",
+      "start_raw": "1500",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Tomáseen Foley’s A Celtic Christmas",
+      "genre": "",
+      "link": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$30-$48 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
       "id": "30ef5af5db1b7c06",
       "date": "2026-12-20",
       "start_raw": "1700",
@@ -4285,26 +4314,6 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
-    },
-    {
-      "id": "bc850ddffdbe4565",
-      "date": "2026-12-25",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
     },
     {
       "id": "42fff730e763e33c",
@@ -4527,6 +4536,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "0ea64829cbaced43",
+      "date": "2026-12-26",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "f3f83fa08e848cbb",
@@ -5676,23 +5705,6 @@
       "genres": []
     },
     {
-      "id": "59e59f52d21b64bf",
-      "date": "2027-01-10",
-      "start_raw": "1930",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "Tereza Golombkova: Organ Recital",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "Join us January 10th at 7:30 PM for a Organ Recital by Tereza Golombkova. Featuring works by Balbastre, Bach, Vivaldi, Musil, Vierne and more!\n\n \n\nLocated at the Music Recital Hall, 450 S Mountain Ave",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": []
-    },
-    {
       "id": "0a306fb969e1cf0f",
       "date": "2027-01-11",
       "start_raw": "1700",
@@ -5764,6 +5776,23 @@
       ]
     },
     {
+      "id": "e73f09446e49c2d7",
+      "date": "2027-01-14",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "State of Terrapin (Night 1)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/state-of-terrapin/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/state-of-terrapin/",
+      "genres": []
+    },
+    {
       "id": "630b3f85319dd2ae",
       "date": "2027-01-15",
       "start_raw": "1400",
@@ -5796,20 +5825,20 @@
       "genres": []
     },
     {
-      "id": "d37cfead64379aa0",
+      "id": "47750c37264e759a",
       "date": "2027-01-15",
-      "start_raw": "1930",
-      "end_raw": "",
+      "start_raw": "2000",
+      "end_raw": "2200",
       "end_estimated": true,
-      "musician": "Rogue Valley Symphony Masterworks 3",
+      "musician": "State of Terrapin (Night 2)",
       "genre": "",
-      "link": "",
+      "link": "https://talentclublive.com/event/state-of-terrapin-2/",
       "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "Masterworks 3\n\nOCA - Ashland Performance 1/15/27\n\nFeaturing Geneva Lewis, violin\n\nThis program turns toward the rich musical traditions of Central and Eastern Europe, beginning with Dvorák’s Violin Co",
+      "venue": "The Talent Club",
+      "notes": "",
       "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/state-of-terrapin-2/",
       "genres": []
     },
     {
@@ -5881,6 +5910,23 @@
       "genres": [
         "Jazz"
       ]
+    },
+    {
+      "id": "dc3b1d5261164ac4",
+      "date": "2027-01-16",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "State of Terrapin (Night 3)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/state-of-terrapin-night-3/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/state-of-terrapin-night-3/",
+      "genres": []
     },
     {
       "id": "7d8a8a09cee4212c",
@@ -6049,6 +6095,23 @@
       "genres": []
     },
     {
+      "id": "ff4f459537848bad",
+      "date": "2027-01-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Banshee Tree with Sean Mclean and The Vibetenders",
+      "genre": "",
+      "link": "https://talentclublive.com/event/banshee-tree-with-sean-mclean-and-the-vibetenders/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/banshee-tree-with-sean-mclean-and-the-vibetenders/",
+      "genres": []
+    },
+    {
       "id": "1005919846892d7a",
       "date": "2027-01-23",
       "start_raw": "1030",
@@ -6135,6 +6198,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "43849e1128bed3de",
+      "date": "2027-01-24",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Naturally 7",
+      "genre": "",
+      "link": "https://craterian.org/event/naturally-7/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$32-$50 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/naturally-7/",
       "genres": []
     },
     {
@@ -6291,25 +6371,6 @@
       "genres": []
     },
     {
-      "id": "185fc55da3bde3a4",
-      "date": "2027-01-30",
-      "start_raw": "1500",
-      "end_raw": "1700",
-      "end_estimated": false,
-      "musician": "Chamber Music Concerts presents the Dudok Quartet Amsterdam",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "“The Dudok Quartet Amsterdam was quite simply revelatory. The players’ persistent delicacy, the freshly thought out balances between instrumental lines, the communication of music so familiar as somet",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
       "id": "c90975b4114b87b2",
       "date": "2027-01-30",
       "start_raw": "1630",
@@ -6342,6 +6403,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "35129de2283144ce",
+      "date": "2027-01-30",
+      "start_raw": "1900",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "3 Redneck Tenors",
+      "genre": "",
+      "link": "https://craterian.org/event/3-redneck-tenors/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$24-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/3-redneck-tenors/",
       "genres": []
     },
     {
@@ -6588,23 +6666,21 @@
       "genres": []
     },
     {
-      "id": "f54758098e6babd3",
+      "id": "ab040221abc76db7",
       "date": "2027-02-12",
-      "start_raw": "1930",
-      "end_raw": "2130",
+      "start_raw": "1900",
+      "end_raw": "2200",
       "end_estimated": false,
-      "musician": "Chamber Music Concerts presents Leticia Moreno & Friends (violin, bandoneon, piano, double bass)",
+      "musician": "80s kids",
       "genre": "",
-      "link": "",
+      "link": "https://craterian.org/event/80s-kids/",
       "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "Born in Spain and of Peruvian descent, Leticia Moreno is recognized as a truly exciting and versatile violinist who captivates audiences and critics alike with her natural charisma, virtuosity, and de",
+      "venue": "Craterian Theater",
+      "notes": "$36-$39 incl. fees",
       "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/80s-kids/",
+      "genres": []
     },
     {
       "id": "8969fc63226c4e23",
@@ -6777,25 +6853,6 @@
       "genres": []
     },
     {
-      "id": "5c8a4f0f5f7448af",
-      "date": "2027-02-19",
-      "start_raw": "1930",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "Rogue Valley Symphony Masterworks 4",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "OCA - Ashland Performance 2/19/27\n\nMasterworks 4\n\nFeaturing Marina Piccinini, flute\n\nProkofiev’s Symphony No. 1, written in the style of Haydn, combines classical clarity with modern harmonic language",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
       "id": "91aa16cc7f7f74d7",
       "date": "2027-02-20",
       "start_raw": "1030",
@@ -6902,44 +6959,6 @@
       "genres": []
     },
     {
-      "id": "aef97158f32e07be",
-      "date": "2027-02-25",
-      "start_raw": "2000",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
-      "id": "6e63f9ade8371508",
-      "date": "2027-02-26",
-      "start_raw": "2000",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
       "id": "008df6e93352b940",
       "date": "2027-02-27",
       "start_raw": "1030",
@@ -6955,26 +6974,6 @@
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/27/tim-amp-dave-with-jenika",
       "genres": []
-    },
-    {
-      "id": "e9c9a377d681066f",
-      "date": "2027-02-27",
-      "start_raw": "1500",
-      "end_raw": "1700",
-      "end_estimated": false,
-      "musician": "Chamber Music Concerts presents I Fagiolini vocal ensemble",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "In 1986 an Oxford University student group gave its first concert, with an eclectic a cappella mix of Monteverdi, Grieg, and Jazz. Forty years later, director Robert Hollingsworth and I Fagiolini cont",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical",
-        "Jazz"
-      ]
     },
     {
       "id": "86b841f5d3867cd5",
@@ -6993,25 +6992,6 @@
       "source_url": "https://local31pub.ai/events/the-fluid-druids/",
       "genres": [
         "Celtic"
-      ]
-    },
-    {
-      "id": "2ceb731a59f2b79d",
-      "date": "2027-02-27",
-      "start_raw": "2000",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
       ]
     },
     {
@@ -7066,86 +7046,6 @@
       "genres": []
     },
     {
-      "id": "7081c8420848e703",
-      "date": "2027-03-04",
-      "start_raw": "1930",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "SOU Percussion Ensemble Performance",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "Join us for our winter term performance by SOU Percussion Ensemble.\n\nThis event is FREE and open to the public. Parking is available for audiences attending. For those unable to attend in person, we a",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": []
-    },
-    {
-      "id": "4413b8d5043998a9",
-      "date": "2027-03-04",
-      "start_raw": "2000",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
-      "id": "c03019130e83e6ad",
-      "date": "2027-03-05",
-      "start_raw": "2000",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
-      "id": "271063f24af819ac",
-      "date": "2027-03-06",
-      "start_raw": "1400",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "merged_from": [
-        {
-          "source": "sou_localist",
-          "id": "5069359519b7a647"
-        }
-      ],
-      "genres": [
-        "Classical"
-      ]
-    },
-    {
       "id": "f571a0ee12b5e79c",
       "date": "2027-03-06",
       "start_raw": "1630",
@@ -7162,25 +7062,6 @@
       "source_url": "https://local31pub.ai/events/the-fluid-druids/",
       "genres": [
         "Celtic"
-      ]
-    },
-    {
-      "id": "4be8ccea7d532572",
-      "date": "2027-03-07",
-      "start_raw": "1400",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "The Threepenny Opera",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU Main Stage Theatre",
-      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical"
       ]
     },
     {
@@ -7215,23 +7096,6 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "f892de58ac9868ea",
-      "date": "2027-03-09",
-      "start_raw": "1930",
-      "end_raw": "",
-      "end_estimated": true,
-      "musician": "SOU MUSIX Ensemble Performance",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "SOU",
-      "notes": "MUSIX is SOU’s premiere house band. Students in MUSIX (both music majors and non-majors, undergrads and grads) write, perform, and record their own work for the band. Packed with diverse array of styl",
-      "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
       "genres": []
     },
     {
@@ -7273,24 +7137,21 @@
       ]
     },
     {
-      "id": "9e2dfdf37fbe9d03",
+      "id": "c2bd7b0b0ce4dc04",
       "date": "2027-03-12",
-      "start_raw": "1930",
-      "end_raw": "2130",
-      "end_estimated": false,
-      "musician": "Chamber Music Concerts presents the Pavel Haas Quartet",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "History That Doesn't Suck! w/ Prof. Greg Jackson",
       "genre": "",
-      "link": "",
+      "link": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
       "link_name": "",
-      "venue": "SOU Music Recital Hall",
-      "notes": "The Pavel Haas Quartet is revered across the globe for its richness of timbre, infectious passion, and intuitive rapport. Having performed at the world’s most prestigious concert halls and won five Gr",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
       "event_type": "Band",
-      "source": "sou_localist",
-      "source_url": null,
-      "genres": [
-        "Classical",
-        "World"
-      ]
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
+      "genres": []
     },
     {
       "id": "136a49c2c113c4ad",
@@ -7362,6 +7223,40 @@
       "genres": []
     },
     {
+      "id": "e4733606332d0cb6",
+      "date": "2027-03-15",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 1)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-1/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-1/",
+      "genres": []
+    },
+    {
+      "id": "a95f8116f368c704",
+      "date": "2027-03-16",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 2)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-2/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-2/",
+      "genres": []
+    },
+    {
       "id": "638625de12b4efac",
       "date": "2027-03-17",
       "start_raw": "2000",
@@ -7376,6 +7271,23 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/bertha-grateful-drag",
+      "genres": []
+    },
+    {
+      "id": "330d4c91c9bd13a9",
+      "date": "2027-03-17",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 3)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-3/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-3/",
       "genres": []
     },
     {
@@ -7412,6 +7324,23 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "0803bf9150b9d1bc",
+      "date": "2027-03-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Patrick Warburton Standup Comedy",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "genres": []
     },
     {
       "id": "5f02abe2983a0b11",
@@ -7620,6 +7549,23 @@
       ]
     },
     {
+      "id": "8d8363ddeb814cc4",
+      "date": "2027-04-03",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Phat Cat Swinger",
+      "genre": "",
+      "link": "https://craterian.org/event/phat-cat-swinger/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$46-$58 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/phat-cat-swinger/",
+      "genres": []
+    },
+    {
       "id": "87ba8f5dff831f0a",
       "date": "2027-04-04",
       "start_raw": "1700",
@@ -7687,6 +7633,25 @@
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": [
         "Country"
+      ]
+    },
+    {
+      "id": "c01b9707d2a42613",
+      "date": "2027-04-09",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "One Of These Nights: Eagles Tribute",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "genres": [
+        "Other"
       ]
     },
     {
@@ -7772,6 +7737,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "d4db4fcdb6efd51e",
+      "date": "2027-04-16",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "end_estimated": true,
+      "musician": "Take3 Dancing Queens: an ABBA Remix Party",
+      "genre": "",
+      "link": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$27-$42 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
       "genres": []
     },
     {
@@ -7863,6 +7845,40 @@
       ]
     },
     {
+      "id": "9885a6f373c69c62",
+      "date": "2027-04-24",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Pigs on the Wing: Beyond Pompeii Tickets | Rogue Theatre",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "genres": []
+    },
+    {
+      "id": "3fbd270f9e2fac13",
+      "date": "2027-05-01",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Mat & Savanna Shaw",
+      "genre": "",
+      "link": "https://craterian.org/event/mat-savanna-shaw/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$23-$46 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/mat-savanna-shaw/",
+      "genres": []
+    },
+    {
       "id": "48c9d21846d7afb5",
       "date": "2027-05-02",
       "start_raw": "1500",
@@ -7927,6 +7943,76 @@
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/cal-acdc-highway-to-hell",
       "genres": []
+    },
+    {
+      "id": "1415d3a78f50022c",
+      "date": "2027-05-14",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Amy Grant The Me That Remains Tour",
+      "genre": "",
+      "link": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$98-$114 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "genres": []
+    },
+    {
+      "id": "0f7b693a6283c9de",
+      "date": "2027-05-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "PEACHERINE RAGTIME SOCIETY ORCHESTRA",
+      "genre": "",
+      "link": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$34-$52 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "genres": []
+    },
+    {
+      "id": "7c00ba31e2d0039f",
+      "date": "2027-05-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Christopher Titus: Raised By Wolves",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "genres": []
+    },
+    {
+      "id": "635b1dfe669280de",
+      "date": "2027-05-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Wild Rumours Fleetwood Mac Tribute Tickets | Rogue Theatre",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "genres": [
+        "Other"
+      ]
     },
     {
       "id": "ef14baa70ecddca6",
