@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-26T05:50:09.468Z",
+  "generated_at": "2026-12-26T14:53:51.354Z",
   "source_timestamp": "12/24/2026 13:22",
-  "content_hash": "cd734ed6df74c01f",
+  "content_hash": "dce0ad5fa6bd1b0d",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 114,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-26T05:48:54.253Z",
-      "last_attempt": "2026-12-26T05:48:54.253Z",
+      "last_ok": "2026-12-26T14:53:01.746Z",
+      "last_attempt": "2026-12-26T14:53:01.746Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:48:54.659Z",
-      "last_attempt": "2026-12-26T05:48:54.659Z",
+      "last_ok": "2026-12-26T14:53:01.965Z",
+      "last_attempt": "2026-12-26T14:53:01.965Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:48:55.525Z",
-      "last_attempt": "2026-12-26T05:48:55.525Z",
+      "last_ok": "2026-12-26T14:53:02.872Z",
+      "last_attempt": "2026-12-26T14:53:02.872Z",
       "error": null
     },
     "sou_localist": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-25T21:28:13.046Z",
-      "last_attempt": "2026-12-26T05:48:55.834Z",
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 17,
+      "strategy": "live",
+      "last_ok": "2026-12-26T14:53:03.133Z",
+      "last_attempt": "2026-12-26T14:53:03.133Z",
+      "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:49:15.835Z",
-      "last_attempt": "2026-12-26T05:49:15.835Z",
+      "last_ok": "2026-12-26T14:53:04.765Z",
+      "last_attempt": "2026-12-26T14:53:04.765Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,47 +48,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-26T05:49:16.278Z",
+      "last_attempt": "2026-12-26T14:53:05.158Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:49:18.854Z",
-      "last_attempt": "2026-12-26T05:49:18.854Z",
+      "last_ok": "2026-12-26T14:53:07.371Z",
+      "last_attempt": "2026-12-26T14:53:07.371Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:49:19.602Z",
-      "last_attempt": "2026-12-26T05:49:19.602Z",
+      "last_ok": "2026-12-26T14:53:07.848Z",
+      "last_attempt": "2026-12-26T14:53:07.848Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:49:55.358Z",
-      "last_attempt": "2026-12-26T05:49:55.358Z",
+      "last_ok": "2026-12-26T14:53:38.390Z",
+      "last_attempt": "2026-12-26T14:53:38.390Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 69,
+      "count": 70,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:49:55.598Z",
-      "last_attempt": "2026-12-26T05:49:55.598Z",
+      "last_ok": "2026-12-26T14:53:38.689Z",
+      "last_attempt": "2026-12-26T14:53:38.689Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:50:02.649Z",
-      "last_attempt": "2026-12-26T05:50:02.649Z",
+      "last_ok": "2026-12-26T14:53:45.303Z",
+      "last_attempt": "2026-12-26T14:53:45.303Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-26T05:50:04.360Z",
+      "last_attempt": "2026-12-26T14:53:46.586Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:50:05.514Z",
-      "last_attempt": "2026-12-26T05:50:05.514Z",
+      "last_ok": "2026-12-26T14:53:47.083Z",
+      "last_attempt": "2026-12-26T14:53:47.083Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:50:05.798Z",
-      "last_attempt": "2026-12-26T05:50:05.798Z",
+      "last_ok": "2026-12-26T14:53:47.396Z",
+      "last_attempt": "2026-12-26T14:53:47.396Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-26T05:50:08.175Z",
-      "last_attempt": "2026-12-26T05:50:08.175Z",
+      "last_ok": "2026-12-26T14:53:50.255Z",
+      "last_attempt": "2026-12-26T14:53:50.255Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-26T05:50:09.242Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-18&end_date=2027-04-24"
+      "last_attempt": "2026-12-26T14:53:51.190Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-19&end_date=2027-04-25"
     }
   },
   "venues": {
@@ -2733,7 +2733,8 @@
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "sou_localist"
       ]
     },
     "Sam's Corner": {
@@ -3893,26 +3894,31 @@
       "_sources": [
         "talent_club"
       ]
+    },
+    "SOU Main Stage Theatre": {
+      "url": "https://events.sou.edu",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Other",
+      "_sources": [
+        "sou_localist"
+      ]
+    },
+    "SOU": {
+      "url": "https://events.sou.edu",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Other",
+      "_sources": [
+        "sou_localist"
+      ]
     }
   },
   "events": [
-    {
-      "id": "35eef7958b2d93a6",
-      "date": "2026-11-25",
-      "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Chrisman & Smith",
-      "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-zjncd",
-      "link_name": "",
-      "venue": "La Baguette",
-      "notes": "",
-      "event_type": "Band",
-      "source": "la_baguette",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-zjncd",
-      "genres": []
-    },
     {
       "id": "d262bbe53499b012",
       "date": "2026-11-28",
@@ -4017,26 +4023,6 @@
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-byz35",
       "genres": [
         "Country"
-      ]
-    },
-    {
-      "id": "2548cdd3216990bf",
-      "date": "2026-12-18",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": false,
-      "musician": "Josh Gross Troubadour Extraordinaire",
-      "genre": "",
-      "link": "https://local31pub.ai/events/josh-gross-troubadour-extraordinaire/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Solo folk-rock. His 2026 solo album, Late Bloomer, highlights acoustic songwriting, fingerstyle guitar, and storytelling, including a folk tribute to Oregon’s exploding whale. Band projects. Outside o",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/josh-gross-troubadour-extraordinaire/",
-      "genres": [
-        "Folk",
-        "Rock"
       ]
     },
     {
@@ -5705,6 +5691,23 @@
       "genres": []
     },
     {
+      "id": "59e59f52d21b64bf",
+      "date": "2027-01-10",
+      "start_raw": "1930",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "Tereza Golombkova: Organ Recital",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "Join us January 10th at 7:30 PM for a Organ Recital by Tereza Golombkova. Featuring works by Balbastre, Bach, Vivaldi, Musil, Vierne and more!\n\n \n\nLocated at the Music Recital Hall, 450 S Mountain Ave",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "0a306fb969e1cf0f",
       "date": "2027-01-11",
       "start_raw": "1700",
@@ -5821,6 +5824,23 @@
       "notes": "",
       "event_type": "Solo",
       "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "d37cfead64379aa0",
+      "date": "2027-01-15",
+      "start_raw": "1930",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "Rogue Valley Symphony Masterworks 3",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "Masterworks 3\n\nOCA - Ashland Performance 1/15/27\n\nFeaturing Geneva Lewis, violin\n\nThis program turns toward the rich musical traditions of Central and Eastern Europe, beginning with Dvorák’s Violin Co",
+      "event_type": "Band",
+      "source": "sou_localist",
       "source_url": null,
       "genres": []
     },
@@ -6371,6 +6391,25 @@
       "genres": []
     },
     {
+      "id": "185fc55da3bde3a4",
+      "date": "2027-01-30",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Chamber Music Concerts presents the Dudok Quartet Amsterdam",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "“The Dudok Quartet Amsterdam was quite simply revelatory. The players’ persistent delicacy, the freshly thought out balances between instrumental lines, the communication of music so familiar as somet",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
       "id": "c90975b4114b87b2",
       "date": "2027-01-30",
       "start_raw": "1630",
@@ -6683,6 +6722,25 @@
       "genres": []
     },
     {
+      "id": "f54758098e6babd3",
+      "date": "2027-02-12",
+      "start_raw": "1930",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "Chamber Music Concerts presents Leticia Moreno & Friends (violin, bandoneon, piano, double bass)",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "Born in Spain and of Peruvian descent, Leticia Moreno is recognized as a truly exciting and versatile violinist who captivates audiences and critics alike with her natural charisma, virtuosity, and de",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
       "id": "8969fc63226c4e23",
       "date": "2027-02-13",
       "start_raw": "1030",
@@ -6853,6 +6911,25 @@
       "genres": []
     },
     {
+      "id": "5c8a4f0f5f7448af",
+      "date": "2027-02-19",
+      "start_raw": "1930",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "Rogue Valley Symphony Masterworks 4",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "OCA - Ashland Performance 2/19/27\n\nMasterworks 4\n\nFeaturing Marina Piccinini, flute\n\nProkofiev’s Symphony No. 1, written in the style of Haydn, combines classical clarity with modern harmonic language",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
       "id": "91aa16cc7f7f74d7",
       "date": "2027-02-20",
       "start_raw": "1030",
@@ -6959,6 +7036,44 @@
       "genres": []
     },
     {
+      "id": "aef97158f32e07be",
+      "date": "2027-02-25",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
+      "id": "6e63f9ade8371508",
+      "date": "2027-02-26",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
       "id": "008df6e93352b940",
       "date": "2027-02-27",
       "start_raw": "1030",
@@ -6974,6 +7089,26 @@
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/2/27/tim-amp-dave-with-jenika",
       "genres": []
+    },
+    {
+      "id": "e9c9a377d681066f",
+      "date": "2027-02-27",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Chamber Music Concerts presents I Fagiolini vocal ensemble",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "In 1986 an Oxford University student group gave its first concert, with an eclectic a cappella mix of Monteverdi, Grieg, and Jazz. Forty years later, director Robert Hollingsworth and I Fagiolini cont",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical",
+        "Jazz"
+      ]
     },
     {
       "id": "86b841f5d3867cd5",
@@ -6992,6 +7127,25 @@
       "source_url": "https://local31pub.ai/events/the-fluid-druids/",
       "genres": [
         "Celtic"
+      ]
+    },
+    {
+      "id": "2ceb731a59f2b79d",
+      "date": "2027-02-27",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
       ]
     },
     {
@@ -7046,6 +7200,86 @@
       "genres": []
     },
     {
+      "id": "7081c8420848e703",
+      "date": "2027-03-04",
+      "start_raw": "1930",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "SOU Percussion Ensemble Performance",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "Join us for our winter term performance by SOU Percussion Ensemble.\n\nThis event is FREE and open to the public. Parking is available for audiences attending. For those unable to attend in person, we a",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "4413b8d5043998a9",
+      "date": "2027-03-04",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
+      "id": "c03019130e83e6ad",
+      "date": "2027-03-05",
+      "start_raw": "2000",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
+      "id": "271063f24af819ac",
+      "date": "2027-03-06",
+      "start_raw": "1400",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "merged_from": [
+        {
+          "source": "sou_localist",
+          "id": "5069359519b7a647"
+        }
+      ],
+      "genres": [
+        "Classical"
+      ]
+    },
+    {
       "id": "f571a0ee12b5e79c",
       "date": "2027-03-06",
       "start_raw": "1630",
@@ -7062,6 +7296,25 @@
       "source_url": "https://local31pub.ai/events/the-fluid-druids/",
       "genres": [
         "Celtic"
+      ]
+    },
+    {
+      "id": "4be8ccea7d532572",
+      "date": "2027-03-07",
+      "start_raw": "1400",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "The Threepenny Opera",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Main Stage Theatre",
+      "notes": "Murderous antihero Mackie Messer (a.k.a. Mack the Knife) slashes through Victorian London in The Threepenny Opera, Bertolt Brecht’s scandalous satire that electrified Weimar-era German audiences 400 t",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical"
       ]
     },
     {
@@ -7096,6 +7349,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "f892de58ac9868ea",
+      "date": "2027-03-09",
+      "start_raw": "1930",
+      "end_raw": "",
+      "end_estimated": true,
+      "musician": "SOU MUSIX Ensemble Performance",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU",
+      "notes": "MUSIX is SOU’s premiere house band. Students in MUSIX (both music majors and non-majors, undergrads and grads) write, perform, and record their own work for the band. Packed with diverse array of styl",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
       "genres": []
     },
     {
@@ -7134,6 +7404,26 @@
       "source_url": "https://hollytheatre.ticketspice.com/preservation-hall-jazz-band",
       "genres": [
         "Jazz"
+      ]
+    },
+    {
+      "id": "9e2dfdf37fbe9d03",
+      "date": "2027-03-12",
+      "start_raw": "1930",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "Chamber Music Concerts presents the Pavel Haas Quartet",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "SOU Music Recital Hall",
+      "notes": "The Pavel Haas Quartet is revered across the globe for its richness of timbre, infectious passion, and intuitive rapport. Having performed at the world’s most prestigious concert halls and won five Gr",
+      "event_type": "Band",
+      "source": "sou_localist",
+      "source_url": null,
+      "genres": [
+        "Classical",
+        "World"
       ]
     },
     {
@@ -7859,6 +8149,40 @@
       "event_type": "Band",
       "source": "rogue_theatre",
       "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "genres": []
+    },
+    {
+      "id": "5d1b486743734baa",
+      "date": "2027-04-25",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Jim Quinby",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "62ed11510ce7b3dc",
+      "date": "2027-04-25",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Open Mic",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Open Mic",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": []
     },
     {
