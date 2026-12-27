@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-27T05:40:16.668Z",
+  "generated_at": "2026-12-27T15:19:05.461Z",
   "source_timestamp": "12/24/2026 13:22",
-  "content_hash": "82cdcca18e0f2199",
+  "content_hash": "765a214aecbfc27e",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 114,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-27T05:40:01.023Z",
-      "last_attempt": "2026-12-27T05:40:01.023Z",
+      "last_ok": "2026-12-27T15:18:10.339Z",
+      "last_attempt": "2026-12-27T15:18:10.339Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:01.207Z",
-      "last_attempt": "2026-12-27T05:40:01.207Z",
+      "last_ok": "2026-12-27T15:18:10.516Z",
+      "last_attempt": "2026-12-27T15:18:10.516Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:38:55.399Z",
-      "last_attempt": "2026-12-27T05:40:02.229Z",
-      "error": "page missing event blocks"
+      "ok": true,
+      "count": 7,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:18:11.408Z",
+      "last_attempt": "2026-12-27T15:18:11.408Z",
+      "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:02.456Z",
-      "last_attempt": "2026-12-27T05:40:02.456Z",
+      "last_ok": "2026-12-27T15:18:11.750Z",
+      "last_attempt": "2026-12-27T15:18:11.750Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:04.619Z",
-      "last_attempt": "2026-12-27T05:40:04.619Z",
+      "last_ok": "2026-12-27T15:18:17.001Z",
+      "last_attempt": "2026-12-27T15:18:17.001Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-27T05:40:05.051Z",
+      "last_attempt": "2026-12-27T15:18:17.429Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:05.095Z",
-      "last_attempt": "2026-12-27T05:40:05.095Z",
+      "last_ok": "2026-12-27T15:18:19.781Z",
+      "last_attempt": "2026-12-27T15:18:19.781Z",
       "error": null
     },
     "craterian": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:39:02.609Z",
-      "last_attempt": "2026-12-27T05:40:05.777Z",
-      "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-19"
+      "ok": true,
+      "count": 9,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:18:20.407Z",
+      "last_attempt": "2026-12-27T15:18:20.407Z",
+      "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:06.162Z",
-      "last_attempt": "2026-12-27T05:40:06.162Z",
+      "last_ok": "2026-12-27T15:18:51.090Z",
+      "last_attempt": "2026-12-27T15:18:51.090Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 70,
+      "count": 68,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:06.359Z",
-      "last_attempt": "2026-12-27T05:40:06.359Z",
+      "last_ok": "2026-12-27T15:18:51.361Z",
+      "last_attempt": "2026-12-27T15:18:51.361Z",
       "error": null
     },
     "code4": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:39:52.757Z",
-      "last_attempt": "2026-12-27T05:40:14.255Z",
-      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-19"
+      "ok": true,
+      "count": 3,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:18:58.524Z",
+      "last_attempt": "2026-12-27T15:18:58.524Z",
+      "error": null
     },
     "armory": {
       "ok": false,
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-27T05:40:14.455Z",
+      "last_attempt": "2026-12-27T15:19:00.966Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:14.834Z",
-      "last_attempt": "2026-12-27T05:40:14.834Z",
+      "last_ok": "2026-12-27T15:19:01.367Z",
+      "last_attempt": "2026-12-27T15:19:01.367Z",
       "error": null
     },
     "rogue_theatre": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:39:54.625Z",
-      "last_attempt": "2026-12-27T05:40:15.243Z",
-      "error": "no show cards found"
+      "ok": true,
+      "count": 6,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:19:01.724Z",
+      "last_attempt": "2026-12-27T15:19:01.724Z",
+      "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:15.502Z",
-      "last_attempt": "2026-12-27T05:40:15.502Z",
+      "last_ok": "2026-12-27T15:19:04.582Z",
+      "last_attempt": "2026-12-27T15:19:04.582Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-27T05:40:16.365Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-19&end_date=2027-04-25"
+      "last_attempt": "2026-12-27T15:19:05.291Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-20&end_date=2027-04-26"
     }
   },
   "venues": {
@@ -758,7 +758,8 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "code4"
       ]
     },
     "Columbia Hotel": {
@@ -3861,6 +3862,39 @@
         "musiclist_txt"
       ]
     },
+    "Craterian Theater": {
+      "url": "https://craterian.org/",
+      "city": "Medford",
+      "notes": "",
+      "address": "23 S Central Ave, Medford OR",
+      "region": "Medford",
+      "type": "Other",
+      "_sources": [
+        "craterian"
+      ]
+    },
+    "Rogue Theatre": {
+      "url": "https://www.roguetheatre.org/",
+      "city": "Grants Pass",
+      "notes": "",
+      "address": "",
+      "region": "GrantsPass",
+      "type": "Other",
+      "_sources": [
+        "rogue_theatre"
+      ]
+    },
+    "The Talent Club": {
+      "url": "https://talentclublive.com",
+      "city": "Talent",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Bar",
+      "_sources": [
+        "talent_club"
+      ]
+    },
     "SOU Main Stage Theatre": {
       "url": "https://events.sou.edu",
       "city": "Ashland",
@@ -4009,41 +4043,22 @@
       "genres": []
     },
     {
-      "id": "ff1e8aa8ddf31aa4",
-      "date": "2026-12-19",
-      "start_raw": "1630",
-      "end_raw": "1830",
+      "id": "43d246a699bf4856",
+      "date": "2026-12-20",
+      "start_raw": "1500",
+      "end_raw": "2200",
       "end_estimated": false,
-      "musician": "The Fluid Druids",
+      "musician": "Tomáseen Foley’s A Celtic Christmas",
       "genre": "",
-      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
       "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "venue": "Craterian Theater",
+      "notes": "$30-$48 incl. fees",
       "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
       "genres": [
         "Celtic"
-      ]
-    },
-    {
-      "id": "c7ac32215cbfc75c",
-      "date": "2026-12-19",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": false,
-      "musician": "Eight Dollar Mountain",
-      "genre": "",
-      "link": "https://local31pub.ai/events/eight-dollar-mountain-3/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Eight Dollar Mountain is getting back on the train and heading to Local 31 Pub! Southern Oregon’s own Eight Dollar Mountain has been delivering their high-energy take on bluegrass for over 15 years to",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/eight-dollar-mountain-3/",
-      "genres": [
-        "Bluegrass"
       ]
     },
     {
@@ -4078,6 +4093,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "c6ac93375c2d9a6a",
+      "date": "2026-12-21",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-36/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
       "genres": []
     },
     {
@@ -4180,6 +4212,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "804b0bf135308eb6",
+      "date": "2026-12-24",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Nathan Stone",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
       "genres": []
     },
     {
@@ -4320,23 +4369,14 @@
       "end_raw": "1930",
       "musician": "Rick Millward",
       "genre": "",
-      "link": "https://bellefiorewine.com/event/live-music-rick-millward/",
+      "link": "",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "Rick Millward is a seasoned musician and songwriter who draws inspiration from a wide range of genres, including rock, country, and Americana.",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-rick-millward/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "7cdb90c50338f66d"
-        }
-      ],
-      "genres": [
-        "Country",
-        "Rock"
-      ]
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "c1d8d7b4cde8a8c3",
@@ -4670,6 +4710,23 @@
         "Bluegrass",
         "Celtic"
       ]
+    },
+    {
+      "id": "5b440f9d393d3941",
+      "date": "2026-12-28",
+      "start_raw": "1700",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Open Mic Night",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/open-mic-night-37/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Open Mic",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
+      "genres": []
     },
     {
       "id": "add72b358df0a9a4",
@@ -5675,6 +5732,23 @@
       ]
     },
     {
+      "id": "e73f09446e49c2d7",
+      "date": "2027-01-14",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "State of Terrapin (Night 1)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/state-of-terrapin/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/state-of-terrapin/",
+      "genres": []
+    },
+    {
       "id": "630b3f85319dd2ae",
       "date": "2027-01-15",
       "start_raw": "1400",
@@ -5721,6 +5795,23 @@
       "event_type": "Band",
       "source": "sou_localist",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "47750c37264e759a",
+      "date": "2027-01-15",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "State of Terrapin (Night 2)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/state-of-terrapin-2/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/state-of-terrapin-2/",
       "genres": []
     },
     {
@@ -5792,6 +5883,23 @@
       "genres": [
         "Jazz"
       ]
+    },
+    {
+      "id": "dc3b1d5261164ac4",
+      "date": "2027-01-16",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "State of Terrapin (Night 3)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/state-of-terrapin-night-3/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/state-of-terrapin-night-3/",
+      "genres": []
     },
     {
       "id": "7d8a8a09cee4212c",
@@ -5960,6 +6068,23 @@
       "genres": []
     },
     {
+      "id": "ff4f459537848bad",
+      "date": "2027-01-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Banshee Tree with Sean Mclean and The Vibetenders",
+      "genre": "",
+      "link": "https://talentclublive.com/event/banshee-tree-with-sean-mclean-and-the-vibetenders/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/banshee-tree-with-sean-mclean-and-the-vibetenders/",
+      "genres": []
+    },
+    {
       "id": "1005919846892d7a",
       "date": "2027-01-23",
       "start_raw": "1030",
@@ -6046,6 +6171,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "43849e1128bed3de",
+      "date": "2027-01-24",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Naturally 7",
+      "genre": "",
+      "link": "https://craterian.org/event/naturally-7/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$32-$50 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/naturally-7/",
       "genres": []
     },
     {
@@ -6253,6 +6395,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "35129de2283144ce",
+      "date": "2027-01-30",
+      "start_raw": "1900",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "3 Redneck Tenors",
+      "genre": "",
+      "link": "https://craterian.org/event/3-redneck-tenors/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$24-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/3-redneck-tenors/",
       "genres": []
     },
     {
@@ -6496,6 +6655,23 @@
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "ab040221abc76db7",
+      "date": "2027-02-12",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "80s kids",
+      "genre": "",
+      "link": "https://craterian.org/event/80s-kids/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$36-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/80s-kids/",
       "genres": []
     },
     {
@@ -7204,6 +7380,23 @@
       ]
     },
     {
+      "id": "c2bd7b0b0ce4dc04",
+      "date": "2027-03-12",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "History That Doesn't Suck! w/ Prof. Greg Jackson",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
+      "genres": []
+    },
+    {
       "id": "136a49c2c113c4ad",
       "date": "2027-03-13",
       "start_raw": "1600",
@@ -7273,6 +7466,40 @@
       "genres": []
     },
     {
+      "id": "e4733606332d0cb6",
+      "date": "2027-03-15",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 1)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-1/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-1/",
+      "genres": []
+    },
+    {
+      "id": "a95f8116f368c704",
+      "date": "2027-03-16",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 2)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-2/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-2/",
+      "genres": []
+    },
+    {
       "id": "638625de12b4efac",
       "date": "2027-03-17",
       "start_raw": "2000",
@@ -7287,6 +7514,23 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/bertha-grateful-drag",
+      "genres": []
+    },
+    {
+      "id": "330d4c91c9bd13a9",
+      "date": "2027-03-17",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "The Garcia Project (Night 3)",
+      "genre": "",
+      "link": "https://talentclublive.com/event/the-garcia-project-night-3/",
+      "link_name": "",
+      "venue": "The Talent Club",
+      "notes": "",
+      "event_type": "Band",
+      "source": "talent_club",
+      "source_url": "https://talentclublive.com/event/the-garcia-project-night-3/",
       "genres": []
     },
     {
@@ -7323,6 +7567,23 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "0803bf9150b9d1bc",
+      "date": "2027-03-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Patrick Warburton Standup Comedy",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
+      "genres": []
     },
     {
       "id": "5f02abe2983a0b11",
@@ -7531,6 +7792,23 @@
       ]
     },
     {
+      "id": "8d8363ddeb814cc4",
+      "date": "2027-04-03",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Phat Cat Swinger",
+      "genre": "",
+      "link": "https://craterian.org/event/phat-cat-swinger/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$46-$58 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/phat-cat-swinger/",
+      "genres": []
+    },
+    {
       "id": "87ba8f5dff831f0a",
       "date": "2027-04-04",
       "start_raw": "1700",
@@ -7598,6 +7876,25 @@
       "source_url": "http://www.wildgoosecafe.com/events.html",
       "genres": [
         "Country"
+      ]
+    },
+    {
+      "id": "c01b9707d2a42613",
+      "date": "2027-04-09",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "One Of These Nights: Eagles Tribute",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
+      "genres": [
+        "Other"
       ]
     },
     {
@@ -7683,6 +7980,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "d4db4fcdb6efd51e",
+      "date": "2027-04-16",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "end_estimated": true,
+      "musician": "Take3 Dancing Queens: an ABBA Remix Party",
+      "genre": "",
+      "link": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$27-$42 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
       "genres": []
     },
     {
@@ -7774,6 +8088,23 @@
       ]
     },
     {
+      "id": "9885a6f373c69c62",
+      "date": "2027-04-24",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Pigs on the Wing: Beyond Pompeii Tickets | Rogue Theatre",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
+      "genres": []
+    },
+    {
       "id": "5d1b486743734baa",
       "date": "2027-04-25",
       "start_raw": "1700",
@@ -7805,6 +8136,23 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
+    },
+    {
+      "id": "3fbd270f9e2fac13",
+      "date": "2027-05-01",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Mat & Savanna Shaw",
+      "genre": "",
+      "link": "https://craterian.org/event/mat-savanna-shaw/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$23-$46 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/mat-savanna-shaw/",
       "genres": []
     },
     {
@@ -7872,6 +8220,76 @@
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/cal-acdc-highway-to-hell",
       "genres": []
+    },
+    {
+      "id": "1415d3a78f50022c",
+      "date": "2027-05-14",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Amy Grant The Me That Remains Tour",
+      "genre": "",
+      "link": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$98-$114 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "genres": []
+    },
+    {
+      "id": "0f7b693a6283c9de",
+      "date": "2027-05-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "PEACHERINE RAGTIME SOCIETY ORCHESTRA",
+      "genre": "",
+      "link": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$34-$52 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "genres": []
+    },
+    {
+      "id": "7c00ba31e2d0039f",
+      "date": "2027-05-20",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Christopher Titus: Raised By Wolves",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
+      "genres": []
+    },
+    {
+      "id": "635b1dfe669280de",
+      "date": "2027-05-22",
+      "start_raw": "2000",
+      "end_raw": "2200",
+      "end_estimated": true,
+      "musician": "Wild Rumours Fleetwood Mac Tribute Tickets | Rogue Theatre",
+      "genre": "",
+      "link": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "link_name": "",
+      "venue": "Rogue Theatre",
+      "notes": "Doors 7:00 PM",
+      "event_type": "Band",
+      "source": "rogue_theatre",
+      "source_url": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
+      "genres": [
+        "Other"
+      ]
     },
     {
       "id": "ef14baa70ecddca6",

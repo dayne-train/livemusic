@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T05:40:16.668Z",
+  "fetched_at": "2026-12-27T15:19:05.461Z",
   "source_timestamp": "12/24/2026 13:22",
   "bytes": 48433,
   "sources": {
@@ -7,40 +7,40 @@
       "ok": true,
       "count": 114,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-27T05:40:01.023Z",
-      "last_attempt": "2026-12-27T05:40:01.023Z",
+      "last_ok": "2026-12-27T15:18:10.339Z",
+      "last_attempt": "2026-12-27T15:18:10.339Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:01.207Z",
-      "last_attempt": "2026-12-27T05:40:01.207Z",
+      "last_ok": "2026-12-27T15:18:10.516Z",
+      "last_attempt": "2026-12-27T15:18:10.516Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:38:55.399Z",
-      "last_attempt": "2026-12-27T05:40:02.229Z",
-      "error": "page missing event blocks"
+      "ok": true,
+      "count": 7,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:18:11.408Z",
+      "last_attempt": "2026-12-27T15:18:11.408Z",
+      "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:02.456Z",
-      "last_attempt": "2026-12-27T05:40:02.456Z",
+      "last_ok": "2026-12-27T15:18:11.750Z",
+      "last_attempt": "2026-12-27T15:18:11.750Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:04.619Z",
-      "last_attempt": "2026-12-27T05:40:04.619Z",
+      "last_ok": "2026-12-27T15:18:17.001Z",
+      "last_attempt": "2026-12-27T15:18:17.001Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,79 +48,79 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-27T05:40:05.051Z",
+      "last_attempt": "2026-12-27T15:18:17.429Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:05.095Z",
-      "last_attempt": "2026-12-27T05:40:05.095Z",
+      "last_ok": "2026-12-27T15:18:19.781Z",
+      "last_attempt": "2026-12-27T15:18:19.781Z",
       "error": null
     },
     "craterian": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:39:02.609Z",
-      "last_attempt": "2026-12-27T05:40:05.777Z",
-      "error": "HTTP 403 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-19"
+      "ok": true,
+      "count": 9,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:18:20.407Z",
+      "last_attempt": "2026-12-27T15:18:20.407Z",
+      "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:06.162Z",
-      "last_attempt": "2026-12-27T05:40:06.162Z",
+      "last_ok": "2026-12-27T15:18:51.090Z",
+      "last_attempt": "2026-12-27T15:18:51.090Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 70,
+      "count": 68,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:06.359Z",
-      "last_attempt": "2026-12-27T05:40:06.359Z",
+      "last_ok": "2026-12-27T15:18:51.361Z",
+      "last_attempt": "2026-12-27T15:18:51.361Z",
       "error": null
     },
     "code4": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:39:52.757Z",
-      "last_attempt": "2026-12-27T05:40:14.255Z",
-      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-19"
+      "ok": true,
+      "count": 3,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:18:58.524Z",
+      "last_attempt": "2026-12-27T15:18:58.524Z",
+      "error": null
     },
     "armory": {
       "ok": false,
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-27T05:40:14.455Z",
+      "last_attempt": "2026-12-27T15:19:00.966Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:14.834Z",
-      "last_attempt": "2026-12-27T05:40:14.834Z",
+      "last_ok": "2026-12-27T15:19:01.367Z",
+      "last_attempt": "2026-12-27T15:19:01.367Z",
       "error": null
     },
     "rogue_theatre": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-26T23:39:54.625Z",
-      "last_attempt": "2026-12-27T05:40:15.243Z",
-      "error": "no show cards found"
+      "ok": true,
+      "count": 6,
+      "strategy": "live",
+      "last_ok": "2026-12-27T15:19:01.724Z",
+      "last_attempt": "2026-12-27T15:19:01.724Z",
+      "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-27T05:40:15.502Z",
-      "last_attempt": "2026-12-27T05:40:15.502Z",
+      "last_ok": "2026-12-27T15:19:04.582Z",
+      "last_attempt": "2026-12-27T15:19:04.582Z",
       "error": null
     },
     "ashland_news": {
@@ -128,13 +128,13 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-27T05:40:16.365Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-19&end_date=2027-04-25"
+      "last_attempt": "2026-12-27T15:19:05.291Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-20&end_date=2027-04-26"
     }
   },
-  "event_count": 232,
-  "venue_count": 340,
-  "deduped": 12,
-  "archived": 27,
-  "content_hash": "82cdcca18e0f2199"
+  "event_count": 255,
+  "venue_count": 343,
+  "deduped": 11,
+  "archived": 40,
+  "content_hash": "765a214aecbfc27e"
 }
