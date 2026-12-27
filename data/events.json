@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-27T15:19:05.461Z",
-  "source_timestamp": "12/24/2026 13:22",
-  "content_hash": "765a214aecbfc27e",
+  "generated_at": "2026-12-27T20:39:48.958Z",
+  "source_timestamp": "12/27/2026 10:12",
+  "content_hash": "022fc1cd37c4a8c8",
   "sources": {
     "musiclist_txt": {
       "ok": true,
-      "count": 114,
+      "count": 190,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-27T15:18:10.339Z",
-      "last_attempt": "2026-12-27T15:18:10.339Z",
+      "last_ok": "2026-12-27T20:38:49.245Z",
+      "last_attempt": "2026-12-27T20:38:49.245Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:10.516Z",
-      "last_attempt": "2026-12-27T15:18:10.516Z",
+      "last_ok": "2026-12-27T20:38:49.464Z",
+      "last_attempt": "2026-12-27T20:38:49.464Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:11.408Z",
-      "last_attempt": "2026-12-27T15:18:11.408Z",
+      "last_ok": "2026-12-27T20:38:50.411Z",
+      "last_attempt": "2026-12-27T20:38:50.411Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:11.750Z",
-      "last_attempt": "2026-12-27T15:18:11.750Z",
+      "last_ok": "2026-12-27T20:38:50.735Z",
+      "last_attempt": "2026-12-27T20:38:50.735Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:17.001Z",
-      "last_attempt": "2026-12-27T15:18:17.001Z",
+      "last_ok": "2026-12-27T20:38:55.443Z",
+      "last_attempt": "2026-12-27T20:38:55.443Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,47 +48,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-27T15:18:17.429Z",
+      "last_attempt": "2026-12-27T20:38:55.792Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:19.781Z",
-      "last_attempt": "2026-12-27T15:18:19.781Z",
+      "last_ok": "2026-12-27T20:38:58.051Z",
+      "last_attempt": "2026-12-27T20:38:58.051Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:20.407Z",
-      "last_attempt": "2026-12-27T15:18:20.407Z",
+      "last_ok": "2026-12-27T20:38:58.512Z",
+      "last_attempt": "2026-12-27T20:38:58.512Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:51.090Z",
-      "last_attempt": "2026-12-27T15:18:51.090Z",
+      "last_ok": "2026-12-27T20:39:34.866Z",
+      "last_attempt": "2026-12-27T20:39:34.866Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 68,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:51.361Z",
-      "last_attempt": "2026-12-27T15:18:51.361Z",
+      "last_ok": "2026-12-27T20:39:35.164Z",
+      "last_attempt": "2026-12-27T20:39:35.164Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:18:58.524Z",
-      "last_attempt": "2026-12-27T15:18:58.524Z",
+      "last_ok": "2026-12-27T20:39:43.090Z",
+      "last_attempt": "2026-12-27T20:39:43.090Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-27T15:19:00.966Z",
+      "last_attempt": "2026-12-27T20:39:44.280Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:19:01.367Z",
-      "last_attempt": "2026-12-27T15:19:01.367Z",
+      "last_ok": "2026-12-27T20:39:44.729Z",
+      "last_attempt": "2026-12-27T20:39:44.729Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:19:01.724Z",
-      "last_attempt": "2026-12-27T15:19:01.724Z",
+      "last_ok": "2026-12-27T20:39:45.083Z",
+      "last_attempt": "2026-12-27T20:39:45.083Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-27T15:19:04.582Z",
-      "last_attempt": "2026-12-27T15:19:04.582Z",
+      "last_ok": "2026-12-27T20:39:47.868Z",
+      "last_attempt": "2026-12-27T20:39:47.868Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-27T15:19:05.291Z",
+      "last_attempt": "2026-12-27T20:39:48.680Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-20&end_date=2027-04-26"
     }
   },
@@ -5161,12 +5161,12 @@
       "genres": []
     },
     {
-      "id": "9b506a6a033e26ca",
+      "id": "a2cc69646b946555",
       "date": "2027-01-02",
       "start_raw": "1600",
       "end_raw": "1800",
-      "musician": "Deluxe",
-      "genre": "classic rock, blues",
+      "musician": "John Ivey",
+      "genre": "",
       "link": "",
       "link_name": "",
       "venue": "Rellik Winery",
@@ -5174,10 +5174,7 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
-      "genres": [
-        "Blues",
-        "Rock"
-      ]
+      "genres": []
     },
     {
       "id": "e484297f81f84af6",
@@ -5300,6 +5297,22 @@
       "genres": []
     },
     {
+      "id": "b2fa0fb63be25461",
+      "date": "2027-01-03",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Erika Jamz",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "d4231aa68cf43c00",
       "date": "2027-01-03",
       "start_raw": "1600",
@@ -5381,11 +5394,10 @@
       "genres": []
     },
     {
-      "id": "ed48b7e255a24f02",
+      "id": "d6117073b6d767e1",
       "date": "2027-01-06",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-mxees",
@@ -5393,8 +5405,14 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-mxees",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "ed48b7e255a24f02"
+        }
+      ],
       "genres": []
     },
     {
@@ -5432,6 +5450,22 @@
       "genres": []
     },
     {
+      "id": "b1cea0fd9429d751",
+      "date": "2027-01-06",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "musician": "Trevor Hanks",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Weekend Beer Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "c460a34466ea0442",
       "date": "2027-01-07",
       "start_raw": "1800",
@@ -5454,6 +5488,38 @@
       "genres": []
     },
     {
+      "id": "ef08c5abc8dfee04",
+      "date": "2027-01-07",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "e1928a5a3ff13456",
+      "date": "2027-01-08",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Neil Mangicaro",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "1f30537f6916b239",
       "date": "2027-01-08",
       "start_raw": "1700",
@@ -5463,6 +5529,22 @@
       "link": "",
       "link_name": "",
       "venue": "Schmidt Vineyard",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "2d7c6e6a6ae194e3",
+      "date": "2027-01-08",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "The Wild Geeses",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -5486,6 +5568,40 @@
       "genres": []
     },
     {
+      "id": "e6733709d9f73bb3",
+      "date": "2027-01-08",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "7b8c2479a1c8180b",
+      "date": "2027-01-09",
+      "start_raw": "1030",
+      "end_raw": "1300",
+      "musician": "Peter Anastos Jazz",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Jazz"
+      ]
+    },
+    {
       "id": "d753ed610d05338d",
       "date": "2027-01-09",
       "start_raw": "1030",
@@ -5500,6 +5616,22 @@
       "event_type": "Band",
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/9/petet-ansetts",
+      "genres": []
+    },
+    {
+      "id": "64f16cd2f3340796",
+      "date": "2027-01-09",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Vinyl Tap",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -5538,6 +5670,22 @@
       "genres": []
     },
     {
+      "id": "5c4517817b6c5f8f",
+      "date": "2027-01-09",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "JustaDuo",
+      "genre": "easy listening",
+      "link": "",
+      "link_name": "",
+      "venue": "Belle Fiore",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "3b2c7881261c9c47",
       "date": "2027-01-09",
       "start_raw": "1800",
@@ -5547,6 +5695,38 @@
       "link": "",
       "link_name": "",
       "venue": "Moxie Brew",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "7388a80882629673",
+      "date": "2027-01-09",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "The Paper Flares",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "bde9eb146ffe2e61",
+      "date": "2027-01-10",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Mike Brons",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Daisy Creek Vineyard",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -5586,6 +5766,22 @@
       "genres": []
     },
     {
+      "id": "bf861818e44f5777",
+      "date": "2027-01-10",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Aimee Barbuto",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "d41e763a598be10f",
       "date": "2027-01-10",
       "start_raw": "1600",
@@ -5610,11 +5806,10 @@
       ]
     },
     {
-      "id": "b66f5a160f906cd9",
+      "id": "4a8ff485d8634585",
       "date": "2027-01-10",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -5622,8 +5817,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "b66f5a160f906cd9"
+        }
+      ],
       "genres": []
     },
     {
@@ -5677,11 +5878,10 @@
       "genres": []
     },
     {
-      "id": "e58ceb809195832f",
+      "id": "96f1190665bd686c",
       "date": "2027-01-13",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "House Country Band",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-djjla",
@@ -5689,11 +5889,33 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-djjla",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "e58ceb809195832f"
+        }
+      ],
       "genres": [
         "Country"
       ]
+    },
+    {
+      "id": "20e1b77c6be2b8eb",
+      "date": "2027-01-13",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "musician": "Bekkah McAlvage",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Weekend Beer Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "8cad22e0f2ac2ba0",
@@ -5713,11 +5935,10 @@
       "genres": []
     },
     {
-      "id": "c3eea8717063e62b",
+      "id": "c63959a1775aaa4c",
       "date": "2027-01-14",
       "start_raw": "1800",
       "end_raw": "2030",
-      "end_estimated": false,
       "musician": "Sage Meadows Country Band",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -5725,11 +5946,33 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "c3eea8717063e62b"
+        }
+      ],
       "genres": [
         "Country"
       ]
+    },
+    {
+      "id": "94f134c87f0ea855",
+      "date": "2027-01-14",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Max Mackey",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "e73f09446e49c2d7",
@@ -5765,6 +6008,38 @@
       "genres": []
     },
     {
+      "id": "69122766d160a5db",
+      "date": "2027-01-15",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jared Gutridge",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "57a46f8e7095cfd7",
+      "date": "2027-01-15",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Dennis Konecny",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "227e8d5a357d9c15",
       "date": "2027-01-15",
       "start_raw": "1700",
@@ -5779,6 +6054,40 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "49eb754bad8ccdd7",
+      "date": "2027-01-15",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Swift Music",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "c8846a30ecbae441",
+      "date": "2027-01-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Billy Rock Trio",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Rock"
+      ]
     },
     {
       "id": "d37cfead64379aa0",
@@ -5815,11 +6124,10 @@
       "genres": []
     },
     {
-      "id": "e361267a335c994b",
+      "id": "a4ddcabf5b3e8836",
       "date": "2027-01-16",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "Clementine",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/16/clementine",
@@ -5827,8 +6135,14 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/16/clementine",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "e361267a335c994b"
+        }
+      ],
       "genres": []
     },
     {
@@ -5841,6 +6155,22 @@
       "link": "",
       "link_name": "",
       "venue": "Naumes Suncrest Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "3757560af4ea1c53",
+      "date": "2027-01-16",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "The Smokin' Gundersons",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -5885,6 +6215,38 @@
       ]
     },
     {
+      "id": "386d605d3e38baeb",
+      "date": "2027-01-16",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Cobra Lilies",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "ffa56dc060f88d10",
+      "date": "2027-01-16",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Bryan Oliver Trio",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "dc3b1d5261164ac4",
       "date": "2027-01-16",
       "start_raw": "2000",
@@ -5899,6 +6261,38 @@
       "event_type": "Band",
       "source": "talent_club",
       "source_url": "https://talentclublive.com/event/state-of-terrapin-night-3/",
+      "genres": []
+    },
+    {
+      "id": "1fbf88b430270c1c",
+      "date": "2027-01-17",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Daisy Creek Vineyard",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "91ee96a19639d556",
+      "date": "2027-01-17",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "David Pinsky & Phil Newton",
+      "genre": "",
+      "link": "",
+      "link_name": "David Pinsky",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -5937,11 +6331,10 @@
       ]
     },
     {
-      "id": "a64012f17127f6b2",
+      "id": "5c29e9d36a2b8435",
       "date": "2027-01-17",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -5949,8 +6342,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "a64012f17127f6b2"
+        }
+      ],
       "genres": []
     },
     {
@@ -6019,11 +6418,10 @@
       "genres": []
     },
     {
-      "id": "210284efd0a57ecc",
+      "id": "9d49627d0bcbff10",
       "date": "2027-01-20",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "Chrisman & Smith",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-j4ett",
@@ -6031,8 +6429,14 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-j4ett",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "210284efd0a57ecc"
+        }
+      ],
       "genres": []
     },
     {
@@ -6052,6 +6456,73 @@
       "genres": []
     },
     {
+      "id": "ea308f7b272f5dd0",
+      "date": "2027-01-20",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "musician": "Starvation Heights",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Weekend Beer Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "04985a8c880f6d66",
+      "date": "2027-01-21",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Jared Gutridge",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "873e1aa75f42831e",
+      "date": "2027-01-22",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "d171cea68217c5a0",
+      "date": "2027-01-22",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Deluxe",
+      "genre": "classic rock, blues",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Blues",
+        "Rock"
+      ]
+    },
+    {
       "id": "7e218df57393be36",
       "date": "2027-01-22",
       "start_raw": "1730",
@@ -6061,6 +6532,38 @@
       "link": "",
       "link_name": "",
       "venue": "South Stage Cellars",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "fa2e34ac148b8785",
+      "date": "2027-01-22",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Gafas Oscuras Trio",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "bd219883ff8115ca",
+      "date": "2027-01-22",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "David Pinsky & Phil Newton",
+      "genre": "",
+      "link": "",
+      "link_name": "David Pinsky",
+      "venue": "Bella Union",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
@@ -6107,6 +6610,22 @@
       "genres": []
     },
     {
+      "id": "e980a84db4838e38",
+      "date": "2027-01-23",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Jared Gutridge",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "2372ab8f35c0676e",
       "date": "2027-01-23",
       "start_raw": "1630",
@@ -6124,6 +6643,38 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "962f065b839d1c15",
+      "date": "2027-01-23",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "The Doctor Is In",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "4073481e1d4c6537",
+      "date": "2027-01-23",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Velvet Cheeta",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "b05f3ba179150152",
@@ -6158,6 +6709,54 @@
       "genres": []
     },
     {
+      "id": "c860c7d025c02849",
+      "date": "2027-01-24",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Aimee Barbuto",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Daisy Creek Vineyard",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "d6b65e0e851de906",
+      "date": "2027-01-24",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Enoch and David",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Sams Creek Cellars",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "bc3c9ee88691d51a",
+      "date": "2027-01-24",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "musician": "Nick Garrett-Powell",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Naumes Suncrest Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "542bf116d780dcf5",
       "date": "2027-01-24",
       "start_raw": "1500",
@@ -6167,7 +6766,7 @@
       "link": "",
       "link_name": "Cathy Bolton",
       "venue": "Ol' Barney",
-      "notes": "",
+      "notes": "with HERMAN DENNINGTON and CHRIS RUBIO",
       "event_type": "Solo",
       "source": "musiclist_txt",
       "source_url": null,
@@ -6191,7 +6790,23 @@
       "genres": []
     },
     {
-      "id": "15561e10818e3b4d",
+      "id": "b0f2f8cc6b5c76e3",
+      "date": "2027-01-24",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "JustaDuo",
+      "genre": "easy listening",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "16fe1ba0753c8161",
       "date": "2027-01-24",
       "start_raw": "1600",
       "end_raw": "1800",
@@ -6202,8 +6817,14 @@
       "venue": "Roxy Ann Winery",
       "notes": "Join us at RoxyAnn Winery for a Sunday afternoon of dancing and fun as we welcome Southern Oregon’s Dennis Konecny to the tasting room! Listen to live music while sipping on some delicious & award-win",
       "event_type": "Band",
-      "source": "tribe_ics:roxyann",
+      "source": "musiclist_txt",
       "source_url": "https://roxyann.com/event/music-wine-series-featuring-dennis-konecny-january-24/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "15561e10818e3b4d"
+        }
+      ],
       "genres": []
     },
     {
@@ -6223,11 +6844,10 @@
       "genres": []
     },
     {
-      "id": "3b82c41d05b487e2",
+      "id": "15c4d03413c2af4c",
       "date": "2027-01-24",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6235,8 +6855,14 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "3b82c41d05b487e2"
+        }
+      ],
       "genres": []
     },
     {
@@ -6273,11 +6899,26 @@
       "genres": []
     },
     {
-      "id": "60e75e7cab9a6705",
+      "id": "ba58f75e77196b3a",
+      "date": "2027-01-25",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Cathy Bolton",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "71d2f02a7cff1659",
       "date": "2027-01-27",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "House Country Band",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-7y7bg",
@@ -6285,27 +6926,86 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/17/house-country-band-53kda-3dx4t-a5lg5-j9wam-4p8mp-tt9m8-dbarh-stfrd-7y7bg",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "60e75e7cab9a6705"
+        }
+      ],
       "genres": [
         "Country"
       ]
     },
     {
-      "id": "7f445f0f5908f230",
+      "id": "bb5c0a7863854f7d",
+      "date": "2027-01-27",
+      "start_raw": "1800",
+      "end_raw": "2030",
+      "musician": "Neil Mangicaro",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Weekend Beer Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "dd5931c3f9115f19",
       "date": "2027-01-28",
       "start_raw": "1800",
       "end_raw": "2030",
-      "end_estimated": false,
-      "musician": "Barn Bats",
+      "musician": "Barn Bats Music",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
       "link_name": "",
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "7f445f0f5908f230"
+        }
+      ],
+      "genres": []
+    },
+    {
+      "id": "a5eb42c0afb4d586",
+      "date": "2027-01-28",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Phillip Reed",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "9f7eb799419c8ee2",
+      "date": "2027-01-29",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Lisa and Dean",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -6327,11 +7027,26 @@
       ]
     },
     {
-      "id": "81948ae9782e291a",
+      "id": "0bc25bc8183414ce",
+      "date": "2027-01-29",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Shabby Guys",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "74d10e5ab296a3b2",
       "date": "2027-01-30",
       "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
+      "end_raw": "1300",
       "musician": "Denise Deneaux",
       "genre": "",
       "link": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/30/denise-deneaux",
@@ -6339,8 +7054,14 @@
       "venue": "La Baguette",
       "notes": "",
       "event_type": "Band",
-      "source": "la_baguette",
+      "source": "musiclist_txt",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2027/1/30/denise-deneaux",
+      "merged_from": [
+        {
+          "source": "la_baguette",
+          "id": "81948ae9782e291a"
+        }
+      ],
       "genres": []
     },
     {
@@ -6398,6 +7119,38 @@
       "genres": []
     },
     {
+      "id": "c60f2c845bbac819",
+      "date": "2027-01-30",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Colton Ort",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Art Bop Beer Co",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "4c9090e6839e617a",
+      "date": "2027-01-30",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Shabby Guys",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "35129de2283144ce",
       "date": "2027-01-30",
       "start_raw": "1900",
@@ -6412,6 +7165,22 @@
       "event_type": "Band",
       "source": "craterian",
       "source_url": "https://craterian.org/event/3-redneck-tenors/",
+      "genres": []
+    },
+    {
+      "id": "f23d5e4953e2ad39",
+      "date": "2027-01-31",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Duo Sonorous",
+      "genre": "",
+      "link": "",
+      "link_name": "Jen Ambrose",
+      "venue": "Daisy Creek Vineyard",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -6431,11 +7200,10 @@
       "genres": []
     },
     {
-      "id": "02f1d35b985a9fae",
+      "id": "04694c4b2ee87d9c",
       "date": "2027-01-31",
       "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
+      "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6443,9 +7211,35 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "02f1d35b985a9fae"
+        }
+      ],
       "genres": []
+    },
+    {
+      "id": "371e49f139a37a80",
+      "date": "2027-01-31",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Robbie Dacosta",
+      "genre": "blues, classic rock, pop, variety",
+      "link": "",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Blues",
+        "Rock",
+        "Pop"
+      ]
     },
     {
       "id": "39279b75fdabba5f",
@@ -6501,11 +7295,10 @@
       "genres": []
     },
     {
-      "id": "cb0b0d8ca8e68b2a",
+      "id": "f037727b25d0ecd0",
       "date": "2027-02-04",
       "start_raw": "1800",
       "end_raw": "2030",
-      "end_estimated": false,
       "musician": "Craig Martin",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
@@ -6513,8 +7306,78 @@
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
-      "source": "venue_ics:wildgoose",
+      "source": "musiclist_txt",
       "source_url": "http://www.wildgoosecafe.com/events.html",
+      "merged_from": [
+        {
+          "source": "venue_ics",
+          "id": "cb0b0d8ca8e68b2a"
+        }
+      ],
+      "genres": []
+    },
+    {
+      "id": "dd320be8fbf8c929",
+      "date": "2027-02-04",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Nathan Stone",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "918b22435ba668bf",
+      "date": "2027-02-05",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "d9c22cf4a0a78fc0",
+      "date": "2027-02-05",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Neil Mangicaro",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "363190e2070eeefc",
+      "date": "2027-02-05",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "JustaDuo",
+      "genre": "easy listening",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -6535,6 +7398,22 @@
       "genres": []
     },
     {
+      "id": "ea33f2fc9a22ce65",
+      "date": "2027-02-06",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "Redwood Empire",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Rellik Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "727a2b536302b635",
       "date": "2027-02-06",
       "start_raw": "1630",
@@ -6552,6 +7431,22 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "a5d7474d66a915bd",
+      "date": "2027-02-06",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Bryan Oliver Trio",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "5371576e53d0ba34",
@@ -6642,6 +7537,38 @@
       ]
     },
     {
+      "id": "7968072899fb2bc9",
+      "date": "2027-02-11",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "714dc86de0e9dcf7",
+      "date": "2027-02-12",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jared Gutridge",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "dace6e96e3159210",
       "date": "2027-02-12",
       "start_raw": "1700",
@@ -6653,6 +7580,22 @@
       "venue": "Rellik Winery",
       "notes": "",
       "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "5e158b196565c432",
+      "date": "2027-02-12",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
@@ -6730,6 +7673,54 @@
       ]
     },
     {
+      "id": "8feeb40dd8a32c5c",
+      "date": "2027-02-13",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "John Ivey",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Stone River Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "8aa4b4a5dd1ed6ae",
+      "date": "2027-02-13",
+      "start_raw": "1730",
+      "end_raw": "1930",
+      "musician": "Cathy Bolton",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Local Vines Wine Bar",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "bf5053dd1c261b6f",
+      "date": "2027-02-13",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "Adam Gabriel & The Cavaliers",
+      "genre": "",
+      "link": "",
+      "link_name": "Adam Gabriel",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
       "id": "5ea5281799cd24c7",
       "date": "2027-02-13",
       "start_raw": "2000",
@@ -6744,6 +7735,38 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/lucius-a-history-worth-repeating",
+      "genres": []
+    },
+    {
+      "id": "e6ce29262fc21533",
+      "date": "2027-02-14",
+      "start_raw": "1400",
+      "end_raw": "1600",
+      "musician": "Hopfinger Wishes",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Sams Creek Cellars",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "354123bf52cd9f16",
+      "date": "2027-02-14",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jeff Kloetzel",
+      "genre": "Rhythmic Guitar",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
       "genres": []
     },
     {
@@ -6779,22 +7802,6 @@
       "event_type": "Band",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "19f11bf0d7b22767",
-      "date": "2027-02-14",
-      "start_raw": "1730",
-      "end_raw": "1930",
-      "musician": "Cathy Bolton",
-      "genre": "",
-      "link": "",
-      "link_name": "",
-      "venue": "Local Vines Wine Bar",
-      "notes": "",
-      "event_type": "Solo",
-      "source": "musiclist_txt",
-      "source_url": null,
       "genres": []
     },
     {
@@ -6843,6 +7850,38 @@
       "venue": "Mountain Meadows",
       "notes": "",
       "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "446fe0011dc92751",
+      "date": "2027-02-18",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Femme Fatale",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Bella Union",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "3c82f133b1013800",
+      "date": "2027-02-19",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Dave Day",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
@@ -7006,6 +8045,22 @@
       "genres": [
         "Classical"
       ]
+    },
+    {
+      "id": "9e757d6430883212",
+      "date": "2027-02-26",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jenni Adbo",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Dancin Vineyards",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "6e63f9ade8371508",
@@ -7430,6 +8485,22 @@
       "genres": [
         "Celtic"
       ]
+    },
+    {
+      "id": "e277b6bea69b558c",
+      "date": "2027-03-13",
+      "start_raw": "1700",
+      "end_raw": "1900",
+      "musician": "Jones",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Stone River Winery",
+      "notes": "",
+      "event_type": "Solo",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "edbf3f3122a822d3",
