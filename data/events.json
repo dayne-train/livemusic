@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-28T06:22:06.330Z",
+  "generated_at": "2026-12-28T18:59:45.361Z",
   "source_timestamp": "12/27/2026 10:12",
-  "content_hash": "0964257c8ca4842e",
+  "content_hash": "65b20e08161ab2b6",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 190,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-28T06:21:11.110Z",
-      "last_attempt": "2026-12-28T06:21:11.110Z",
+      "last_ok": "2026-12-28T18:58:41.785Z",
+      "last_attempt": "2026-12-28T18:58:41.785Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 7,
+      "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:11.422Z",
-      "last_attempt": "2026-12-28T06:21:11.422Z",
-      "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
+      "last_ok": "2026-12-28T18:58:41.916Z",
+      "last_attempt": "2026-12-28T18:58:41.916Z",
+      "error": "belle_fiore: belle_fiore no VEVENT in response; grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:13.064Z",
-      "last_attempt": "2026-12-28T06:21:13.064Z",
+      "last_ok": "2026-12-28T18:58:43.247Z",
+      "last_attempt": "2026-12-28T18:58:43.247Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:13.555Z",
-      "last_attempt": "2026-12-28T06:21:13.555Z",
+      "last_ok": "2026-12-28T18:58:43.786Z",
+      "last_attempt": "2026-12-28T18:58:43.786Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:16.473Z",
-      "last_attempt": "2026-12-28T06:21:16.473Z",
+      "last_ok": "2026-12-28T18:58:51.223Z",
+      "last_attempt": "2026-12-28T18:58:51.223Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,47 +48,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-28T06:21:16.885Z",
+      "last_attempt": "2026-12-28T18:58:56.706Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:19.636Z",
-      "last_attempt": "2026-12-28T06:21:19.636Z",
+      "last_ok": "2026-12-28T18:58:59.070Z",
+      "last_attempt": "2026-12-28T18:58:59.070Z",
       "error": null
     },
     "craterian": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:20.365Z",
-      "last_attempt": "2026-12-28T06:21:20.365Z",
+      "last_ok": "2026-12-28T18:59:00.157Z",
+      "last_attempt": "2026-12-28T18:59:00.157Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:53.140Z",
-      "last_attempt": "2026-12-28T06:21:53.140Z",
+      "last_ok": "2026-12-28T18:59:35.410Z",
+      "last_attempt": "2026-12-28T18:59:35.410Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 67,
+      "count": 65,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:53.545Z",
-      "last_attempt": "2026-12-28T06:21:53.545Z",
+      "last_ok": "2026-12-28T18:59:35.752Z",
+      "last_attempt": "2026-12-28T18:59:35.752Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:21:59.903Z",
-      "last_attempt": "2026-12-28T06:21:59.903Z",
+      "last_ok": "2026-12-28T18:59:39.738Z",
+      "last_attempt": "2026-12-28T18:59:39.738Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-28T06:22:01.169Z",
+      "last_attempt": "2026-12-28T18:59:40.837Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:22:02.038Z",
-      "last_attempt": "2026-12-28T06:22:02.038Z",
+      "last_ok": "2026-12-28T18:59:41.672Z",
+      "last_attempt": "2026-12-28T18:59:41.672Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:22:02.406Z",
-      "last_attempt": "2026-12-28T06:22:02.406Z",
+      "last_ok": "2026-12-28T18:59:41.886Z",
+      "last_attempt": "2026-12-28T18:59:41.886Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-28T06:22:05.288Z",
-      "last_attempt": "2026-12-28T06:22:05.288Z",
+      "last_ok": "2026-12-28T18:59:44.195Z",
+      "last_attempt": "2026-12-28T18:59:44.195Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-28T06:22:06.088Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-20&end_date=2027-04-26"
+      "last_attempt": "2026-12-28T18:59:45.209Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-21&end_date=2027-04-27"
     }
   },
   "venues": {
@@ -460,8 +460,7 @@
       "region": "Ashland",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt",
-        "tribe_ics"
+        "musiclist_txt"
       ]
     },
     "Bellview Grange": {
@@ -4043,59 +4042,6 @@
       "genres": []
     },
     {
-      "id": "43d246a699bf4856",
-      "date": "2026-12-20",
-      "start_raw": "1500",
-      "end_raw": "2200",
-      "end_estimated": false,
-      "musician": "Tomáseen Foley’s A Celtic Christmas",
-      "genre": "",
-      "link": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
-      "link_name": "",
-      "venue": "Craterian Theater",
-      "notes": "$30-$48 incl. fees",
-      "event_type": "Band",
-      "source": "craterian",
-      "source_url": "https://craterian.org/event/tomaseen-foleys-a-celtic-christmas-3/",
-      "genres": [
-        "Celtic"
-      ]
-    },
-    {
-      "id": "30ef5af5db1b7c06",
-      "date": "2026-12-20",
-      "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
-      "musician": "Jim Quinby",
-      "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
-      "link_name": "",
-      "venue": "Wild Goose Cafe",
-      "notes": "",
-      "event_type": "Band",
-      "source": "venue_ics:wildgoose",
-      "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "0065e0f07b079a03",
-      "date": "2026-12-20",
-      "start_raw": "1900",
-      "end_raw": "2200",
-      "end_estimated": false,
-      "musician": "Open Mic",
-      "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
-      "link_name": "",
-      "venue": "Wild Goose Cafe",
-      "notes": "",
-      "event_type": "Open Mic",
-      "source": "venue_ics:wildgoose",
-      "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
       "id": "c6ac93375c2d9a6a",
       "date": "2026-12-21",
       "start_raw": "1700",
@@ -4599,24 +4545,14 @@
       "end_raw": "1900",
       "musician": "Jen Ambrose w/ Jon Galfano",
       "genre": "",
-      "link": "https://bellefiorewine.com/event/live-music-jen-jon/",
+      "link": "",
       "link_name": "Jen Ambrose",
       "venue": "Belle Fiore",
-      "notes": "Dynamic duo featuring Jon Galfano on guitar, keys and vocals, and Jen Ambrose on guitar, flute and vocals. Their genres range from class rock, Blues, Jazz, and everything in between!",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-jen-jon/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "00f856c71989e3e4"
-        }
-      ],
-      "genres": [
-        "Blues",
-        "Jazz",
-        "Rock"
-      ]
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "de874232b376d388",
@@ -4855,24 +4791,14 @@
       "end_raw": "1900",
       "musician": "The Shabby Guys",
       "genre": "",
-      "link": "https://bellefiorewine.com/event/live-music-the-shabby-guys/",
+      "link": "",
       "link_name": "",
       "venue": "Belle Fiore",
-      "notes": "Wizardly four-piece instrumental band covering blues, jazz, R&B, and pop hits.",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": "https://bellefiorewine.com/event/live-music-the-shabby-guys/",
-      "merged_from": [
-        {
-          "source": "tribe_ics",
-          "id": "cc818b5c5ba9f132"
-        }
-      ],
-      "genres": [
-        "Blues",
-        "Jazz",
-        "Funk / Soul"
-      ]
+      "source_url": null,
+      "genres": []
     },
     {
       "id": "5fe38e251510b5ed",
