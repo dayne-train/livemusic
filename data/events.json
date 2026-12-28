@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-27T20:39:48.958Z",
+  "generated_at": "2026-12-28T06:22:06.330Z",
   "source_timestamp": "12/27/2026 10:12",
-  "content_hash": "022fc1cd37c4a8c8",
+  "content_hash": "0964257c8ca4842e",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 190,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-27T20:38:49.245Z",
-      "last_attempt": "2026-12-27T20:38:49.245Z",
+      "last_ok": "2026-12-28T06:21:11.110Z",
+      "last_attempt": "2026-12-28T06:21:11.110Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
-      "count": 8,
+      "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:38:49.464Z",
-      "last_attempt": "2026-12-27T20:38:49.464Z",
+      "last_ok": "2026-12-28T06:21:11.422Z",
+      "last_attempt": "2026-12-28T06:21:11.422Z",
       "error": "grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:38:50.411Z",
-      "last_attempt": "2026-12-27T20:38:50.411Z",
+      "last_ok": "2026-12-28T06:21:13.064Z",
+      "last_attempt": "2026-12-28T06:21:13.064Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:38:50.735Z",
-      "last_attempt": "2026-12-27T20:38:50.735Z",
+      "last_ok": "2026-12-28T06:21:13.555Z",
+      "last_attempt": "2026-12-28T06:21:13.555Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:38:55.443Z",
-      "last_attempt": "2026-12-27T20:38:55.443Z",
+      "last_ok": "2026-12-28T06:21:16.473Z",
+      "last_attempt": "2026-12-28T06:21:16.473Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,47 +48,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-27T20:38:55.792Z",
+      "last_attempt": "2026-12-28T06:21:16.885Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:38:58.051Z",
-      "last_attempt": "2026-12-27T20:38:58.051Z",
+      "last_ok": "2026-12-28T06:21:19.636Z",
+      "last_attempt": "2026-12-28T06:21:19.636Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 9,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:38:58.512Z",
-      "last_attempt": "2026-12-27T20:38:58.512Z",
+      "last_ok": "2026-12-28T06:21:20.365Z",
+      "last_attempt": "2026-12-28T06:21:20.365Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:39:34.866Z",
-      "last_attempt": "2026-12-27T20:39:34.866Z",
+      "last_ok": "2026-12-28T06:21:53.140Z",
+      "last_attempt": "2026-12-28T06:21:53.140Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 68,
+      "count": 67,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:39:35.164Z",
-      "last_attempt": "2026-12-27T20:39:35.164Z",
+      "last_ok": "2026-12-28T06:21:53.545Z",
+      "last_attempt": "2026-12-28T06:21:53.545Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 3,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:39:43.090Z",
-      "last_attempt": "2026-12-27T20:39:43.090Z",
+      "last_ok": "2026-12-28T06:21:59.903Z",
+      "last_attempt": "2026-12-28T06:21:59.903Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-27T20:39:44.280Z",
+      "last_attempt": "2026-12-28T06:22:01.169Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:39:44.729Z",
-      "last_attempt": "2026-12-27T20:39:44.729Z",
+      "last_ok": "2026-12-28T06:22:02.038Z",
+      "last_attempt": "2026-12-28T06:22:02.038Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:39:45.083Z",
-      "last_attempt": "2026-12-27T20:39:45.083Z",
+      "last_ok": "2026-12-28T06:22:02.406Z",
+      "last_attempt": "2026-12-28T06:22:02.406Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-27T20:39:47.868Z",
-      "last_attempt": "2026-12-27T20:39:47.868Z",
+      "last_ok": "2026-12-28T06:22:05.288Z",
+      "last_attempt": "2026-12-28T06:22:05.288Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-27T20:39:48.680Z",
+      "last_attempt": "2026-12-28T06:22:06.088Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-20&end_date=2027-04-26"
     }
   },
@@ -4593,24 +4593,6 @@
       "genres": []
     },
     {
-      "id": "1eb299dcd5c053d7",
-      "date": "2026-12-27",
-      "start_raw": "1600",
-      "end_raw": "1800",
-      "musician": "FREE MUSIC + WINE SERIES FEATURING Velvet Cheetah",
-      "genre": "",
-      "link": "https://roxyann.com/event/free-music-wine-series-featuring-velvet-cheetah-december-27/",
-      "link_name": "",
-      "venue": "Roxy Ann Winery",
-      "notes": "An acoustic duet serving up stripped down versions of your favorite number one hits across the decades. \nJoin us for a relaxing Sunday afternoon: listen to amazing music while sipping on some deliciou",
-      "event_type": "Band",
-      "source": "tribe_ics:roxyann",
-      "source_url": "https://roxyann.com/event/free-music-wine-series-featuring-velvet-cheetah-december-27/",
-      "genres": [
-        "Folk"
-      ]
-    },
-    {
       "id": "ecac81ad653a0984",
       "date": "2026-12-27",
       "start_raw": "1700",
@@ -4692,26 +4674,6 @@
       "genres": []
     },
     {
-      "id": "038fab09109159f9",
-      "date": "2026-12-27",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "5b440f9d393d3941",
       "date": "2026-12-28",
       "start_raw": "1700",
@@ -4759,6 +4721,26 @@
       "source": "musiclist_txt",
       "source_url": null,
       "genres": []
+    },
+    {
+      "id": "87b4ba64835239d9",
+      "date": "2026-12-28",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
+      ]
     },
     {
       "id": "6913c8f123aced05",
@@ -6850,19 +6832,30 @@
       "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
+      "link": "",
       "link_name": "",
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "6d67b924fe200eb4",
+      "date": "2027-01-24",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Phil Rodak",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "merged_from": [
-        {
-          "source": "venue_ics",
-          "id": "3b82c41d05b487e2"
-        }
-      ],
       "genres": []
     },
     {
@@ -7206,19 +7199,30 @@
       "end_raw": "1900",
       "musician": "Jim Quinby",
       "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
+      "link": "",
       "link_name": "",
       "venue": "Wild Goose Cafe",
       "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "3c4b8cf859cd154a",
+      "date": "2027-01-31",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Dave Scoggin",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "merged_from": [
-        {
-          "source": "venue_ics",
-          "id": "02f1d35b985a9fae"
-        }
-      ],
       "genres": []
     },
     {
@@ -7465,12 +7469,12 @@
       "genres": []
     },
     {
-      "id": "d153048466072a19",
+      "id": "22e06967abb16e5a",
       "date": "2027-02-07",
       "start_raw": "1700",
       "end_raw": "1845",
       "end_estimated": false,
-      "musician": "Jim Quinby",
+      "musician": "Dave Scoggin",
       "genre": "",
       "link": "http://www.wildgoosecafe.com/events.html",
       "link_name": "",
@@ -7786,23 +7790,6 @@
       "genres": [
         "Jazz"
       ]
-    },
-    {
-      "id": "ebfe940880f7bfbf",
-      "date": "2027-02-14",
-      "start_raw": "1700",
-      "end_raw": "1845",
-      "end_estimated": false,
-      "musician": "Jim Quinby",
-      "genre": "",
-      "link": "http://www.wildgoosecafe.com/events.html",
-      "link_name": "",
-      "venue": "Wild Goose Cafe",
-      "notes": "",
-      "event_type": "Band",
-      "source": "venue_ics:wildgoose",
-      "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
     },
     {
       "id": "b05a06f1a72a6a04",
