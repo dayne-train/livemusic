@@ -1,94 +1,94 @@
 {
-  "generated_at": "2026-12-29T12:28:53.979Z",
+  "generated_at": "2026-12-29T22:24:08.737Z",
   "source_timestamp": "12/27/2026 10:12",
-  "content_hash": "020179dc387590ce",
+  "content_hash": "4f7e5aeb59083857",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 190,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-29T12:28:02.728Z",
-      "last_attempt": "2026-12-29T12:28:02.728Z",
+      "last_ok": "2026-12-29T22:22:18.161Z",
+      "last_attempt": "2026-12-29T22:22:18.161Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:02.940Z",
-      "last_attempt": "2026-12-29T12:28:02.940Z",
+      "last_ok": "2026-12-29T22:22:28.699Z",
+      "last_attempt": "2026-12-29T22:22:28.699Z",
       "error": "belle_fiore: belle_fiore no VEVENT in response; grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:03.988Z",
-      "last_attempt": "2026-12-29T12:28:03.988Z",
+      "last_ok": "2026-12-29T22:22:33.580Z",
+      "last_attempt": "2026-12-29T22:22:33.580Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:04.419Z",
-      "last_attempt": "2026-12-29T12:28:04.419Z",
+      "last_ok": "2026-12-29T22:22:33.857Z",
+      "last_attempt": "2026-12-29T22:22:33.857Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:06.597Z",
-      "last_attempt": "2026-12-29T12:28:06.597Z",
+      "last_ok": "2026-12-29T22:22:38.910Z",
+      "last_attempt": "2026-12-29T22:22:38.910Z",
       "error": null
     },
     "mt_ashland": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-29T12:28:07.114Z",
-      "error": "page missing event share blocks"
+      "ok": true,
+      "count": 1,
+      "strategy": "live",
+      "last_ok": "2026-12-29T22:22:39.356Z",
+      "last_attempt": "2026-12-29T22:22:39.356Z",
+      "error": null
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:10.065Z",
-      "last_attempt": "2026-12-29T12:28:10.065Z",
+      "last_ok": "2026-12-29T22:23:14.488Z",
+      "last_attempt": "2026-12-29T22:23:14.488Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:10.764Z",
-      "last_attempt": "2026-12-29T12:28:10.764Z",
+      "last_ok": "2026-12-29T22:23:15.181Z",
+      "last_attempt": "2026-12-29T22:23:15.181Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:40.390Z",
-      "last_attempt": "2026-12-29T12:28:40.390Z",
+      "last_ok": "2026-12-29T22:23:43.083Z",
+      "last_attempt": "2026-12-29T22:23:43.083Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 65,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:40.795Z",
-      "last_attempt": "2026-12-29T12:28:40.795Z",
+      "last_ok": "2026-12-29T22:23:43.460Z",
+      "last_attempt": "2026-12-29T22:23:43.460Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 2,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:47.439Z",
-      "last_attempt": "2026-12-29T12:28:47.439Z",
+      "last_ok": "2026-12-29T22:23:47.736Z",
+      "last_attempt": "2026-12-29T22:23:47.736Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-29T12:28:48.834Z",
+      "last_attempt": "2026-12-29T22:23:48.926Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:49.305Z",
-      "last_attempt": "2026-12-29T12:28:49.305Z",
+      "last_ok": "2026-12-29T22:23:56.910Z",
+      "last_attempt": "2026-12-29T22:23:56.910Z",
       "error": null
     },
     "rogue_theatre": {
-      "ok": true,
-      "count": 6,
-      "strategy": "live",
+      "ok": false,
+      "count": 0,
+      "strategy": null,
       "last_ok": "2026-12-29T12:28:49.687Z",
-      "last_attempt": "2026-12-29T12:28:49.687Z",
-      "error": null
+      "last_attempt": "2026-12-29T22:23:57.225Z",
+      "error": "fetch failed"
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-29T12:28:53.064Z",
-      "last_attempt": "2026-12-29T12:28:53.064Z",
+      "last_ok": "2026-12-29T22:24:07.410Z",
+      "last_attempt": "2026-12-29T22:24:07.410Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-29T12:28:53.663Z",
+      "last_attempt": "2026-12-29T22:24:08.583Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-22&end_date=2027-04-28"
     }
   },
@@ -2131,12 +2131,13 @@
     "Mt Ashland Lodge": {
       "url": "https://www.mtashland.com/event-directory/",
       "city": "Ashland",
-      "notes": "",
-      "address": "",
+      "notes": "Outdoor stages at the Mt. Ashland Ski Area, elevation 6,500 ft",
+      "address": "11 Mt. Ashland Ski Road, Ashland, OR 97520",
       "region": "Ashland",
       "type": "Other",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "mt_ashland"
       ]
     },
     "Music on Porch": {
@@ -3870,17 +3871,6 @@
       "type": "Other",
       "_sources": [
         "craterian"
-      ]
-    },
-    "Rogue Theatre": {
-      "url": "https://www.roguetheatre.org/",
-      "city": "Grants Pass",
-      "notes": "",
-      "address": "",
-      "region": "GrantsPass",
-      "type": "Other",
-      "_sources": [
-        "rogue_theatre"
       ]
     },
     "The Talent Club": {
@@ -7550,6 +7540,22 @@
       "genres": []
     },
     {
+      "id": "ce3f5e596daca920",
+      "date": "2027-02-13",
+      "start_raw": "1600",
+      "end_raw": "2000",
+      "musician": "Bavarian Night 2027",
+      "genre": "",
+      "link": "https://www.mtashland.com/events/bavarian-night-2027/",
+      "link_name": "",
+      "venue": "Mt Ashland Lodge",
+      "notes": "",
+      "event_type": "Band",
+      "source": "mt_ashland",
+      "source_url": "https://www.mtashland.com/events/bavarian-night-2027/",
+      "genres": []
+    },
+    {
       "id": "0f14315d23e14d0e",
       "date": "2027-02-13",
       "start_raw": "1630",
@@ -8314,23 +8320,6 @@
       ]
     },
     {
-      "id": "c2bd7b0b0ce4dc04",
-      "date": "2027-03-12",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "History That Doesn't Suck! w/ Prof. Greg Jackson",
-      "genre": "",
-      "link": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
-      "link_name": "",
-      "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
-      "event_type": "Band",
-      "source": "rogue_theatre",
-      "source_url": "https://theroguetheatre.ticketspice.com/history-that-doesnt-suck-w-prof-greg-jackson",
-      "genres": []
-    },
-    {
       "id": "136a49c2c113c4ad",
       "date": "2027-03-13",
       "start_raw": "1600",
@@ -8517,23 +8506,6 @@
       "genres": [
         "Celtic"
       ]
-    },
-    {
-      "id": "0803bf9150b9d1bc",
-      "date": "2027-03-20",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "Patrick Warburton Standup Comedy",
-      "genre": "",
-      "link": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
-      "link_name": "",
-      "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
-      "event_type": "Band",
-      "source": "rogue_theatre",
-      "source_url": "https://theroguetheatre.ticketspice.com/patrick-warburton-standup-comedy",
-      "genres": []
     },
     {
       "id": "5f02abe2983a0b11",
@@ -8829,25 +8801,6 @@
       ]
     },
     {
-      "id": "c01b9707d2a42613",
-      "date": "2027-04-09",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "One Of These Nights: Eagles Tribute",
-      "genre": "",
-      "link": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
-      "link_name": "",
-      "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
-      "event_type": "Band",
-      "source": "rogue_theatre",
-      "source_url": "https://theroguetheatre.ticketspice.com/one-of-these-nights-eagles-tribute",
-      "genres": [
-        "Other"
-      ]
-    },
-    {
       "id": "c6dbf8cd9d5e38dc",
       "date": "2027-04-10",
       "start_raw": "1630",
@@ -9038,23 +8991,6 @@
       ]
     },
     {
-      "id": "9885a6f373c69c62",
-      "date": "2027-04-24",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "Pigs on the Wing: Beyond Pompeii Tickets | Rogue Theatre",
-      "genre": "",
-      "link": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
-      "link_name": "",
-      "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
-      "event_type": "Band",
-      "source": "rogue_theatre",
-      "source_url": "https://theroguetheatre.ticketspice.com/pigs-on-the-wing-beyond-pompeii",
-      "genres": []
-    },
-    {
       "id": "5d1b486743734baa",
       "date": "2027-04-25",
       "start_raw": "1700",
@@ -9204,42 +9140,6 @@
       "source": "craterian",
       "source_url": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
       "genres": []
-    },
-    {
-      "id": "7c00ba31e2d0039f",
-      "date": "2027-05-20",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "Christopher Titus: Raised By Wolves",
-      "genre": "",
-      "link": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
-      "link_name": "",
-      "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
-      "event_type": "Band",
-      "source": "rogue_theatre",
-      "source_url": "https://theroguetheatre.ticketspice.com/christopher-titus-raised-by-wolves",
-      "genres": []
-    },
-    {
-      "id": "635b1dfe669280de",
-      "date": "2027-05-22",
-      "start_raw": "2000",
-      "end_raw": "2200",
-      "end_estimated": true,
-      "musician": "Wild Rumours Fleetwood Mac Tribute Tickets | Rogue Theatre",
-      "genre": "",
-      "link": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
-      "link_name": "",
-      "venue": "Rogue Theatre",
-      "notes": "Doors 7:00 PM",
-      "event_type": "Band",
-      "source": "rogue_theatre",
-      "source_url": "https://theroguetheatre.ticketspice.com/wild-rumours-a-fleetwood-mac-experience",
-      "genres": [
-        "Other"
-      ]
     },
     {
       "id": "ef14baa70ecddca6",
