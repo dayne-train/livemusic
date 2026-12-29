@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-29T02:56:34.269Z",
+  "generated_at": "2026-12-29T12:28:53.979Z",
   "source_timestamp": "12/27/2026 10:12",
-  "content_hash": "304da520da724d69",
+  "content_hash": "020179dc387590ce",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 190,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-29T02:55:43.734Z",
-      "last_attempt": "2026-12-29T02:55:43.734Z",
+      "last_ok": "2026-12-29T12:28:02.728Z",
+      "last_attempt": "2026-12-29T12:28:02.728Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:55:43.949Z",
-      "last_attempt": "2026-12-29T02:55:43.949Z",
+      "last_ok": "2026-12-29T12:28:02.940Z",
+      "last_attempt": "2026-12-29T12:28:02.940Z",
       "error": "belle_fiore: belle_fiore no VEVENT in response; grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 7,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:55:45.714Z",
-      "last_attempt": "2026-12-29T02:55:45.714Z",
+      "last_ok": "2026-12-29T12:28:03.988Z",
+      "last_attempt": "2026-12-29T12:28:03.988Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:55:45.970Z",
-      "last_attempt": "2026-12-29T02:55:45.970Z",
+      "last_ok": "2026-12-29T12:28:04.419Z",
+      "last_attempt": "2026-12-29T12:28:04.419Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:55:49.117Z",
-      "last_attempt": "2026-12-29T02:55:49.117Z",
+      "last_ok": "2026-12-29T12:28:06.597Z",
+      "last_attempt": "2026-12-29T12:28:06.597Z",
       "error": null
     },
     "mt_ashland": {
@@ -48,47 +48,47 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-13T00:04:06.999Z",
-      "last_attempt": "2026-12-29T02:55:49.594Z",
+      "last_attempt": "2026-12-29T12:28:07.114Z",
       "error": "page missing event share blocks"
     },
     "rockafairy": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:55:49.678Z",
-      "last_attempt": "2026-12-29T02:55:49.678Z",
+      "last_ok": "2026-12-29T12:28:10.065Z",
+      "last_attempt": "2026-12-29T12:28:10.065Z",
       "error": null
     },
     "craterian": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:55:50.331Z",
-      "last_attempt": "2026-12-29T02:55:50.331Z",
+      "last_ok": "2026-12-29T12:28:10.764Z",
+      "last_attempt": "2026-12-29T12:28:10.764Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:56:23.525Z",
-      "last_attempt": "2026-12-29T02:56:23.525Z",
+      "last_ok": "2026-12-29T12:28:40.390Z",
+      "last_attempt": "2026-12-29T12:28:40.390Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 65,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:56:23.813Z",
-      "last_attempt": "2026-12-29T02:56:23.813Z",
+      "last_ok": "2026-12-29T12:28:40.795Z",
+      "last_attempt": "2026-12-29T12:28:40.795Z",
       "error": null
     },
     "code4": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:56:28.389Z",
-      "last_attempt": "2026-12-29T02:56:28.389Z",
+      "last_ok": "2026-12-29T12:28:47.439Z",
+      "last_attempt": "2026-12-29T12:28:47.439Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-29T02:56:29.709Z",
+      "last_attempt": "2026-12-29T12:28:48.834Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:56:30.269Z",
-      "last_attempt": "2026-12-29T02:56:30.269Z",
+      "last_ok": "2026-12-29T12:28:49.305Z",
+      "last_attempt": "2026-12-29T12:28:49.305Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:56:30.620Z",
-      "last_attempt": "2026-12-29T02:56:30.620Z",
+      "last_ok": "2026-12-29T12:28:49.687Z",
+      "last_attempt": "2026-12-29T12:28:49.687Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-29T02:56:33.399Z",
-      "last_attempt": "2026-12-29T02:56:33.399Z",
+      "last_ok": "2026-12-29T12:28:53.064Z",
+      "last_attempt": "2026-12-29T12:28:53.064Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-29T02:56:34.146Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-21&end_date=2027-04-27"
+      "last_attempt": "2026-12-29T12:28:53.663Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-22&end_date=2027-04-28"
     }
   },
   "venues": {
@@ -3919,23 +3919,6 @@
   },
   "events": [
     {
-      "id": "d262bbe53499b012",
-      "date": "2026-11-28",
-      "start_raw": "1030",
-      "end_raw": "1230",
-      "end_estimated": false,
-      "musician": "Jim Quinby",
-      "genre": "",
-      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/28/jim-quinby",
-      "link_name": "",
-      "venue": "La Baguette",
-      "notes": "",
-      "event_type": "Band",
-      "source": "la_baguette",
-      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/11/28/jim-quinby",
-      "genres": []
-    },
-    {
       "id": "c434c90b28cf1ceb",
       "date": "2026-12-02",
       "start_raw": "1030",
@@ -4039,23 +4022,6 @@
       "event_type": "Band",
       "source": "la_baguette",
       "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2026/12/19/iryna",
-      "genres": []
-    },
-    {
-      "id": "c6ac93375c2d9a6a",
-      "date": "2026-12-21",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-36/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-36/",
       "genres": []
     },
     {
