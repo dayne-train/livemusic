@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2807,
+  "event_count": 2808,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -1261,8 +1261,7 @@
       "region": "Medford",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt",
-        "tap_and_vine"
+        "musiclist_txt"
       ]
     },
     "Taproots Nursery": {
@@ -47873,6 +47872,22 @@
       "link_name": "",
       "venue": "Martino's Upstairs",
       "notes": "Instrumentation is sax, bass, guitar and a female singer",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "6913c8f123aced05",
+      "date": "2026-12-29",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "JR 'Old Dog' Stevens",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "The Gold Room",
+      "notes": "",
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
