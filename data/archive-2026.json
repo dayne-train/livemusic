@@ -1034,12 +1034,11 @@
       "url": "https://www.rockafairy.org/",
       "city": "Medford",
       "notes": "",
-      "address": "Rogue Valley Mall, 1600 N Riverside Ave #1130, Medford OR",
+      "address": "",
       "region": "Medford",
       "type": "Other",
       "_sources": [
-        "musiclist_txt",
-        "rockafairy"
+        "musiclist_txt"
       ]
     },
     "Rogue Pub-N-Putt": {
@@ -1105,8 +1104,7 @@
       "region": "Medford",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt",
-        "tribe_ics"
+        "musiclist_txt"
       ]
     },
     "SOU Music Recital Hall": {
@@ -1261,7 +1259,8 @@
       "region": "Medford",
       "type": "Bar",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "tap_and_vine"
       ]
     },
     "Taproots Nursery": {
