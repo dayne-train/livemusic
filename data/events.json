@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-30T22:05:06.930Z",
+  "generated_at": "2026-12-31T06:15:48.202Z",
   "source_timestamp": "12/27/2026 10:12",
-  "content_hash": "ce9505a5eacb1b54",
+  "content_hash": "afbbe12cd8d059fa",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 190,
       "strategy": "snapshot-fallback",
-      "last_ok": "2026-12-30T22:03:41.299Z",
-      "last_attempt": "2026-12-30T22:03:41.299Z",
+      "last_ok": "2026-12-31T06:14:01.315Z",
+      "last_attempt": "2026-12-31T06:14:01.315Z",
       "error": null
     },
     "tribe_ics": {
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "strategy": "live",
-      "last_ok": "2026-12-30T16:03:10.299Z",
-      "last_attempt": "2026-12-30T22:03:41.521Z",
-      "error": "belle_fiore: belle_fiore no VEVENT in response; grizzly_peak: grizzly_peak no VEVENT in response; roxyann: roxyann HTTP 409; travel_ashland: travel_ashland HTTP 403"
+      "last_ok": "2026-12-31T06:14:01.508Z",
+      "last_attempt": "2026-12-31T06:14:01.508Z",
+      "error": "belle_fiore: belle_fiore no VEVENT in response; grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:03:42.223Z",
-      "last_attempt": "2026-12-30T22:03:42.223Z",
+      "last_ok": "2026-12-31T06:14:02.871Z",
+      "last_attempt": "2026-12-31T06:14:02.871Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:03:42.442Z",
-      "last_attempt": "2026-12-30T22:03:42.442Z",
+      "last_ok": "2026-12-31T06:14:03.369Z",
+      "last_attempt": "2026-12-31T06:14:03.369Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:03:44.086Z",
-      "last_attempt": "2026-12-30T22:03:44.086Z",
+      "last_ok": "2026-12-31T06:14:07.103Z",
+      "last_attempt": "2026-12-31T06:14:07.103Z",
       "error": null
     },
     "mt_ashland": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:03:44.581Z",
-      "last_attempt": "2026-12-30T22:03:44.581Z",
+      "last_ok": "2026-12-31T06:14:07.526Z",
+      "last_attempt": "2026-12-31T06:14:07.526Z",
       "error": null
     },
     "rockafairy": {
@@ -56,39 +56,39 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-30T16:03:59.903Z",
-      "last_attempt": "2026-12-30T22:04:25.928Z",
+      "last_attempt": "2026-12-31T06:14:52.627Z",
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     "craterian": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:04:26.232Z",
-      "last_attempt": "2026-12-30T22:04:26.232Z",
+      "last_ok": "2026-12-31T06:14:53.317Z",
+      "last_attempt": "2026-12-31T06:14:53.317Z",
       "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:04:55.462Z",
-      "last_attempt": "2026-12-30T22:04:55.462Z",
+      "last_ok": "2026-12-31T06:15:37.978Z",
+      "last_attempt": "2026-12-31T06:15:37.978Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
       "count": 66,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:04:55.708Z",
-      "last_attempt": "2026-12-30T22:04:55.708Z",
+      "last_ok": "2026-12-31T06:15:38.377Z",
+      "last_attempt": "2026-12-31T06:15:38.377Z",
       "error": null
     },
     "code4": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:05:00.152Z",
-      "last_attempt": "2026-12-30T22:05:00.152Z",
+      "last_ok": "2026-12-31T06:15:42.645Z",
+      "last_attempt": "2026-12-31T06:15:42.645Z",
       "error": null
     },
     "armory": {
@@ -96,31 +96,31 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2026-12-30T22:05:01.516Z",
+      "last_attempt": "2026-12-31T06:15:43.951Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:05:02.022Z",
-      "last_attempt": "2026-12-30T22:05:02.022Z",
+      "last_ok": "2026-12-31T06:15:44.508Z",
+      "last_attempt": "2026-12-31T06:15:44.508Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:05:02.462Z",
-      "last_attempt": "2026-12-30T22:05:02.462Z",
+      "last_ok": "2026-12-31T06:15:44.713Z",
+      "last_attempt": "2026-12-31T06:15:44.713Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
       "count": 30,
       "strategy": "live",
-      "last_ok": "2026-12-30T22:05:06.059Z",
-      "last_attempt": "2026-12-30T22:05:06.059Z",
+      "last_ok": "2026-12-31T06:15:47.135Z",
+      "last_attempt": "2026-12-31T06:15:47.135Z",
       "error": null
     },
     "ashland_news": {
@@ -128,7 +128,7 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2026-12-30T22:05:06.820Z",
+      "last_attempt": "2026-12-31T06:15:48.083Z",
       "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-23&end_date=2027-04-29"
     }
   },
@@ -2709,7 +2709,8 @@
       "region": "Medford",
       "type": "Winery",
       "_sources": [
-        "musiclist_txt"
+        "musiclist_txt",
+        "tribe_ics"
       ]
     },
     "Ruby's Restaurant": {
@@ -4694,26 +4695,6 @@
       "genres": []
     },
     {
-      "id": "818cef29cb6400cc",
-      "date": "2026-12-30",
-      "start_raw": "2100",
-      "end_raw": "2300",
-      "end_estimated": true,
-      "musician": "Broken Bows Fiddle Ensemble",
-      "genre": "",
-      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "link_name": "",
-      "venue": "Local 31 Pub",
-      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
-      "event_type": "Band",
-      "source": "venue_ics:local31",
-      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
-      "genres": [
-        "Bluegrass",
-        "Celtic"
-      ]
-    },
-    {
       "id": "d6a7d37bd193cbe8",
       "date": "2026-12-31",
       "start_raw": "1400",
@@ -4963,6 +4944,26 @@
       "source_url": "https://local31pub.ai/events/nye-2027-at-local-31-pub/",
       "genres": [
         "Funk / Soul"
+      ]
+    },
+    {
+      "id": "a7efda6d1bfec468",
+      "date": "2026-12-31",
+      "start_raw": "2100",
+      "end_raw": "2300",
+      "end_estimated": true,
+      "musician": "Broken Bows Fiddle Ensemble",
+      "genre": "",
+      "link": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Ashland’s own Creekside Fiddlers High School students get to strut their stuff on stage in front of a live audience. Expect lively Irish, Swedish, Old-time and Bluegrass fiddle tunes from these talent",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/broken-bows-fiddle-ensemble-2/",
+      "genres": [
+        "Bluegrass",
+        "Celtic"
       ]
     },
     {
@@ -5229,14 +5230,24 @@
       "end_raw": "1800",
       "musician": "Dave Brendlinger",
       "genre": "",
-      "link": "",
+      "link": "https://roxyann.com/event/music-wine-series-featuring-dave-brendlinger-january-3/",
       "link_name": "",
       "venue": "Roxy Ann Winery",
-      "notes": "",
+      "notes": "Based in Southern Oregon, singer- songwriter and multi-instrumentalist Dave Brendlinger is known for his Folk, Americana, and Bluegrass songs and covers. His guitar playing style blends the delicate a",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://roxyann.com/event/music-wine-series-featuring-dave-brendlinger-january-3/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "a9f57425770f7a27"
+        }
+      ],
+      "genres": [
+        "Bluegrass",
+        "Country",
+        "Folk"
+      ]
     },
     {
       "id": "3d39aae9b58a3727",
@@ -5739,14 +5750,22 @@
       "end_raw": "1800",
       "musician": "Angelic Noise",
       "genre": "",
-      "link": "",
+      "link": "https://roxyann.com/event/music-wine-series-featuring-angelic-noise-january-10/",
       "link_name": "",
       "venue": "Roxy Ann Winery",
-      "notes": "",
+      "notes": "Angelic and Trevor bring a unique acoustic singer songwriter experience with vibe, feel, groove, and emotion.\n\nJoin us at RoxyAnn Winery for a Sunday evening of dancing and fun as we welcome Angelic N",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
-      "genres": []
+      "source_url": "https://roxyann.com/event/music-wine-series-featuring-angelic-noise-january-10/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "6690ed298cf5d69e"
+        }
+      ],
+      "genres": [
+        "Folk"
+      ]
     },
     {
       "id": "4a8ff485d8634585",
@@ -6272,6 +6291,25 @@
       "genres": []
     },
     {
+      "id": "9ebb1c39dd8b0d66",
+      "date": "2027-01-17",
+      "start_raw": "1600",
+      "end_raw": "1800",
+      "musician": "FREE MUSIC + WINE SERIES FEATURING Mike Brons",
+      "genre": "",
+      "link": "https://roxyann.com/event/free-music-wine-series-featuring-mike-brons-january-17/",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "Mike is a soloist who plays guitar and sings soft rock hits, with a mix of oldies, country and standards.\n\nJoin us for a relaxing Sunday afternoon: listen to amazing music while sipping on some delici",
+      "event_type": "Band",
+      "source": "tribe_ics:roxyann",
+      "source_url": "https://roxyann.com/event/free-music-wine-series-featuring-mike-brons-january-17/",
+      "genres": [
+        "Country",
+        "Rock"
+      ]
+    },
+    {
       "id": "5c29e9d36a2b8435",
       "date": "2027-01-17",
       "start_raw": "1700",
@@ -6770,13 +6808,19 @@
       "end_raw": "1800",
       "musician": "Dennis Konecny",
       "genre": "",
-      "link": "",
+      "link": "https://roxyann.com/event/music-wine-series-featuring-dennis-konecny-january-24/",
       "link_name": "",
       "venue": "Roxy Ann Winery",
-      "notes": "",
+      "notes": "Join us at RoxyAnn Winery for a Sunday afternoon of dancing and fun as we welcome Southern Oregon’s Dennis Konecny to the tasting room! Listen to live music while sipping on some delicious & award-win",
       "event_type": "Band",
       "source": "musiclist_txt",
-      "source_url": null,
+      "source_url": "https://roxyann.com/event/music-wine-series-featuring-dennis-konecny-january-24/",
+      "merged_from": [
+        {
+          "source": "tribe_ics",
+          "id": "15561e10818e3b4d"
+        }
+      ],
       "genres": []
     },
     {
@@ -7230,6 +7274,25 @@
         "Blues",
         "Rock",
         "Pop"
+      ]
+    },
+    {
+      "id": "39279b75fdabba5f",
+      "date": "2027-01-31",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "musician": "Robbie DeCosta",
+      "genre": "",
+      "link": "https://roxyann.com/event/music-wine-series-featuring-robbie-decosta-january-31/",
+      "link_name": "",
+      "venue": "Roxy Ann Winery",
+      "notes": "A guitarist and singer with a ba-zillion tunes and wide appeal, Robbie plays everything from R&B, rockabilly, ballads,- music from the 1950s through the 1970s.\n\nJoin us at RoxyAnn Winery for a Friday ",
+      "event_type": "Band",
+      "source": "tribe_ics:roxyann",
+      "source_url": "https://roxyann.com/event/music-wine-series-featuring-robbie-decosta-january-31/",
+      "genres": [
+        "Rockabilly",
+        "Funk / Soul"
       ]
     },
     {
