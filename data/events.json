@@ -1,54 +1,54 @@
 {
-  "generated_at": "2027-01-01T01:24:02.736Z",
+  "generated_at": "2027-01-01T12:46:54.138Z",
   "source_timestamp": "12/31/2026 13:37",
-  "content_hash": "ca293aa2155b9d02",
+  "content_hash": "02195cf76a04bb8d",
   "sources": {
     "musiclist_txt": {
       "ok": true,
       "count": 169,
       "strategy": "snapshot-fallback",
-      "last_ok": "2027-01-01T01:22:44.665Z",
-      "last_attempt": "2027-01-01T01:22:44.665Z",
+      "last_ok": "2027-01-01T12:45:29.450Z",
+      "last_attempt": "2027-01-01T12:45:29.450Z",
       "error": null
     },
     "tribe_ics": {
       "ok": true,
       "count": 5,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:22:44.911Z",
-      "last_attempt": "2027-01-01T01:22:44.911Z",
+      "last_ok": "2027-01-01T12:45:29.638Z",
+      "last_attempt": "2027-01-01T12:45:29.638Z",
       "error": "belle_fiore: belle_fiore no VEVENT in response; grizzly_peak: grizzly_peak no VEVENT in response; travel_ashland: travel_ashland HTTP 403"
     },
     "talent_club": {
       "ok": true,
       "count": 16,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:22:45.622Z",
-      "last_attempt": "2027-01-01T01:22:45.622Z",
+      "last_ok": "2027-01-01T12:45:31.274Z",
+      "last_attempt": "2027-01-01T12:45:31.274Z",
       "error": null
     },
     "sou_localist": {
       "ok": true,
       "count": 17,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:22:45.972Z",
-      "last_attempt": "2027-01-01T01:22:45.972Z",
+      "last_ok": "2027-01-01T12:45:31.595Z",
+      "last_attempt": "2027-01-01T12:45:31.595Z",
       "error": null
     },
     "ashland_city": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:22:48.856Z",
-      "last_attempt": "2027-01-01T01:22:48.856Z",
+      "last_ok": "2027-01-01T12:45:33.480Z",
+      "last_attempt": "2027-01-01T12:45:33.480Z",
       "error": null
     },
     "mt_ashland": {
       "ok": true,
       "count": 1,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:22:49.396Z",
-      "last_attempt": "2027-01-01T01:22:49.396Z",
+      "last_ok": "2027-01-01T12:45:37.200Z",
+      "last_attempt": "2027-01-01T12:45:37.200Z",
       "error": null
     },
     "rockafairy": {
@@ -56,71 +56,71 @@
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-30T16:03:59.903Z",
-      "last_attempt": "2027-01-01T01:23:49.735Z",
+      "last_attempt": "2027-01-01T12:46:13.654Z",
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     "craterian": {
-      "ok": false,
-      "count": 0,
-      "strategy": null,
-      "last_ok": "2026-12-31T16:23:14.123Z",
-      "last_attempt": "2027-01-01T01:23:50.406Z",
-      "error": "HTTP 404 for https://craterian.org/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-24"
+      "ok": true,
+      "count": 8,
+      "strategy": "live",
+      "last_ok": "2027-01-01T12:46:14.012Z",
+      "last_attempt": "2027-01-01T12:46:14.012Z",
+      "error": null
     },
     "holly": {
       "ok": true,
       "count": 8,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:23:52.469Z",
-      "last_attempt": "2027-01-01T01:23:52.469Z",
+      "last_ok": "2027-01-01T12:46:42.050Z",
+      "last_attempt": "2027-01-01T12:46:42.050Z",
       "error": null
     },
     "venue_ics": {
       "ok": true,
-      "count": 66,
+      "count": 67,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:23:52.697Z",
-      "last_attempt": "2027-01-01T01:23:52.697Z",
+      "last_ok": "2027-01-01T12:46:42.215Z",
+      "last_attempt": "2027-01-01T12:46:42.215Z",
       "error": null
     },
     "code4": {
-      "ok": true,
-      "count": 8,
-      "strategy": "live",
+      "ok": false,
+      "count": 0,
+      "strategy": null,
       "last_ok": "2027-01-01T01:23:57.088Z",
-      "last_attempt": "2027-01-01T01:23:57.088Z",
-      "error": null
+      "last_attempt": "2027-01-01T12:46:49.445Z",
+      "error": "HTTP 403 for https://code4taphouse.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-25"
     },
     "armory": {
       "ok": false,
       "count": 0,
       "strategy": null,
       "last_ok": "2026-12-23T18:58:45.180Z",
-      "last_attempt": "2027-01-01T01:23:58.407Z",
+      "last_attempt": "2027-01-01T12:46:49.642Z",
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     "tap_and_vine": {
       "ok": true,
       "count": 0,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:23:59.010Z",
-      "last_attempt": "2027-01-01T01:23:59.010Z",
+      "last_ok": "2027-01-01T12:46:50.092Z",
+      "last_attempt": "2027-01-01T12:46:50.092Z",
       "error": null
     },
     "rogue_theatre": {
       "ok": true,
       "count": 6,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:23:59.199Z",
-      "last_attempt": "2027-01-01T01:23:59.199Z",
+      "last_ok": "2027-01-01T12:46:50.425Z",
+      "last_attempt": "2027-01-01T12:46:50.425Z",
       "error": null
     },
     "la_baguette": {
       "ok": true,
-      "count": 30,
+      "count": 24,
       "strategy": "live",
-      "last_ok": "2027-01-01T01:24:01.349Z",
-      "last_attempt": "2027-01-01T01:24:01.349Z",
+      "last_ok": "2027-01-01T12:46:53.132Z",
+      "last_attempt": "2027-01-01T12:46:53.132Z",
       "error": null
     },
     "ashland_news": {
@@ -128,8 +128,8 @@
       "count": 0,
       "strategy": null,
       "last_ok": null,
-      "last_attempt": "2027-01-01T01:24:02.280Z",
-      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-24&end_date=2027-04-30"
+      "last_attempt": "2027-01-01T12:46:53.709Z",
+      "error": "HTTP 403 for https://ashland.news/wp-json/tribe/events/v1/events?per_page=50&page=1&categories=music&start_date=2026-12-25&end_date=2027-05-01"
     }
   },
   "venues": {
@@ -757,8 +757,7 @@
       "region": "GrantsPass",
       "type": "BrewPub",
       "_sources": [
-        "musiclist_txt",
-        "code4"
+        "musiclist_txt"
       ]
     },
     "Columbia Hotel": {
@@ -3872,6 +3871,17 @@
         "musiclist_txt"
       ]
     },
+    "Craterian Theater": {
+      "url": "https://craterian.org/",
+      "city": "Medford",
+      "notes": "",
+      "address": "23 S Central Ave, Medford OR",
+      "region": "Medford",
+      "type": "Other",
+      "_sources": [
+        "craterian"
+      ]
+    },
     "Rogue Theatre": {
       "url": "https://www.roguetheatre.org/",
       "city": "Grants Pass",
@@ -4042,23 +4052,6 @@
       "genres": []
     },
     {
-      "id": "804b0bf135308eb6",
-      "date": "2026-12-24",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Nathan Stone",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Band",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/live-music-w-nathan-stone/",
-      "genres": []
-    },
-    {
       "id": "e9ce9ff916b146c3",
       "date": "2026-12-26",
       "start_raw": "1630",
@@ -4109,23 +4102,6 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "5b440f9d393d3941",
-      "date": "2026-12-28",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-37/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-37/",
       "genres": []
     },
     {
@@ -4569,23 +4545,6 @@
       "genres": []
     },
     {
-      "id": "088a4e92b018a694",
-      "date": "2027-01-01",
-      "start_raw": "1800",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Mitchell Brothers",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/live-music-w-mitchell-brothers-3/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Band",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/live-music-w-mitchell-brothers-3/",
-      "genres": []
-    },
-    {
       "id": "e33f0840e02459fb",
       "date": "2027-01-01",
       "start_raw": "1900",
@@ -4940,23 +4899,6 @@
       "event_type": "Open Mic",
       "source": "venue_ics:wildgoose",
       "source_url": "http://www.wildgoosecafe.com/events.html",
-      "genres": []
-    },
-    {
-      "id": "2520e4fd5ef717c3",
-      "date": "2027-01-04",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-38/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-38/",
       "genres": []
     },
     {
@@ -5526,23 +5468,6 @@
       "genres": []
     },
     {
-      "id": "165e8a742976a5dd",
-      "date": "2027-01-11",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-39/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-39/",
-      "genres": []
-    },
-    {
       "id": "96f1190665bd686c",
       "date": "2027-01-13",
       "start_raw": "1030",
@@ -5912,23 +5837,6 @@
       "genres": []
     },
     {
-      "id": "516efd1ad717fa4d",
-      "date": "2027-01-17",
-      "start_raw": "1100",
-      "end_raw": "1400",
-      "end_estimated": false,
-      "musician": "Live Music Brunch w/ David Kai",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/live-music-brunch-w-david-kai-2/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Band",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/live-music-brunch-w-david-kai-2/",
-      "genres": []
-    },
-    {
       "id": "1fbf88b430270c1c",
       "date": "2027-01-17",
       "start_raw": "1400",
@@ -6064,23 +5972,6 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
-      "genres": []
-    },
-    {
-      "id": "93804616a1e7b556",
-      "date": "2027-01-18",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-40/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-40/",
       "genres": []
     },
     {
@@ -6455,6 +6346,23 @@
       "genres": []
     },
     {
+      "id": "43849e1128bed3de",
+      "date": "2027-01-24",
+      "start_raw": "1500",
+      "end_raw": "1700",
+      "end_estimated": false,
+      "musician": "Naturally 7",
+      "genre": "",
+      "link": "https://craterian.org/event/naturally-7/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$32-$50 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/naturally-7/",
+      "genres": []
+    },
+    {
       "id": "b0f2f8cc6b5c76e3",
       "date": "2027-01-24",
       "start_raw": "1600",
@@ -6572,23 +6480,6 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
-      "genres": []
-    },
-    {
-      "id": "0b3b5744812f94cc",
-      "date": "2027-01-25",
-      "start_raw": "1700",
-      "end_raw": "2000",
-      "end_estimated": false,
-      "musician": "Open Mic Night",
-      "genre": "",
-      "link": "https://code4taphouse.com/event/open-mic-night-41/",
-      "link_name": "",
-      "venue": "Code 4 Taphouse",
-      "notes": "Free",
-      "event_type": "Open Mic",
-      "source": "code4",
-      "source_url": "https://code4taphouse.com/event/open-mic-night-41/",
       "genres": []
     },
     {
@@ -6841,6 +6732,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "35129de2283144ce",
+      "date": "2027-01-30",
+      "start_raw": "1900",
+      "end_raw": "2130",
+      "end_estimated": false,
+      "musician": "3 Redneck Tenors",
+      "genre": "",
+      "link": "https://craterian.org/event/3-redneck-tenors/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$24-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/3-redneck-tenors/",
       "genres": []
     },
     {
@@ -7336,6 +7244,23 @@
       "event_type": "Band",
       "source": "musiclist_txt",
       "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "ab040221abc76db7",
+      "date": "2027-02-12",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "80s kids",
+      "genre": "",
+      "link": "https://craterian.org/event/80s-kids/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$36-$39 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/80s-kids/",
       "genres": []
     },
     {
@@ -8651,6 +8576,23 @@
       ]
     },
     {
+      "id": "8d8363ddeb814cc4",
+      "date": "2027-04-03",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Phat Cat Swinger",
+      "genre": "",
+      "link": "https://craterian.org/event/phat-cat-swinger/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$46-$58 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/phat-cat-swinger/",
+      "genres": []
+    },
+    {
       "id": "87ba8f5dff831f0a",
       "date": "2027-04-04",
       "start_raw": "1700",
@@ -8825,6 +8767,23 @@
       "genres": []
     },
     {
+      "id": "d4db4fcdb6efd51e",
+      "date": "2027-04-16",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "end_estimated": true,
+      "musician": "Take3 Dancing Queens: an ABBA Remix Party",
+      "genre": "",
+      "link": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$27-$42 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/take3-dancing-queens-an-abba-remix-party/",
+      "genres": []
+    },
+    {
       "id": "ca7bd573651ff2a3",
       "date": "2027-04-17",
       "start_raw": "1630",
@@ -8964,6 +8923,42 @@
       "genres": []
     },
     {
+      "id": "e01366f0795abb08",
+      "date": "2027-05-01",
+      "start_raw": "1630",
+      "end_raw": "1830",
+      "end_estimated": false,
+      "musician": "The Fluid Druids",
+      "genre": "",
+      "link": "https://local31pub.ai/events/the-fluid-druids/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Join us for a fine Irish music session from 4:30p.m. to 6:30p.m. with our house Irish band, The Fluid Druids! Enjoy a pint of Guinness with friends and listen to the sweet sounds of Irish music as if ",
+      "event_type": "Band",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/the-fluid-druids/",
+      "genres": [
+        "Celtic"
+      ]
+    },
+    {
+      "id": "3fbd270f9e2fac13",
+      "date": "2027-05-01",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Mat & Savanna Shaw",
+      "genre": "",
+      "link": "https://craterian.org/event/mat-savanna-shaw/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$23-$46 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/mat-savanna-shaw/",
+      "genres": []
+    },
+    {
       "id": "48c9d21846d7afb5",
       "date": "2027-05-02",
       "start_raw": "1500",
@@ -9027,6 +9022,40 @@
       "event_type": "Band",
       "source": "holly",
       "source_url": "https://hollytheatre.ticketspice.com/cal-acdc-highway-to-hell",
+      "genres": []
+    },
+    {
+      "id": "1415d3a78f50022c",
+      "date": "2027-05-14",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "Amy Grant The Me That Remains Tour",
+      "genre": "",
+      "link": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$98-$114 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/amy-grant-the-me-that-remains-tour/",
+      "genres": []
+    },
+    {
+      "id": "0f7b693a6283c9de",
+      "date": "2027-05-15",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "end_estimated": false,
+      "musician": "PEACHERINE RAGTIME SOCIETY ORCHESTRA",
+      "genre": "",
+      "link": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
+      "link_name": "",
+      "venue": "Craterian Theater",
+      "notes": "$34-$52 incl. fees",
+      "event_type": "Band",
+      "source": "craterian",
+      "source_url": "https://craterian.org/event/peacherine-ragtime-society-orchestra/",
       "genres": []
     },
     {
