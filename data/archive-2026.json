@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "event_count": 2811,
+  "event_count": 2813,
   "venues": {
     "Alibi Tavern": {
       "url": "https://www.facebook.com/Alibi-Tavern-195519737166550/",
@@ -47306,6 +47306,23 @@
       "genres": []
     },
     {
+      "id": "6657f9c8cd48664d",
+      "date": "2026-12-23",
+      "start_raw": "1030",
+      "end_raw": "1230",
+      "end_estimated": false,
+      "musician": "Chrisman & Smith",
+      "genre": "",
+      "link": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-57wkx",
+      "link_name": "",
+      "venue": "La Baguette",
+      "notes": "",
+      "event_type": "Band",
+      "source": "la_baguette",
+      "source_url": "https://www.labaguettemusiccafe.com/upcoming-events/2025/12/10/chrisman-amp-smith-dfhr3-8snb2-57wkx",
+      "genres": []
+    },
+    {
       "id": "288cd89eb1450712",
       "date": "2026-12-23",
       "start_raw": "1700",
@@ -47762,6 +47779,23 @@
       "genres": [
         "Jazz"
       ]
+    },
+    {
+      "id": "1f6d1cc8503eb0b7",
+      "date": "2026-12-27",
+      "start_raw": "1700",
+      "end_raw": "1845",
+      "end_estimated": false,
+      "musician": "Jim Quinby",
+      "genre": "",
+      "link": "http://www.wildgoosecafe.com/events.html",
+      "link_name": "",
+      "venue": "Wild Goose Cafe",
+      "notes": "",
+      "event_type": "Band",
+      "source": "venue_ics:wildgoose",
+      "source_url": "http://www.wildgoosecafe.com/events.html",
+      "genres": []
     },
     {
       "id": "de874232b376d388",
