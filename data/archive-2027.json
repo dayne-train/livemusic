@@ -1,0 +1,181 @@
+{
+  "year": 2027,
+  "event_count": 6,
+  "venues": {
+    "Code 4 Taphouse": {
+      "url": "https://code4taphouse.com/",
+      "city": "Grants Pass",
+      "notes": "",
+      "address": "",
+      "region": "GrantsPass",
+      "type": "BrewPub",
+      "_sources": [
+        "musiclist_txt",
+        "code4"
+      ]
+    },
+    "Liquid Lounge": {
+      "url": "https://liquidlounge.org/",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Other",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
+    "Local 31 Pub": {
+      "url": "https://local31pub.ai/",
+      "city": "Ashland",
+      "notes": "",
+      "address": "31 Water St, Ashland OR",
+      "region": "Ashland",
+      "type": "Bar",
+      "_sources": [
+        "musiclist_txt",
+        "venue_ics"
+      ]
+    },
+    "Paschal Winery": {
+      "url": "http://www.paschalwinery.com",
+      "city": "Talent",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Winery",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
+    "Resistance Wine Company": {
+      "url": "https://resistancewineco.com/",
+      "city": "Ashland",
+      "notes": "",
+      "address": "",
+      "region": "Ashland",
+      "type": "Winery",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    },
+    "Steelhead Tavern": {
+      "url": "https://www.steelheadbar.com/",
+      "city": "Grants Pass",
+      "notes": "",
+      "address": "",
+      "region": "GrantsPass",
+      "type": "Bar",
+      "_sources": [
+        "musiclist_txt"
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "945b7d76d090b92f",
+      "date": "2027-01-01",
+      "start_raw": "1300",
+      "end_raw": "1500",
+      "musician": "Calysta Cheyenne",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Resistance Wine Company",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "8004911772218c17",
+      "date": "2027-01-01",
+      "start_raw": "1530",
+      "end_raw": "1730",
+      "musician": "Nick Garrett-Powell",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Paschal Winery",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "088a4e92b018a694",
+      "date": "2027-01-01",
+      "start_raw": "1800",
+      "end_raw": "2000",
+      "end_estimated": false,
+      "musician": "Mitchell Brothers",
+      "genre": "",
+      "link": "https://code4taphouse.com/event/live-music-w-mitchell-brothers-3/",
+      "link_name": "",
+      "venue": "Code 4 Taphouse",
+      "notes": "Free",
+      "event_type": "Band",
+      "source": "code4",
+      "source_url": "https://code4taphouse.com/event/live-music-w-mitchell-brothers-3/",
+      "genres": []
+    },
+    {
+      "id": "6d22bcaa45cde7c4",
+      "date": "2027-01-01",
+      "start_raw": "1900",
+      "end_raw": "2200",
+      "musician": "vVelvet Cheetahel",
+      "genre": "",
+      "link": "",
+      "link_name": "",
+      "venue": "Steelhead Tavern",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": []
+    },
+    {
+      "id": "e33f0840e02459fb",
+      "date": "2027-01-01",
+      "start_raw": "1900",
+      "end_raw": "2100",
+      "musician": "Robbie Dacosta",
+      "genre": "blues, classic rock, pop, variety",
+      "link": "",
+      "link_name": "",
+      "venue": "Liquid Lounge",
+      "notes": "",
+      "event_type": "Band",
+      "source": "musiclist_txt",
+      "source_url": null,
+      "genres": [
+        "Blues",
+        "Rock",
+        "Pop"
+      ]
+    },
+    {
+      "id": "7830a2d3c6c9d136",
+      "date": "2027-01-01",
+      "start_raw": "2100",
+      "end_raw": "2355",
+      "end_estimated": false,
+      "musician": "Sunny, Julian and Friends Post Punk Jam",
+      "genre": "",
+      "link": "https://local31pub.ai/events/sunny-julian-and-friends-post-punk-jam/",
+      "link_name": "",
+      "venue": "Local 31 Pub",
+      "notes": "Keep the celebration going on Friday, January 1st at Local 31 Pub as Sunny (Sky System), Julian (Bivalve) and talented friends jam out on some Post Punk grooves! Later Ghoulin, Dark Wave DJ, will get ",
+      "event_type": "Open Mic",
+      "source": "venue_ics:local31",
+      "source_url": "https://local31pub.ai/events/sunny-julian-and-friends-post-punk-jam/",
+      "genres": [
+        "Punk / Metal",
+        "Electronic / DJ"
+      ]
+    }
+  ]
+}
